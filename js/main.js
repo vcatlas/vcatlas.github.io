@@ -6,6 +6,7 @@ import { getFavorites, toggleFavorite, toggleDone } from './store.js';
 import { refreshFavButtons, spinner } from './ui.js';
 import { enterView, stamp } from './motion.js';
 import { sectionArt } from './illustrations.js';
+import { initQuickSearch, syncQuickSearch } from './quicksearch.js';
 import { homeView } from './views/home.js';
 import { encyclopediaView, categoryView, entryView } from './views/encyclopedia.js';
 import { mapView } from './views/map.js';
@@ -110,6 +111,7 @@ async function render() {
   updateNav(route ? route.nav : '');
   closeMobileNav();
   syncHeaderSearch(path, query);
+  syncQuickSearch(path);
   refreshFavButtons(main);
   try {
     cleanup = result.mount ? result.mount(main) || null : null;
@@ -158,6 +160,7 @@ document.addEventListener('click', (e) => {
   if (a.href !== location.href) navigate(a.pathname + a.search + a.hash);
 });
 window.addEventListener('popstate', render);
+initQuickSearch(navigate);
 
 // --- Formulaires de recherche ---------------------------------------------
 document.addEventListener('submit', (e) => {
@@ -195,7 +198,9 @@ document.addEventListener('keydown', (e) => {
   const t = e.target;
   if (t.closest('input, textarea, select, [contenteditable="true"], [data-map]')) return;
   e.preventDefault();
-  const input = main.querySelector('input[type="search"]') || document.getElementById('recherche-globale');
+  const qs = document.getElementById('qs-input');
+  const qsOk = qs && !qs.closest('.qs').hidden && !qs.closest('.is-collapsed');
+  const input = main.querySelector('input[type="search"]') || (qsOk ? qs : document.getElementById('recherche-globale'));
   if (getComputedStyle(input).display !== 'none') input.focus();
 });
 function updateFavCount() {

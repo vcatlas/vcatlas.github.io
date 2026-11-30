@@ -2,7 +2,7 @@ import { getAllEntries, getMapData, getNews, getCommunityPlaces, getRepertoire }
 import { esc, normalize, breadcrumb, statusBadge, exampleBadge, emptyState, entryUrl, formatDate, STATUTS, debounce } from '../ui.js';
 
 /** Construit un index de recherche unique : fiches, lieux de la carte, actualités. */
-async function buildIndex() {
+export async function buildIndex() {
   const [{ cats, all }, map, news, rep] = await Promise.all([getAllEntries(), getMapData(), getNews(), getRepertoire().catch(() => ({ categories: [], items: [] }))]);
   const repCatById = new Map((rep.categories || []).map((c) => [c.id, c]));
   const community = map.fond?.type === 'tuiles'
@@ -72,7 +72,7 @@ async function buildIndex() {
   return { cats, items };
 }
 
-function score(item, terms) {
+export function score(item, terms) {
   let s = 0;
   for (const t of terms) {
     if (!item.hay.includes(t)) return 0;
