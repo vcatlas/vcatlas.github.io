@@ -95,8 +95,13 @@ export async function collectionsView({ query }) {
     }
 
     /** « Prochaine cible » : le premier élément pas encore trouvé, en grand. */
+    // La « prochaine cible » reste la même tant qu'on ne change pas d'onglet :
+    // cocher « Trouvé » ne fait pas sauter la carte vers l'élément suivant.
+    let featureId = null;
     function feature(list, done) {
-      const it = list.find((x) => !isFound(x.id, done));
+      let it = featureId && list.find((x) => x.id === featureId);
+      if (!it) it = list.find((x) => !isFound(x.id, done));
+      featureId = it ? it.id : null;
       if (!it) {
         return list.length ? `<section class="coll-feature coll-feature--done"><p class="coll-feature__kicker">Collection complète</p><p class="coll-feature__title">Tout est coché. Respect.</p></section>` : '';
       }
@@ -161,6 +166,7 @@ export async function collectionsView({ query }) {
       if (!a) return;
       e.preventDefault();
       group = GROUPS.find((g) => g.id === a.dataset.group) || GROUPS[0];
+      featureId = null;
       root.querySelectorAll('[data-group]').forEach((x) => (x.dataset.group === group.id ? x.setAttribute('aria-current', 'page') : x.removeAttribute('aria-current')));
       history.replaceState(null, '', `/collections?c=${group.id}`);
       draw(true);

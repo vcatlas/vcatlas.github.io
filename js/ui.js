@@ -24,10 +24,8 @@ export function foundControl(itemId, nom, { compact = false } = {}) {
       <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.6 2.6L16.5 9"/></svg>
       <span class="visually-hidden">${on ? 'Trouvé' : 'Marquer comme trouvé'} : ${esc(nom)}</span></button>`;
   }
-  return `<div class="found-seg" role="group" aria-label="As-tu trouvé ${esc(nom)} ?">
-    <button type="button" class="found-seg__btn found-seg__btn--yes" data-found="${esc(itemId)}" data-found-val="1" data-found-name="${esc(nom)}" aria-pressed="${on}">✓ Trouvé</button>
-    <button type="button" class="found-seg__btn found-seg__btn--no" data-found="${esc(itemId)}" data-found-val="0" data-found-name="${esc(nom)}" aria-pressed="${!on}">Pas trouvé</button>
-  </div>`;
+  return `<button type="button" class="found-btn" data-found-toggle="${esc(itemId)}" data-found-name="${esc(nom)}" aria-pressed="${on}">
+    <span class="found-btn__icon" aria-hidden="true">✓</span><span class="found-btn__label">${on ? 'Trouvé' : 'Pas encore trouvé'}</span></button>`;
 }
 
 /** Barre de progression accessible. */
@@ -141,7 +139,9 @@ export function refreshFavButtons(root = document) {
   root.querySelectorAll('[data-found-toggle]').forEach((btn) => {
     const on = isFound(btn.dataset.foundToggle);
     btn.setAttribute('aria-pressed', String(on));
-    const label = btn.querySelector('span');
+    const big = btn.querySelector('.found-btn__label');
+    if (big) big.textContent = on ? 'Trouvé' : 'Pas encore trouvé';
+    const label = btn.querySelector('.visually-hidden');
     if (label) label.textContent = `${on ? 'Trouvé' : 'Marquer comme trouvé'} : ${btn.dataset.foundName || ''}`;
   });
   root.querySelectorAll('[data-done]').forEach((btn) => {

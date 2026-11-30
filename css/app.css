@@ -1905,3 +1905,23 @@ body.has-qs:has(.qs.is-collapsed) { padding-bottom: calc(var(--qs-bottom) + 20px
 .rep__sources { margin-top: 10px; font-size: .8rem; color: var(--muted); }
 .rep__sources summary { cursor: pointer; min-height: 32px; display: flex; align-items: center; }
 .rep__sources a { color: var(--muted); }
+
+/* v16 : un seul bouton Trouvé, qui s'active et se désactive */
+.found-btn {
+  flex: 1; min-width: 0; display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  min-height: 48px; padding: 0 18px; border-radius: 999px; cursor: pointer;
+  border: 2px dashed color-mix(in srgb, var(--ok-dot) 60%, var(--border)); background: transparent; color: var(--text);
+  font: 800 .95rem/1 inherit; transition: background-color .2s ease, border-color .2s ease, color .2s ease, box-shadow .2s ease;
+}
+.found-btn__icon {
+  display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; font-size: .9rem;
+  border: 2px solid color-mix(in srgb, var(--ok-dot) 60%, var(--border)); color: transparent;
+  transition: background-color .2s ease, color .2s ease, transform .3s var(--ease-spring);
+}
+.found-btn[aria-pressed="true"] {
+  border-style: solid; border-color: var(--ok-dot); background: var(--ok-dot); color: #fff;
+  box-shadow: 0 4px 0 color-mix(in srgb, var(--ok-dot) 55%, #000);
+}
+.found-btn[aria-pressed="true"] .found-btn__icon { background: #fff; border-color: #fff; color: var(--ok-dot); transform: scale(1.08); }
+.found-btn:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.coll-feature__actions .found-btn { flex: 0 1 260px; }
