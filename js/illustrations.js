@@ -1,107 +1,270 @@
-// Illustrations originales de VC Atlas (vectorielles, dessinées pour l'appli).
+// Illustrations originales de VC Atlas, style « croquis de carnet de terrain » :
+// trait d'encre tremblé et doublé, hachures, une touche de surligneur.
 // Elles remplacent les émojis tant qu'une capture n'est pas disponible.
-// Chaque dessin tient dans un cadre 120 × 90 : un soleil, un sol et le sujet.
+// Cadre 160 × 120, sol vers y = 100. Classes : ink (trait), thin (hachures,
+// pattes du fond), wash (surligneur), dot (aplat d'encre).
 
 const S = {
-  // ---- Véhicules ----
-  voiture: `<path class="il-body" d="M6 66c0-5 3-8 9-9l24-5c7-6 15-12 28-13h12c9 0 15 4 21 10l11 3c5 1 8 4 8 9v4c0 2-1 3-3 3H9c-2 0-3-1-3-3z"/>
-    <path class="il-glass" d="M46 51c6-5 12-8 20-8h5v9H46zM76 43h3c5 0 9 3 12 9H76z"/>
-    <circle class="il-wheel" cx="32" cy="68" r="9"/><circle class="il-hub" cx="32" cy="68" r="3.5"/>
-    <circle class="il-wheel" cx="92" cy="68" r="9"/><circle class="il-hub" cx="92" cy="68" r="3.5"/>`,
-  bateau: `<path class="il-body" d="M8 58h96l-10 14H22z"/>
-    <path class="il-glass" d="M38 46h34l10 12H30z"/>
-    <path class="il-accent" d="M14 62h84"/>
-    <path class="il-water" d="M4 76c8-4 14-4 22 0s14 4 22 0 14-4 22 0 14 4 22 0 14-4 22 0"/>`,
-  // ---- Faune ----
-  reptile: `<path class="il-body" d="M6 64c10-2 18-8 30-9 8-1 14 2 22 2 10 0 16-6 28-6 8 0 14 3 22 2 4 0 6 2 6 4s-3 3-8 3H86c-4 0-8 2-14 3-10 2-22 4-36 4H12c-4 0-6-1-6-3z"/>
-    <path class="il-body" d="M28 66l-5 12h7l5-11zM44 67l-3 11h7l3-11zM72 64l3 13h7l-3-13zM86 63l5 13h7l-5-13z"/>
-    <path class="il-body" d="M36 57l4-6 4 6 4-6 4 6 4-6 4 6 4-6 4 6z"/>
-    <circle class="il-eye" cx="104" cy="58" r="1.8"/>`,
-  felin: `<path class="il-body" d="M18 50c6-6 18-8 34-8h28c6 0 10-6 16-8l4-6 3 6 3-2v8c3 3 4 7 2 10l-8 2c-2 4-6 6-10 6l2 18h-6l-4-14H46l-4 14h-6l2-16c-6-2-10 0-14 4-2 2-8 6-14 4 4-2 8-4 10-8 2-6 0-10-2-12z"/>
-    <circle class="il-eye" cx="99" cy="42" r="1.8"/>`,
-  canide: `<path class="il-body" d="M14 46c10 2 20 6 34 6h30l8-12 4-10 4 8 4-8 2 12c4 2 6 6 4 8l-12 4-2 4v20h-6l-2-14H52l-4 14h-6l2-16c-8-2-14-6-22-8-6-2-10-6-8-8z"/>
-    <path class="il-accent" d="M10 46c6-4 12-2 16 2-6 2-12 2-16-2z"/>
-    <circle class="il-eye" cx="96" cy="42" r="1.8"/>`,
-  cerf: `<path class="il-body" d="M30 46h44l10-8 4-6h6l2 6-6 6-6 6v24h-6l-2-16H44l-4 16h-6l2-18c-6-2-8-6-6-10z"/>
-    <path class="il-line" d="M90 32l-6-12 -6 4M90 32l2-14 6 6M84 20l-4-6M96 24l4-6"/>
-    <circle class="il-eye" cx="95" cy="38" r="1.6"/>`,
-  oiseau: `<path class="il-body" d="M28 52c6-10 20-14 34-10l18-12c6-4 14-2 18 2l-12 2 6 4c-4 6-10 8-16 8 0 10-8 18-20 20-10 2-20 0-28-6l-10 4 4-8c2-2 4-3 6-4z"/>
-    <path class="il-accent" d="M44 50c8-2 16 0 22 6-10 2-18 0-22-6z"/>
-    <circle class="il-eye" cx="88" cy="34" r="1.8"/>`,
-  marin: `<path class="il-body" d="M10 52c14-14 40-18 62-14 12 2 22 8 30 14l10-8-2 12 6 10-12-6c-8 6-20 10-34 10-24 0-46-6-60-18z"/>
-    <path class="il-accent" d="M22 58c14 6 32 8 48 6"/>
-    <path class="il-line" d="M56 40l-6-12 12 10"/>
-    <circle class="il-eye" cx="24" cy="52" r="1.8"/>
-    <path class="il-water" d="M4 80c8-4 14-4 22 0s14 4 22 0 14-4 22 0 14 4 22 0 14-4 22 0"/>`,
-  serpent: `<path class="il-body-line" d="M14 70c10 0 14-10 24-10s14 10 24 10 14-10 24-10 12 6 18 4c4-2 4-8 0-10"/>
-    <circle class="il-eye" cx="102" cy="55" r="1.8"/>`,
-  mammifere: `<path class="il-body" d="M20 54c0-12 14-20 34-20 16 0 30 4 38 12l8 2 8 6-6 6c-4 2-8 2-12 0l-2 18h-6l-2-12H50l-2 12h-6l-2-14c-8-2-14-4-18-8z"/>
-    <circle class="il-eye" cx="100" cy="50" r="1.8"/>`,
-  // ---- Armes, secrets, braquages ----
-  arme: `<path class="il-body" d="M18 40h70l6-6h8v10l-6 2v6H60l-6 6-6 18H32l6-18c0-4-2-6-6-6H18z"/>
-    <circle class="il-accent-fill" cx="50" cy="48" r="5"/>
-    <path class="il-line" d="M24 46h22"/>`,
-  ovni: `<ellipse class="il-glass" cx="60" cy="36" rx="18" ry="14"/>
-    <ellipse class="il-body" cx="60" cy="44" rx="42" ry="10"/>
-    <circle class="il-accent-fill" cx="36" cy="44" r="2.5"/><circle class="il-accent-fill" cx="60" cy="47" r="2.5"/><circle class="il-accent-fill" cx="84" cy="44" r="2.5"/>
-    <path class="il-beam" d="M46 54h28l14 26H32z"/>`,
-  empreinte: `<path class="il-body" d="M46 80c-10 0-14-8-12-18 2-12 4-24 14-28 10-4 18 2 18 12 0 8-6 12-6 20 0 8-4 14-14 14z"/>
-    <circle class="il-body" cx="44" cy="22" r="5"/><circle class="il-body" cx="56" cy="18" r="5"/><circle class="il-body" cx="67" cy="22" r="4.5"/><circle class="il-body" cx="75" cy="30" r="4"/><circle class="il-body" cx="78" cy="40" r="3.5"/>`,
-  coffre: `<rect class="il-body" x="26" y="40" width="68" height="36" rx="4"/>
-    <path class="il-glass" d="M26 40c0-14 14-22 34-22s34 8 34 22z"/>
-    <path class="il-accent" d="M26 48h68"/>
-    <rect class="il-accent-fill" x="54" y="44" width="12" height="14" rx="2"/>`,
-  coffrefort: `<rect class="il-body" x="24" y="18" width="72" height="60" rx="6"/>
-    <circle class="il-glass" cx="60" cy="48" r="18"/>
-    <circle class="il-hub" cx="60" cy="48" r="5"/>
-    <path class="il-line" d="M60 30v-4M60 70v-4M42 48h-4M82 48h-4M47 35l-3-3M76 64l-3-3"/>`,
-  diamant: `<path class="il-body" d="M36 30h48l14 16-38 34-38-34z"/>
-    <path class="il-glass" d="M36 30l10 16h28l10-16M22 46h76M46 46l14 34 14-34"/>`,
-  avion: `<path class="il-body" d="M8 50l20-4h30l24-20h10l-12 22h24c6 0 8 2 8 4s-2 4-8 4H72l12 22H74L50 56H28l-20-2z"/>
-    <path class="il-accent" d="M30 50h40"/>`,
-  bombe: `<rect class="il-body" x="44" y="30" width="32" height="48" rx="8"/>
-    <rect class="il-glass" x="52" y="20" width="16" height="12" rx="3"/>
-    <path class="il-accent" d="M44 46h32M44 60h32"/>
-    <path class="il-spray" d="M72 20c8-6 18-6 26 0M76 14c6-4 14-4 20 0"/>`,
-  carte: `<rect class="il-glass" x="40" y="18" width="40" height="58" rx="5" transform="rotate(-10 60 47)"/>
-    <rect class="il-body" x="44" y="16" width="40" height="58" rx="5" transform="rotate(8 64 45)"/>
-    <path class="il-accent" d="M56 34l6 10 10-4-6 12" transform="rotate(8 64 45)"/>`,
-  flamant: `<path class="il-body" d="M58 46c-12 0-20-6-20-12s8-10 18-8c8 2 12 8 22 6l-6 8c-2 4-6 6-14 6z"/>
-    <path class="il-body-line" d="M76 30c4-8 2-16-4-18-4-2-8 2-6 6M58 46v32M58 60l8 8"/>
-    <path class="il-accent" d="M72 12l-6 4"/>`,
-  statue: `<rect class="il-body" x="38" y="66" width="44" height="12" rx="2"/>
-    <path class="il-glass" d="M48 66V42c0-8 4-14 12-14s12 6 12 14v24z"/>
-    <circle class="il-body" cx="60" cy="20" r="8"/>`,
-  note: `<path class="il-body-line" d="M46 66V24l36-8v42"/>
-    <ellipse class="il-body" cx="40" cy="66" rx="8" ry="6"/><ellipse class="il-body" cx="76" cy="58" rx="8" ry="6"/>`,
-  montre: `<rect class="il-glass" x="50" y="10" width="20" height="70" rx="6"/>
-    <circle class="il-body" cx="60" cy="45" r="20"/>
-    <circle class="il-hub" cx="60" cy="45" r="15"/>
-    <path class="il-line" d="M60 45V36M60 45l7 4"/>`,
-  manette: `<path class="il-body" d="M30 36h60c10 0 16 10 16 24 0 10-8 14-14 8l-8-8H36l-8 8c-6 6-14 2-14-8 0-14 6-24 16-24z"/>
-    <path class="il-line" d="M34 48h12M40 42v12"/>
-    <circle class="il-accent-fill" cx="80" cy="46" r="3"/><circle class="il-accent-fill" cx="88" cy="52" r="3"/>`,
-  code: `<rect class="il-body" x="22" y="20" width="76" height="54" rx="6"/>
-    <path class="il-accent" d="M40 40l-8 7 8 7M80 40l8 7-8 7M54 58l12-22"/>`,
-  plongee: `<circle class="il-body" cx="60" cy="42" r="24"/>
-    <circle class="il-glass" cx="60" cy="42" r="12"/>
-    <rect class="il-body" x="44" y="64" width="32" height="10" rx="3"/>
-    <circle class="il-accent-fill" cx="94" cy="22" r="3"/><circle class="il-accent-fill" cx="100" cy="12" r="2"/>`,
-  oeil: `<path class="il-body" d="M16 46c12-16 28-24 44-24s32 8 44 24c-12 16-28 24-44 24S28 62 16 46z"/>
-    <circle class="il-glass" cx="60" cy="46" r="14"/><circle class="il-hub" cx="60" cy="46" r="6"/>`,
-  affiche: `<rect class="il-body" x="34" y="12" width="52" height="66" rx="3"/>
-    <circle class="il-glass" cx="60" cy="36" r="11"/>
-    <path class="il-accent" d="M44 58h32M48 66h24"/>`,
-  livre: `<path class="il-body" d="M20 24c14-4 28-2 40 6v48c-12-8-26-10-40-6z"/>
-    <path class="il-glass" d="M100 24c-14-4-28-2-40 6v48c12-8 26-10 40-6z"/>`,
-  masque: `<path class="il-body" d="M24 30c24-8 48-8 72 0 0 26-14 44-36 44S24 56 24 30z"/>
-    <path class="il-sun-hole" d="M38 40c4-4 12-4 16 2-6 4-12 2-16-2zM82 40c-4-4-12-4-16 2 6 4 12 2 16-2z"/>
-    <path class="il-accent" d="M48 58c8 4 16 4 24 0"/>`,
-  palmier: `<path class="il-body-line" d="M60 80c0-20 2-36 8-50"/>
-    <path class="il-body" d="M68 30c-10-8-24-8-34 2 12-4 22-2 32 2zM68 30c-2-12-12-20-26-20 12 4 20 10 24 20zM68 30c6-12 18-16 30-12-12 2-20 6-26 14zM68 30c12-2 24 4 30 14-10-6-20-8-28-10z"/>`
+  // ================= Véhicules =================
+  voiture: `
+    <path class="wash" d="M18 84c4-10 24-14 44-16 10-8 22-14 40-14 16 0 26 6 34 14 8 2 14 6 14 14v4H18z"/>
+    <path class="ink" d="M14 86c0-8 6-12 16-13l30-4c10-9 24-15 42-15 14 0 24 5 32 13l12 3c6 2 9 6 9 12v4c0 2-1 3-3 3h-8"/>
+    <path class="ink" d="M14 86v3c0 2 1 3 3 3h9M58 92h46"/>
+    <path class="ink" d="M60 69c10-7 22-11 36-11h6l-2 13H58zM106 58c8 0 14 4 18 12l-22 1z"/>
+    <path class="ink" d="M84 71l-2 19M30 80h18M122 78h16"/>
+    <path class="thin" d="M66 76l6-6M72 76l6-6M110 76l5-5M116 76l5-5"/>
+    <circle class="ink" cx="42" cy="91" r="11"/><circle class="ink" cx="42" cy="91" r="5"/>
+    <circle class="ink" cx="118" cy="91" r="11"/><circle class="ink" cx="118" cy="91" r="5"/>
+    <path class="thin" d="M42 80v6M42 96v6M31 91h6M47 91h6M118 80v6M118 96v6M107 91h6M123 91h6"/>
+    <path class="thin" d="M150 82l6-1M150 86l7 0"/>`,
+  bateau: `
+    <path class="wash" d="M20 78h120l-14 18H36z"/>
+    <path class="ink" d="M14 76h132l-16 20c-2 2-4 3-7 3H38c-4 0-7-2-9-5z"/>
+    <path class="ink" d="M48 76l10-18h40c8 0 14 6 18 18M62 60l-4 16M94 60l2 16"/>
+    <path class="ink" d="M104 58l6-16M110 42h10"/>
+    <path class="thin" d="M24 84h112M30 90h100"/>
+    <path class="ink" d="M4 104c10-4 18-4 26 0s16 4 24 0 16-4 24 0 16 4 24 0 16-4 24 0 16 4 24 0"/>
+    <path class="thin" d="M140 96c6 2 10 6 14 4M144 92c5 0 8 2 12 0"/>`,
+
+  // ================= Faune =================
+  reptile: `
+    <path class="wash" d="M40 66c20-6 50-8 76-8 10-2 18 0 30 6l-4 8c-30 4-70 6-100 2z"/>
+    <path class="ink" d="M6 74c14-6 30-11 52-14 20-3 40-4 56-4 3-5 9-7 13-3 9 1 18 4 25 8 2 1 2 3 0 4"/>
+    <path class="ink" d="M152 65c-2 3-6 4-10 4H120c-8 5-18 8-32 8H60c-18 0-36-1-54-3"/>
+    <path class="ink" d="M150 67l-30 1"/>
+    <path class="ink" d="M146 65l2 3 2-3M140 65l2 3 2-3M134 66l2 3 2-3M128 66l2 3 2-3"/>
+    <circle class="dot" cx="123" cy="54" r="1.8"/><path class="ink" d="M119 52c2-3 6-4 9-1"/>
+    <path class="dot" d="M149 60l2 1-2 1z"/>
+    <path class="ink" d="M46 61l3-4 3 4M56 60l3-4 3 4M66 59l3-4 3 4M76 58l3-4 3 4M86 57l3-4 3 4M96 57l3-4 3 4M106 57l3-3 3 3"/>
+    <path class="thin" d="M50 66q4-3 8 0M62 65q4-3 8 0M74 64q4-3 8 0M86 64q4-3 8 0M98 63q4-3 8 0M56 70q4-3 8 0M68 70q4-3 8 0M80 69q4-3 8 0M92 69q4-3 8 0"/>
+    <path class="ink" d="M104 76c2 6 2 12-2 16M102 92l-5 2M102 92l0 4M102 92l5 2"/>
+    <path class="ink" d="M62 77c-2 6-6 11-10 14M52 91l-5 1M52 91l-1 4M52 91l4 3"/>
+    <path class="thin" d="M92 76c1 5 0 9-3 12M48 75c-2 4-4 8-7 10"/>
+    <path class="thin" d="M6 74c-2 1-3 2-2 3"/>`,
+  felin: `
+    <path class="wash" d="M44 58c16-6 40-6 58-4 8-6 12-12 18-14l14 8-4 8c-10 4-14 12-16 18-20 4-44 4-62-2z"/>
+    <path class="ink" d="M42 58C30 60 20 68 14 60c-3-5 1-10 6-8"/>
+    <path class="ink" d="M42 58c12-6 32-7 52-5 8 0 14-4 18-10 2-5 7-7 12-6l2-6 4 6c6 1 10 5 12 9 1 3-1 5-4 5-2 3-8 4-12 3-4 4-8 9-10 14"/>
+    <path class="ink" d="M116 68c1 9 2 17 4 24h7M110 92h6l-2-22"/>
+    <path class="ink" d="M104 71c-16 4-34 4-48 0"/>
+    <path class="ink" d="M56 71c-2 8 0 15 4 21h7M52 92h6c-4-8-8-16-10-24-2-4-4-7-6-10"/>
+    <path class="thin" d="M96 72c0 7 1 14 3 20h5M44 70c0 8 2 15 4 22h5"/>
+    <path class="ink" d="M126 46c2-1 4-1 5 1"/><circle class="dot" cx="128" cy="46" r="1.4"/>
+    <path class="dot" d="M139 50l2 1-2 1z"/>
+    <path class="thin" d="M138 53l10 1M137 55l9 3M137 51l10-2"/>
+    <path class="thin" d="M70 58l-4 6M80 58l-4 7M90 58l-4 7M64 62l-3 5"/>`,
+  canide: `
+    <path class="wash" d="M14 72c10-12 20-14 30-12 16-4 36-4 54-4 6-6 10-14 16-16l14 8c-4 6-10 10-16 14-4 6-4 10-6 14-22 4-50 2-72-2z"/>
+    <path class="ink" d="M44 60C32 56 18 60 10 74c10 3 24 1 34-8"/>
+    <path class="thin" d="M16 70l8-2M14 74l10-1M22 64l6 0"/>
+    <path class="ink" d="M44 60c16-4 34-5 52-4 6-5 10-12 14-16l-2-12 8 8 4-6 2 10c4 2 10 5 16 8 2 1 1 3-1 4l-12 2c-4 4-10 7-14 10-2 4-4 8-4 12"/>
+    <path class="ink" d="M110 74c1 6 1 12 2 18h7M104 92h6l-1-18"/>
+    <path class="ink" d="M102 74c-16 3-34 3-48 0"/>
+    <path class="ink" d="M54 74c-2 6 0 12 2 18h7M48 92h6c-3-6-5-12-6-20"/>
+    <path class="thin" d="M94 76c0 5 1 11 2 16h5M42 74c0 6 1 12 2 18h5"/>
+    <circle class="dot" cx="122" cy="44" r="1.5"/><path class="dot" d="M141 48l2 1-2 2z"/>
+    <path class="thin" d="M116 36l2 6M120 34l1 6M108 54l4 4M112 54l4 4"/>`,
+  cerf: `
+    <path class="wash" d="M34 52c20-4 46-4 66-2 6-4 8-10 12-14l12 2-2 8c-6 4-10 10-12 16-22 4-52 4-74-2z"/>
+    <path class="ink" d="M36 52c-6-2-10 0-12 4 4 1 8 0 12-2"/>
+    <path class="ink" d="M36 52c20-5 44-5 64-3 6-4 9-9 11-14l2-6c3 0 6 1 8 3l3-4 1 6c4 2 8 4 10 7 1 2-1 4-3 4l-10 1c-4 3-8 8-10 14"/>
+    <path class="ink" d="M116 30c-4-8-12-12-18-14M108 22l-4-8M102 18l-8-4M120 28c2-8 8-14 14-16M128 18l4-8M132 14l8-2"/>
+    <path class="ink" d="M108 60c0 12 1 22 2 32h6M104 92h6l-2-28"/>
+    <path class="ink" d="M100 64c-18 4-40 4-58 0"/>
+    <path class="ink" d="M44 64c-2 10-2 20 0 28h6M38 92h6c-2-10-2-20-2-30"/>
+    <path class="thin" d="M96 66c0 9 0 18 1 26h5M32 60c0 10 1 22 2 32h5"/>
+    <circle class="dot" cx="124" cy="38" r="1.5"/><circle class="dot" cx="137" cy="42" r="1.4"/>
+    <path class="thin" d="M60 56l-3 5M70 55l-3 5M80 55l-3 5"/>`,
+  oiseau: `
+    <path class="wash" d="M44 64c8-14 26-20 44-16 10-4 18-12 28-14l8 6c-4 10-12 16-22 18-6 12-20 20-40 18z"/>
+    <path class="ink" d="M40 66c6-14 22-22 40-20 8-1 14-6 20-12 4-6 12-8 18-4 3 2 5 4 6 6l12 2-11 4c-1 6-6 10-12 12-4 12-14 22-30 24-14 2-28-2-38-10"/>
+    <path class="ink" d="M40 66L16 74l8-6-14-2 22-2"/>
+    <path class="ink" d="M58 58c12-4 26-2 34 6-10 4-26 4-34-6z"/>
+    <path class="thin" d="M62 60l6 4M70 58l6 5M78 58l5 5M84 60l4 4"/>
+    <circle class="dot" cx="118" cy="38" r="1.7"/>
+    <path class="ink" d="M78 88l-2 10M86 88l2 10M72 100h10M84 100h10"/>
+    <path class="ink" d="M40 100h80"/>`,
+  marin: `
+    <path class="wash" d="M18 66c20-16 52-22 84-18 16 2 30 8 40 14l-8 8c-30 10-80 10-116-4z"/>
+    <path class="ink" d="M12 66c18-16 50-24 84-20 18 2 34 10 44 18l12-10-4 14 8 12-14-8c-12 8-30 14-52 14-28 0-56-6-78-20z"/>
+    <path class="ink" d="M70 46l-6-24 18 22"/>
+    <path class="ink" d="M24 72c10 8 30 12 50 12"/>
+    <path class="wash-white" d="M30 66c4-4 10-4 14 0-4 3-10 3-14 0z"/>
+    <path class="ink" d="M30 66c4-4 10-4 14 0-4 3-10 3-14 0z"/>
+    <path class="ink" d="M58 74c6 2 12 2 18 0"/>
+    <circle class="dot" cx="26" cy="62" r="1.6"/>
+    <path class="ink" d="M6 104c10-4 18-4 26 0s16 4 24 0 16-4 24 0 16 4 24 0 16-4 24 0 16 4 24 0"/>
+    <path class="thin" d="M40 96c8-2 14-2 20 0M96 96c8-2 14-2 20 0"/>`,
+  serpent: `
+    <path class="wash" d="M30 90c20 6 60 6 80 0-10-12-60-12-80 0z"/>
+    <path class="ink" d="M24 88c0-12 24-16 50-16s48 4 48 14-22 14-48 14-50-2-50-12z"/>
+    <path class="ink" d="M36 86c0-6 18-8 38-8s36 2 36 8"/>
+    <path class="ink" d="M110 84c6-10 6-22-2-30-6-6-6-14 2-18 6-3 14-1 18 4"/>
+    <path class="ink" d="M100 82c4-8 4-18-2-26-8-8-6-20 6-24 10-3 22 0 26 8 2 4 0 8-4 8"/>
+    <path class="ink" d="M130 38l10 2M140 40l4-3M140 40l4 2"/>
+    <circle class="dot" cx="124" cy="34" r="1.6"/>
+    <path class="thin" d="M44 92l4-4M56 94l4-4M68 94l4-4M80 94l4-4M92 92l4-4M106 66l5-3M104 56l5-2M108 44l5-1"/>`,
+  mammifere: `
+    <path class="wash" d="M30 76c0-16 12-30 30-32 18-2 34 2 44 8 6-4 12-4 16 0 6 4 12 6 16 10l-14 6c-4 2-8 6-10 10-24 6-56 6-82-2z"/>
+    <path class="ink" d="M26 76c-2-18 12-32 32-34 18-2 34 2 44 8 4-4 10-6 16-4 6 2 10 6 14 8 3 2 3 6 0 7l-6 1c-4 2-8 4-12 4-2 4-4 8-4 14"/>
+    <circle class="ink" cx="114" cy="46" r="4"/>
+    <path class="ink" d="M110 80v18h14l-2-14"/>
+    <path class="ink" d="M108 82c-20 4-44 4-62 0"/>
+    <path class="ink" d="M46 82l-2 16h14l1-12"/>
+    <path class="ink" d="M26 76c0 8 6 16 14 22h4"/>
+    <path class="thin" d="M98 86v12h7M34 88v10h6"/>
+    <circle class="dot" cx="124" cy="54" r="1.6"/><path class="dot" d="M136 57l3 1-2 3z"/>
+    <path class="thin" d="M62 46l-2 5M72 44l-2 5M82 44l-2 5M92 46l-2 5M56 52l-2 4M100 52l-2 4"/>
+    <path class="ink" d="M20 102h120"/>`,
+
+  // ================= Armes, secrets, braquages =================
+  arme: `
+    <path class="wash" d="M30 48h86l6-6h10v14H86l-8 6-8 24H48l8-24c0-4-4-6-8-6H30z"/>
+    <path class="ink" d="M24 46h92l6-6h12v16h-8v4H86l-8 8-8 24H46l8-24c0-4-4-8-8-8H24z"/>
+    <path class="ink" d="M24 46v8M60 54c0 6 6 10 12 8M66 54c0 4 2 6 6 6"/>
+    <circle class="ink" cx="72" cy="56" r="8"/>
+    <path class="thin" d="M30 50h24M54 86l4-14M60 86l4-14M66 86l3-10"/>
+    <path class="ink" d="M120 40v-6h6"/>`,
+  ovni: `
+    <path class="beam" d="M60 66h40l22 34H38z"/>
+    <path class="thin" d="M50 80l-4 6M60 72l-8 14M70 70l-8 18M80 70l-6 22M90 70l-4 24M100 72l-2 20M108 78l-2 12"/>
+    <path class="wash" d="M56 46c0-12 10-20 24-20s24 8 24 20z"/>
+    <path class="ink" d="M54 46c0-14 12-22 26-22s26 8 26 22"/>
+    <path class="ink" d="M24 54c0-6 26-10 56-10s56 4 56 10-26 12-56 12-56-6-56-12z"/>
+    <path class="ink" d="M36 56c10 3 26 5 44 5s34-2 44-5"/>
+    <circle class="dot" cx="44" cy="56" r="2.4"/><circle class="dot" cx="62" cy="59" r="2.4"/><circle class="dot" cx="80" cy="60" r="2.4"/><circle class="dot" cx="98" cy="59" r="2.4"/><circle class="dot" cx="116" cy="56" r="2.4"/>
+    <path class="thin" d="M66 34c4-4 10-6 14-6M140 20l4 4M146 14l2 4M18 28l4-2"/>`,
+  empreinte: `
+    <path class="wash" d="M62 104c-14 0-20-12-16-28 3-14 6-28 18-32 12-4 22 4 22 16 0 10-6 14-6 24 0 10-6 20-18 20z"/>
+    <path class="ink" d="M60 106c-16 0-22-14-18-30 3-16 8-32 22-36 14-4 26 4 26 18 0 10-8 16-8 26 0 12-8 22-22 22z"/>
+    <path class="ink" d="M50 30c-6 0-8-6-6-10 2-4 8-4 10 0 2 5-1 10-4 10zM64 22c-6 0-7-6-5-10 2-3 8-3 9 1 1 5-1 9-4 9zM78 24c-4 0-6-4-5-8 2-3 6-3 8 0 1 4 0 8-3 8zM88 32c-4 0-5-3-4-6 2-3 5-3 7 0 1 3-1 6-3 6zM94 42c-3 0-4-3-3-5 1-2 4-2 5 0 1 2 0 5-2 5z"/>
+    <path class="thin" d="M54 60l8-6M52 70l10-8M50 80l12-9M52 90l12-9M56 98l10-8"/>
+    <path class="thin" d="M110 90c6-6 14-8 22-6M116 100c4-4 10-6 16-4"/>`,
+  coffre: `
+    <path class="wash" d="M34 58h92v40H34z"/>
+    <path class="ink" d="M30 56h100v44H30z"/>
+    <path class="ink" d="M30 56c0-18 22-28 50-28s50 10 50 28"/>
+    <path class="ink" d="M30 66h100M44 56c0-14 16-22 36-22M116 56c0-14-16-22-36-22"/>
+    <path class="ink" d="M72 60h16v18H72z"/><circle class="dot" cx="80" cy="67" r="2"/>
+    <path class="thin" d="M36 74l10 10M36 84l10 10M114 74l10 10M114 84l10 10"/>
+    <path class="thin" d="M84 22l2-8M96 26l6-6M70 24l-4-6"/>`,
+  coffrefort: `
+    <path class="wash" d="M32 22h96v76H32z"/>
+    <path class="ink" d="M28 18h104v84H28z"/>
+    <path class="ink" d="M36 26h88v68H36z"/>
+    <circle class="ink" cx="80" cy="60" r="22"/><circle class="ink" cx="80" cy="60" r="7"/>
+    <path class="ink" d="M80 38v-4M80 86v-4M58 60h-4M106 60h-4M65 45l-3-3M98 78l-3-3M95 45l3-3M62 78l3-3"/>
+    <path class="ink" d="M124 40h6v10h-6M124 70h6v10h-6"/>
+    <path class="thin" d="M40 30l12 12M40 40l8 8M112 82l8 8M104 84l6 6"/>`,
+  diamant: `
+    <path class="wash" d="M46 40h68l18 20-52 44-52-44z"/>
+    <path class="ink" d="M44 36h72l20 22-56 48-56-48z"/>
+    <path class="ink" d="M24 58h112M44 36l14 22 22-22 22 22 14-22M58 58l22 48 22-48"/>
+    <path class="thin" d="M52 62l20 30M60 62l16 26M88 62l-8 18"/>
+    <path class="ink" d="M130 20l2 8M126 24h8M24 24l2 6M22 27h6"/>`,
+  avion: `
+    <path class="wash" d="M20 62h96c10 0 24 2 30 6-6 4-20 6-30 6H20z"/>
+    <path class="ink" d="M14 66l12-20h8l8 14h70c14 0 30 2 36 8-6 6-22 8-36 8H40l-24-2z"/>
+    <path class="ink" d="M70 60l20-28h10l-8 28M76 76l14 22h10l-6-22"/>
+    <path class="ink" d="M120 62c6 0 12 2 16 6"/>
+    <path class="ink" d="M50 66h56"/>
+    <circle class="ink" cx="58" cy="66" r="0.5"/><circle class="ink" cx="70" cy="66" r="0.5"/><circle class="ink" cx="82" cy="66" r="0.5"/><circle class="ink" cx="94" cy="66" r="0.5"/>
+    <path class="thin" d="M8 40c10 0 18-4 26-2M10 92c12 0 20-2 30 0M120 30c8 0 14-2 20 0"/>`,
+
+  // ================= Collections =================
+  bombe: `
+    <path class="wash" d="M60 40h34v58H60z"/>
+    <path class="ink" d="M56 44c0-6 4-10 10-10h22c6 0 10 4 10 10v56H56z"/>
+    <path class="ink" d="M68 34v-8h18v8M72 26v-6h10v6"/>
+    <path class="ink" d="M56 56h42M56 86h42"/>
+    <path class="thin" d="M62 62l10 18M70 62l10 18M80 62l10 18"/>
+    <path class="thin" d="M88 20c10-6 22-6 32 0M92 12c8-4 18-4 26 0M96 26c6-2 14-2 20 0"/>
+    <path class="ink" d="M20 100c6-8 14-14 24-14"/>`,
+  carte: `
+    <path class="wash" d="M56 22h48v72H56z" transform="rotate(8 80 58)"/>
+    <path class="ink" d="M40 26h48v72H40z" transform="rotate(-10 64 62)"/>
+    <path class="ink" d="M58 20h50v74H58z" transform="rotate(8 83 57)"/>
+    <path class="ink" d="M70 34h28v26H70zM70 68h26M70 76h20" transform="rotate(8 83 57)"/>
+    <path class="thin" d="M74 40l10 14M80 38l12 16" transform="rotate(8 83 57)"/>`,
+  flamant: `
+    <path class="wash" d="M52 54c0-10 14-16 28-12 10 2 16 10 26 8-4 10-14 16-28 16-14 0-26-4-26-12z"/>
+    <path class="ink" d="M50 56c0-10 14-18 30-14 10 3 16 10 26 8-4 10-14 18-30 18-14 0-26-4-26-12z"/>
+    <path class="ink" d="M104 50c6-10 8-22 2-30-4-6-12-4-12 2 0 4 4 6 8 4"/>
+    <path class="ink" d="M94 22l-8 6 4 2"/><circle class="dot" cx="99" cy="21" r="1.3"/>
+    <path class="ink" d="M76 68v34M80 68v18l10 8"/>
+    <path class="thin" d="M60 52l12 4M64 48l12 4M68 58l12 2"/>
+    <path class="ink" d="M40 104h60"/>`,
+  statue: `
+    <path class="wash" d="M58 84c0-12 10-18 22-18s22 6 22 18z"/>
+    <path class="ink" d="M54 86c0-14 12-22 26-22s26 8 26 22z"/>
+    <path class="ink" d="M74 64v-6M86 64v-6"/>
+    <circle class="ink" cx="80" cy="44" r="14"/>
+    <path class="ink" d="M66 40c2-10 10-14 18-12 6 2 10 6 10 12"/>
+    <path class="thin" d="M70 36l4-6M76 32l4-5M84 32l3-4M90 36l3-4"/>
+    <circle class="dot" cx="75" cy="45" r="1.4"/><circle class="dot" cx="86" cy="45" r="1.4"/>
+    <path class="ink" d="M60 86h40v6H60zM52 92h56v12H52z"/>
+    <path class="thin" d="M58 96l8 6M70 96l8 6M82 96l8 6M94 96l8 6"/>`,
+  note: `
+    <path class="wash" d="M60 30l46-10v18l-46 10z"/>
+    <path class="ink" d="M58 86V30l50-12v58"/>
+    <path class="ink" d="M58 44l50-12"/>
+    <path class="ink" d="M58 86c0 6-6 10-12 10s-10-3-10-7c0-5 6-9 12-9 4 0 7 2 10 6zM108 76c0 6-6 10-12 10s-10-3-10-7c0-5 6-9 12-9 4 0 7 2 10 6z"/>
+    <path class="thin" d="M124 30c6 4 8 10 6 16M132 24c8 6 10 16 6 24"/>`,
+  montre: `
+    <path class="ink" d="M68 12h24l4 26H64zM64 82h32l-4 26H68z"/>
+    <path class="wash" d="M56 60a24 24 0 1 0 48 0 24 24 0 1 0-48 0"/>
+    <circle class="ink" cx="80" cy="60" r="26"/><circle class="ink" cx="80" cy="60" r="20"/>
+    <path class="ink" d="M80 60V46M80 60l9 5M106 56h4v8h-4"/>
+    <path class="thin" d="M80 42v3M80 75v3M62 60h3M95 60h3M70 22h20M70 98h20"/>`,
+  manette: `
+    <path class="wash" d="M40 48h80c12 0 18 12 18 28 0 10-10 16-18 8l-10-10H50L40 84c-8 8-18 2-18-8 0-16 6-28 18-28z"/>
+    <path class="ink" d="M38 44h84c14 0 20 14 20 30 0 12-12 18-20 10l-12-12H50L38 84c-8 8-20 2-20-10 0-16 6-30 20-30z"/>
+    <path class="ink" d="M40 60h16M48 52v16"/>
+    <circle class="ink" cx="106" cy="56" r="4"/><circle class="ink" cx="116" cy="64" r="4"/><circle class="ink" cx="96" cy="64" r="4"/><circle class="ink" cx="106" cy="72" r="4"/>
+    <path class="thin" d="M70 62h8M82 62h8"/>`,
+  code: `
+    <path class="wash" d="M30 26h100v66H30z"/>
+    <path class="ink" d="M26 22h108v74H26zM26 34h108"/>
+    <circle class="dot" cx="34" cy="28" r="2"/><circle class="dot" cx="42" cy="28" r="2"/>
+    <path class="ink" d="M50 50l-12 12 12 12M110 50l12 12-12 12M88 46l-16 32"/>
+    <path class="thin" d="M40 86h30M76 86h12"/>`,
+  plongee: `
+    <path class="wash" d="M50 56a30 30 0 1 0 60 0 30 30 0 1 0-60 0"/>
+    <circle class="ink" cx="80" cy="56" r="32"/>
+    <circle class="ink" cx="80" cy="56" r="16"/><path class="thin" d="M70 50l8 8M74 46l10 10"/>
+    <path class="ink" d="M56 84h48v14H56z"/>
+    <circle class="ink" cx="48" cy="56" r="5"/><circle class="ink" cx="112" cy="56" r="5"/>
+    <circle class="ink" cx="128" cy="30" r="4"/><circle class="ink" cx="136" cy="18" r="3"/><circle class="ink" cx="132" cy="8" r="2"/>`,
+  oeil: `
+    <path class="wash" d="M24 60c14-18 34-28 56-28s42 10 56 28c-14 18-34 28-56 28S38 78 24 60z"/>
+    <path class="ink" d="M20 60c14-20 36-30 60-30s46 10 60 30c-14 20-36 30-60 30S34 80 20 60z"/>
+    <circle class="ink" cx="80" cy="60" r="18"/><circle class="dot" cx="80" cy="60" r="8"/>
+    <path class="thin" d="M40 30l4 8M60 20l2 8M80 16v8M100 20l-2 8M120 30l-4 8"/>`,
+  affiche: `
+    <path class="wash" d="M42 20h76v84H42z"/>
+    <path class="ink" d="M38 16h84v92H38z"/>
+    <circle class="ink" cx="80" cy="46" r="14"/><path class="ink" d="M58 82c4-12 12-18 22-18s18 6 22 18"/>
+    <path class="ink" d="M50 94h60M60 102h40"/>
+    <circle class="dot" cx="44" cy="22" r="2"/><circle class="dot" cx="116" cy="22" r="2"/>`,
+  livre: `
+    <path class="wash" d="M24 30c18-6 38-4 56 6v62c-18-10-38-12-56-6z"/>
+    <path class="ink" d="M20 28c20-6 42-4 60 8v64c-18-12-40-14-60-8zM140 28c-20-6-42-4-60 8v64c18-12 40-14 60-8z"/>
+    <path class="thin" d="M30 44c14-4 28-2 40 4M30 54c14-4 28-2 40 4M30 64c14-4 28-2 40 4M90 48c12-6 26-8 40-4M90 58c12-6 26-8 40-4"/>`,
+  masque: `
+    <path class="wash" d="M30 36c34-12 66-12 100 0 0 34-20 62-50 62S30 70 30 36z"/>
+    <path class="ink" d="M26 34c36-14 72-14 108 0 0 38-22 66-54 66S26 72 26 34z"/>
+    <path class="dot" d="M44 50c6-6 16-6 22 2-8 6-16 4-22-2zM116 50c-6-6-16-6-22 2 8 6 16 4 22-2z"/>
+    <path class="ink" d="M60 78c12 6 28 6 40 0"/>
+    <path class="thin" d="M36 60l8 6M124 60l-8 6"/>`,
+  palmier: `
+    <path class="ink" d="M78 104c0-24 2-44 10-62M86 104c0-24 0-42 6-60"/>
+    <path class="thin" d="M78 92h8M79 80h7M80 68h7M82 56h7"/>
+    <path class="wash" d="M90 42c-14-10-32-10-46 2 16-6 30-4 44 2zM92 40c6-14 22-20 38-14-14 2-26 8-34 18z"/>
+    <path class="ink" d="M90 42c-14-10-32-10-46 2 16-6 30-4 44 2M90 42c-2-14-14-24-32-24 16 4 26 12 30 24M92 40c6-14 22-20 38-14-14 2-26 8-34 18M92 42c16-2 30 6 36 18-12-8-24-12-34-14"/>
+    <path class="ink" d="M20 104c20-6 40-8 60-6s40 6 60 4"/>`
 };
 
-// Mot-clé → dessin (le premier qui correspond l'emporte).
+// Mot-clé (identifiant de la fiche) → dessin. Le premier qui correspond l'emporte.
 const RULES = [
   [/squalo|bateau|yacht|jetski/, 'bateau'],
   [/crocodile|alligator|caiman|iguane/, 'reptile'],
@@ -126,9 +289,8 @@ const RULES = [
   [/triche/, 'code'],
   [/sous-marin/, 'plongee'],
   [/meditation/, 'oeil'],
-  [/disparu/, 'affiche'],
+  [/disparu|peewee|panneau/, 'affiche'],
   [/magazine|livre/, 'livre'],
-  [/peewee|panneau/, 'affiche'],
   [/banque|receleur/, 'coffrefort'],
   [/bijouterie/, 'diamant'],
   [/avion|helico/, 'avion'],
@@ -142,20 +304,35 @@ export function illustrationKey(item) {
   return BY_CAT[item.categorie] || 'palmier';
 }
 
-/** Vignette illustrée : ciel dégradé, soleil, sol et sujet. */
-export function illustration(item, { label = '' } = {}) {
-  const key = illustrationKey(item);
-  return `<svg class="il il--${key}" viewBox="0 0 120 90" preserveAspectRatio="xMidYMax slice" role="img" aria-label="${label || 'Illustration'}" focusable="false">
-    <circle class="il-sun" cx="92" cy="26" r="16"/>
-    <path class="il-ground" d="M0 78h120v12H0z"/>
-    <g class="il-subject">${S[key]}</g>
+// Filtres « trait tremblé », ajoutés une seule fois dans la page.
+function ensureDefs() {
+  if (typeof document === 'undefined' || document.getElementById('vc-sketch-defs')) return;
+  const box = document.createElement('div');
+  box.innerHTML = `<svg id="vc-sketch-defs" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <filter id="vc-rough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="2.4"/></filter>
+    <filter id="vc-rough2" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="11"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter>
+  </svg>`;
+  document.body.appendChild(box.firstElementChild);
+}
+
+function sketch(key, cls, label) {
+  ensureDefs();
+  const art = S[key] || S.palmier;
+  return `<svg class="il ${cls} il--${key}" viewBox="8 10 144 100" preserveAspectRatio="xMidYMid meet"${label ? ` role="img" aria-label="${label}"` : ' aria-hidden="true"'} focusable="false">
+    <g class="il-subject">
+      <g class="il-pass il-pass--1">${art}</g>
+      <g class="il-pass il-pass--2" aria-hidden="true">${art.replace(/class="wash[^"]*"/g, 'class="none"')}</g>
+    </g>
   </svg>`;
 }
 
-/** Grande illustration d'en-tête pour une collection. */
+/** Vignette illustrée d'une fiche. */
+export function illustration(item, { label = '' } = {}) {
+  return sketch(illustrationKey(item), 'il--card', label);
+}
+
+/** Grande illustration d'en-tête pour une collection (trait blanc sur le dégradé). */
 export function bannerArt(groupId) {
-  const key = { garage: 'voiture', faune: 'felin', arsenal: 'arme', decouvertes: 'ovni', braquages: 'coffrefort', dressing: 'montre' }[groupId] || 'palmier';
-  return `<svg class="il il--banner il--${key}" viewBox="0 0 120 90" aria-hidden="true" focusable="false">
-    <g class="il-subject">${S[key]}</g>
-  </svg>`;
+  const key = { garage: 'voiture', faune: 'reptile', arsenal: 'arme', decouvertes: 'ovni', braquages: 'coffrefort', dressing: 'montre' }[groupId] || 'palmier';
+  return sketch(key, 'il--banner', '');
 }

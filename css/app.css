@@ -1569,3 +1569,45 @@ details.spoiler > summary { cursor: pointer; font-weight: 700; min-height: 44px;
 }
 @keyframes reveal-pop { from { transform: scale(.85); } to { transform: none; } }
 @media (max-width: 699px) { .coll-feature__art { aspect-ratio: 16 / 9; } .coll-feature__art .il { height: 100%; } }
+
+/* ===================================================================
+   v12 : illustrations façon croquis de carnet de terrain
+   (encre tremblée, hachures, surligneur, papier quadrillé).
+   =================================================================== */
+.il .ink { fill: none; stroke: var(--ink); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.il .thin { fill: none; stroke: var(--ink); stroke-width: 1.1; stroke-linecap: round; opacity: .6; }
+.il .wash { fill: var(--g1, #f59a6b); opacity: .5; }
+.il .wash-white { fill: #fff; }
+.il .dot { fill: var(--ink); }
+.il .beam { fill: rgb(255 226 120 / 40%); }
+.il .none { display: none; }
+.il-pass--1 { filter: url(#vc-rough); }
+.il-pass--2 { filter: url(#vc-rough2); opacity: .4; transform: translate(.9px, .7px); }
+
+/* Papier quadrillé derrière les croquis */
+.coll-page .coll-card__art,
+.coll-card:not(.is-found) .coll-card__art,
+.coll-feature__art {
+  background-color: color-mix(in srgb, var(--g1) 7%, #fbf5e8);
+  background-image:
+    linear-gradient(rgb(70 100 170 / 13%) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(70 100 170 / 13%) 1px, transparent 1px);
+  background-size: 12px 12px;
+}
+.coll-card__art .il, .coll-feature__art .il { padding: 4px; }
+.coll-card__no { color: var(--ink); text-shadow: none; opacity: .75; }
+
+/* Pas encore trouvé : croquis estompé, sans surligneur */
+.coll-card:not(.is-found) .coll-card__art .il-subject { filter: none; opacity: .32; }
+.coll-card:not(.is-found) .il .wash { opacity: 0; }
+.coll-card:not(.is-found) .coll-card__art::after {
+  content: "?"; position: absolute; right: 10px; top: 4px; font: 400 1.4rem/1 var(--font-fun); color: var(--ink); opacity: .35;
+}
+
+/* Bandeau : trait blanc sur le dégradé */
+.il--banner .ink, .il--banner .thin { stroke: #fff; }
+.il--banner .dot { fill: #fff; }
+.il--banner .wash { fill: #fff; opacity: .16; }
+.il--banner .wash-white { fill: rgb(255 255 255 / 30%); }
+.coll-banner__art { filter: none; }
+.coll-banner__art .il { aspect-ratio: 4 / 3; }
