@@ -394,3 +394,21 @@ const CAT_ART = { personnages: 'masque', lieux: 'palmier', vehicules: 'voiture',
 export function catArt(catId) {
   return sketch(CAT_ART[catId] || 'livre', 'il--icon', '');
 }
+
+// Contours néon tracés à la main sur les images d'ambiance (coordonnées de l'image 1024 × 768).
+// L'image reste telle quelle ; seul le sujet est souligné d'un trait lumineux.
+const COVER_OUTLINES = {
+  garage: { path: 'M167 522 L171 462 L192 409 L260 370 L350 344 L415 329 L472 305 L553 295 L642 300 L715 321 L780 333 L829 344 L841 389 L829 486 L805 506 L683 503 L650 535 L593 548 L553 535 L472 535 L325 535 L211 528 Z' },
+  faune: { path: 'M296 426 L341 377 L407 366 L488 390 L537 407 L585 439 L626 480 L663 537 L650 605 L618 618 L537 582 L407 561 L398 520 L350 488 L301 463 Z' },
+  decouvertes: { lights: [[208, 475, 20], [358, 488, 20], [672, 467, 12]] }
+};
+
+/** Calque néon posé sur l'image d'ambiance d'une collection (vide si aucun tracé). */
+export function coverArt(groupId) {
+  const o = COVER_OUTLINES[groupId];
+  if (!o) return '';
+  const body = o.path
+    ? `<path class="cover-ol__glow" d="${o.path}" pathLength="1"/><path class="cover-ol__line" d="${o.path}" pathLength="1"/>`
+    : o.lights.map(([x, y, r], i) => `<circle class="cover-ol__light${i === 2 ? ' is-red' : ''}" cx="${x}" cy="${y}" r="${r}" style="--d:${i * 0.35}s"/>`).join('');
+  return `<svg class="cover-ol" viewBox="0 0 1024 768" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">${body}</svg>`;
+}

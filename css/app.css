@@ -2322,3 +2322,26 @@ body[data-page="accueil"] .stories { position: relative; z-index: 2; margin-top:
   [data-tilt] { transform: none !important; }
   .fx-splash { display: none; }
 }
+
+/* v19 : contour néon tracé autour du sujet des images d'ambiance */
+.cover-ol { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
+.cover-ol__line, .cover-ol__glow { fill: none; stroke-linejoin: round; stroke-linecap: round; }
+.cover-ol__line { stroke: color-mix(in srgb, var(--g1) 45%, #fff); stroke-width: 3; }
+.cover-ol__glow { stroke: var(--g1); stroke-width: 12; opacity: .55; filter: blur(6px); }
+.cover-ol__light { fill: #ffd27a; filter: blur(4px); opacity: .9; mix-blend-mode: screen; }
+.cover-ol__light.is-red { fill: #ff4d6a; }
+.post__pic:has(.cover-ol) .il { display: none; }
+.post[style*="--cover"] .post__pic::before { background: linear-gradient(180deg, transparent 55%, rgb(13 8 32 / 55%)); }
+.post[style*="--cover"] .post__pic { background-position: center; }
+.coll-feature__art.has-cover { position: relative; background: var(--cover) center / cover no-repeat; }
+.coll-banner__ol { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
+.coll-banner__inner, .coll-banner .coll-tabs { position: relative; z-index: 1; }
+.coll-page[style*="--cover"] .coll-banner { background-position: center, center; }
+@media (prefers-reduced-motion: no-preference) {
+  .cover-ol__line, .cover-ol__glow { stroke-dasharray: 1; stroke-dashoffset: 1; animation: ol-draw 1.6s cubic-bezier(.6,0,.2,1) .3s forwards, ol-pulse 3.2s ease-in-out 2s infinite; }
+  .cover-ol__light { animation: light-pulse 2.4s ease-in-out infinite; animation-delay: var(--d, 0s); }
+}
+@keyframes ol-draw { to { stroke-dashoffset: 0; } }
+@keyframes ol-pulse { 0%, 100% { opacity: 1; } 50% { opacity: .55; } }
+@keyframes light-pulse { 0%, 100% { opacity: .55; transform: scale(1); } 50% { opacity: 1; transform: scale(1.25); } }
+.cover-ol__light { transform-box: fill-box; transform-origin: center; }

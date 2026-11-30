@@ -5,7 +5,7 @@ import { esc, normalize, statusBadge, spoilerBadge, foundControl, favButton, emp
 import { getDone, isFound, isFavorite } from '../store.js';
 import { GROUPS, itemsOfGroup } from '../collections-data.js';
 import { staggerIn, fillBars } from '../motion.js';
-import { illustration, bannerArt } from '../illustrations.js';
+import { illustration, bannerArt, coverArt } from '../illustrations.js';
 
 const VUE_KEY = 'vcc:coll:vue';
 const readVue = () => { try { return localStorage.getItem(VUE_KEY) === 'liste' ? 'liste' : 'cartes'; } catch { return 'cartes'; } };
@@ -31,6 +31,7 @@ export async function collectionsView({ query }) {
 
   const html = `<div class="coll-page" data-coll-page style="${themeStyle(g0)}">
     <section class="coll-banner" aria-labelledby="coll-titre">
+      <div class="coll-banner__ol" data-cover-ol aria-hidden="true"></div>
       <div class="container coll-banner__inner">
         <div class="coll-banner__text">
           <h1 class="coll-banner__kicker">Collections</h1>
@@ -106,7 +107,7 @@ export async function collectionsView({ query }) {
         return list.length ? `<section class="coll-feature coll-feature--done"><p class="coll-feature__kicker">Collection complète</p><p class="coll-feature__title">Tout est coché. Respect.</p></section>` : '';
       }
       return `<section class="coll-feature" aria-labelledby="feat-titre">
-        <a class="coll-feature__art" href="/carte?lieu=${encodeURIComponent(it.id)}" tabindex="-1" aria-hidden="true">${visual(it)}</a>
+        <a class="coll-feature__art${group.cover ? ' has-cover' : ''}" href="/carte?lieu=${encodeURIComponent(it.id)}" tabindex="-1" aria-hidden="true">${group.cover ? coverArt(group.id) : visual(it)}</a>
         <div class="coll-feature__body">
           <p class="coll-feature__kicker">Prochaine cible</p>
           <h3 id="feat-titre" class="coll-feature__title">${esc(it.titre)}</h3>
@@ -135,6 +136,7 @@ export async function collectionsView({ query }) {
       root.querySelector('[data-coll-title]').textContent = group.nom;
       root.querySelector('[data-coll-text]').textContent = group.texte;
       root.querySelector('[data-coll-art]').innerHTML = bannerArt(group.id);
+      root.querySelector('[data-cover-ol]').innerHTML = group.cover ? coverArt(group.id) : '';
       root.querySelector('[data-coll-stats]').innerHTML = list.length
         ? `<p class="coll-banner__count"><strong>${nFound}</strong> / ${list.length} trouvés</p>
            <div class="progress__track coll-banner__bar" role="progressbar" aria-label="${esc(group.nom)} : trouvés" aria-valuemin="0" aria-valuemax="${list.length}" aria-valuenow="${nFound}"><span style="width:${pct}%"></span></div>`

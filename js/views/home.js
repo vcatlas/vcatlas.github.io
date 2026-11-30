@@ -4,7 +4,7 @@ import { getNews, getRepertoire } from '../data.js';
 import { esc, timeTag, foundControl } from '../ui.js';
 import { getDone, isFound } from '../store.js';
 import { GROUPS, itemsOfGroup } from '../collections-data.js';
-import { illustration, bannerArt } from '../illustrations.js';
+import { illustration, bannerArt, coverArt } from '../illustrations.js';
 
 const FEED_GROUPS = ['garage', 'faune', 'decouvertes', 'arsenal', 'braquages'];
 
@@ -65,7 +65,7 @@ export async function homeView() {
             <span class="post__avatar" aria-hidden="true">${bannerArt(g.id)}</span>
             <span><strong>${esc(g.nom)}</strong>${where ? `<small>${esc(where)}</small>` : ''}</span>
           </header>
-          <a class="post__pic" href="/carte?lieu=${encodeURIComponent(it.id)}" tabindex="-1" aria-hidden="true">${illustration(it)}</a>
+          <a class="post__pic" href="/carte?lieu=${encodeURIComponent(it.id)}" tabindex="-1" aria-hidden="true">${g.cover ? coverArt(g.id) : illustration(it)}</a>
           <h3 class="post__title"><a href="/carte?lieu=${encodeURIComponent(it.id)}">${esc(it.titre)}</a></h3>
           ${it.sousTitre ? `<p class="post__sub">${esc(it.sousTitre)}</p>` : ''}
           <div class="post__act">${foundControl(it.id, it.titre)}<a class="post__map" href="/carte?lieu=${encodeURIComponent(it.id)}">Voir sur la carte</a></div>
