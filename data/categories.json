@@ -1,0 +1,51 @@
+[
+  {
+    "id": "personnages",
+    "nom": "Personnages",
+    "singulier": "Personnage",
+    "description": "Protagonistes et personnages présentés par Rockstar Games.",
+    "icone": "👤"
+  },
+  {
+    "id": "lieux",
+    "nom": "Lieux",
+    "singulier": "Lieu",
+    "description": "État, villes et régions du jeu, liés à la carte interactive.",
+    "icone": "📍"
+  },
+  {
+    "id": "vehicules",
+    "nom": "Véhicules",
+    "singulier": "Véhicule",
+    "description": "Voitures, motos, bateaux et autres moyens de transport.",
+    "icone": "🚤"
+  },
+  {
+    "id": "armes",
+    "nom": "Armes et équipements",
+    "singulier": "Arme ou équipement",
+    "description": "Armes, accessoires et équipements utiles.",
+    "icone": "🎒"
+  },
+  {
+    "id": "activites",
+    "nom": "Activités",
+    "singulier": "Activité",
+    "description": "Activités annexes, loisirs et occupations hors missions.",
+    "icone": "🎯"
+  },
+  {
+    "id": "missions",
+    "nom": "Missions",
+    "singulier": "Mission",
+    "description": "Déroulé des missions, objectifs et conseils (attention aux révélations).",
+    "icone": "🎬"
+  },
+  {
+    "id": "guides",
+    "nom": "Guides et astuces",
+    "singulier": "Guide",
+    "description": "Conseils pratiques, repères et mode d'emploi de l'application.",
+    "icone": "📘"
+  }
+]

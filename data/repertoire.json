@@ -1,0 +1,6559 @@
+{
+ "maj": "2026-11-30",
+ "credits": {
+  "positions": "Positions : noms de lieux gtadb.org (CC BY 4.0) et guides cités sur chaque fiche"
+ },
+ "categories": [
+  {
+   "id": "vehicules-rares",
+   "nom": "Véhicules rares",
+   "singulier": "Véhicule rare",
+   "symbole": "V",
+   "icone": "🏎️",
+   "couleur": "#e11d48",
+   "description": "Voitures uniques ou recherchées : où elles dorment, ce qu'elles coûtent et comment les sortir sans alerte."
+  },
+  {
+   "id": "armes-uniques",
+   "nom": "Armes uniques",
+   "singulier": "Arme unique",
+   "symbole": "A",
+   "icone": "🔫",
+   "couleur": "#d97706",
+   "description": "Variantes nommées avec skin et accessoires exclusifs, souvent cachées dans des planques."
+  },
+  {
+   "id": "collections",
+   "nom": "Collections et secrets",
+   "singulier": "Collection",
+   "symbole": "★",
+   "icone": "🧩",
+   "couleur": "#8b5cf6",
+   "description": "Objets à scanner, enquêtes et chasses au trésor qui débloquent des récompenses."
+  },
+  {
+   "id": "animaux",
+   "nom": "Animaux rares",
+   "singulier": "Animal",
+   "symbole": "🐾",
+   "icone": "🐾",
+   "couleur": "#16a34a",
+   "description": "Spécimens uniques, variantes albinos ou mutées, espèces exotiques : où les trouver et comment les étudier."
+  },
+  {
+   "id": "quetes",
+   "nom": "Missions et secrets",
+   "singulier": "Mission ou secret",
+   "symbole": "!",
+   "icone": "🛸",
+   "couleur": "#2563eb",
+   "description": "Missions annexes (Strangers & Freaks), easter eggs comme le Skunk Ape ou l'OVNI, et contenus à ne pas rater."
+  },
+  {
+   "id": "braquages",
+   "nom": "Braquages",
+   "singulier": "Braquage",
+   "symbole": "$",
+   "icone": "💰",
+   "couleur": "#0d9488",
+   "description": "Banques, opérations de gangs, labos et receleurs : ce qu'on y gagne, quand ça se débloque et où revendre."
+  }
+ ],
+ "items": [
+  {
+   "id": "truffade-thrax-andrew-node",
+   "categorie": "vehicules-rares",
+   "spoiler": "leger",
+   "titre": "Truffade Thrax d'Andrew Node",
+   "sousTitre": "Supercar unique · la plus rapide du jeu",
+   "rarete": "Unique",
+   "statut": "confirme",
+   "fiche": "vehicules/truffade-thrax-andrew-node",
+   "infos": [
+    {
+     "label": "Immatriculation",
+     "valeur": "70 000 $"
+    },
+    {
+     "label": "Revente à Randy",
+     "valeur": "20 000 $ (déconseillé : modèle unique)"
+    },
+    {
+     "label": "Vitesse",
+     "valeur": "9,2 / 10"
+    },
+    {
+     "label": "Accélération",
+     "valeur": "8,9 / 10"
+    }
+   ],
+   "securite": "Starfish Island est une résidence fermée et gardée : arrive par la mer pour éviter la sécurité.",
+   "methode": [
+    "Scanne les 10 tags « No Flusher » de Vice Beach avec l'appli WAiNK It (voir la collection dédiée).",
+    "Cal t'envoie ensuite l'adresse d'une planque : lis le mot à droite de la porte du garage, le code est au dos (8554013).",
+    "Examine les indices dans la planque : ils mènent à la maison d'Andrew Node.",
+    "Vole un bateau aux pontons à l'ouest de la planque, accoste au ponton de la maison (côté sud, vers le centre, en forme de L inversé).",
+    "Contourne la maison par la gauche : le garage blanc à droite abrite la voiture. Sors de l'île puis fais-la immatriculer chez Randy."
+   ],
+   "conseils": [
+    "Prévois 70 000 $ et une place libre au garage avant de la voler."
+   ],
+   "lieux": [
+    {
+     "x": 536,
+     "y": 497.3,
+     "approx": true,
+     "note": "Maison d'Andrew Node, garage blanc",
+     "zone": "Starfish Island",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PC Gamer — Truffade Thrax d'Andrew Node",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-truffade-thrax-andrew-node-no-flusher/",
+     "date": "2026-11-26"
+    },
+    {
+     "titre": "PC Gamer — les voitures les plus rapides de GTA 6",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cars-list/",
+     "date": "2026-11-27"
+    }
+   ],
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "progen-royal-ruby-emerus",
+   "categorie": "vehicules-rares",
+   "titre": "Progen Royal Ruby Emerus",
+   "sousTitre": "Supercar · meilleur rapport effort / vitesse",
+   "rarete": "Supercar",
+   "statut": "confirme",
+   "fiche": "vehicules/progen-emerus",
+   "infos": [
+    {
+     "label": "Vitesse",
+     "valeur": "8,6 / 10"
+    },
+    {
+     "label": "Accélération",
+     "valeur": "8,4 / 10"
+    },
+    {
+     "label": "Tenue de route",
+     "valeur": "8,4 / 10"
+    }
+   ],
+   "securite": "Aucune : déverrouillée et sans traceur.",
+   "methode": [
+    "Rends-toi dans le garage du centre de Vespucci Island et pars avec."
+   ],
+   "lieux": [
+    {
+     "x": 527.5,
+     "y": 472.7,
+     "approx": true,
+     "note": "Garage au centre de Vespucci Island (position approximative)",
+     "zone": "Rialto Islands",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PC Gamer — les voitures les plus rapides de GTA 6",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cars-list/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "progen-black-widow-emerus",
+   "categorie": "vehicules-rares",
+   "titre": "Progen Black Widow Emerus",
+   "sousTitre": "Supercar · cachée dans un conteneur",
+   "rarete": "Supercar",
+   "statut": "confirme",
+   "fiche": "vehicules/progen-emerus",
+   "infos": [
+    {
+     "label": "Vitesse",
+     "valeur": "8,9 / 10"
+    },
+    {
+     "label": "Accélération",
+     "valeur": "8,6 / 10"
+    },
+    {
+     "label": "Déblocage",
+     "valeur": "Chapitre 3"
+    }
+   ],
+   "securite": "Enfermée dans un conteneur : il faut l'outil de découpe.",
+   "methode": [
+    "Obtiens l'outil de découpe (chapitre 3).",
+    "Ouvre le conteneur jaune SCOOP dans l'angle nord-est de Port Vice City."
+   ],
+   "lieux": [
+    {
+     "x": 534.5,
+     "y": 528.3,
+     "approx": true,
+     "note": "Conteneur jaune SCOOP, angle nord-est du port",
+     "zone": "Port Vice City",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PC Gamer — les voitures les plus rapides de GTA 6",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cars-list/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "grotti-dolce-vita-rsx",
+   "categorie": "vehicules-rares",
+   "titre": "Grotti Dolce Vita RSX",
+   "sousTitre": "Supercar nerveuse",
+   "rarete": "Supercar",
+   "statut": "confirme",
+   "fiche": "vehicules/grotti-dolce-vita-rsx",
+   "infos": [
+    {
+     "label": "Vitesse",
+     "valeur": "8,6 / 10"
+    },
+    {
+     "label": "Accélération",
+     "valeur": "8,7 / 10"
+    },
+    {
+     "label": "Déblocage",
+     "valeur": "Chapitre 3"
+    }
+   ],
+   "securite": "Verrouillée : il faut le cloneur de clés.",
+   "methode": [
+    "Débloque le cloneur de clés (chapitre 3).",
+    "Rends-toi au garage du nord-ouest de Vespucci Island."
+   ],
+   "lieux": [
+    {
+     "x": 527.5,
+     "y": 472.7,
+     "approx": true,
+     "note": "Garage au nord-ouest de Vespucci Island (position approximative)",
+     "zone": "Rialto Islands",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PC Gamer — les voitures les plus rapides de GTA 6",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cars-list/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "bravado-banshee",
+   "categorie": "vehicules-rares",
+   "titre": "Bravado Banshee",
+   "sousTitre": "Cabriolet à bande blanche · commande de Randy",
+   "rarete": "Commande",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Rachat par Randy",
+     "valeur": "3 150 $"
+    },
+    {
+     "label": "Commande",
+     "valeur": "Liste de souhaits de Randy"
+    },
+    {
+     "label": "Outil",
+     "valeur": "Cloneur de clés"
+    },
+    {
+     "label": "Trophée",
+     "valeur": "Capitol Offense"
+    }
+   ],
+   "securite": "Exposée en vitrine : il faut défoncer la baie vitrée pour sortir, ce qui peut l'abîmer.",
+   "methode": [
+    "Entre dans le showroom Sunrise Premium Autos, à la pointe nord de Southside.",
+    "Monte à bord, utilise le cloneur de clés et traverse la vitrine.",
+    "Fais réparer les dégâts avant de la livrer."
+   ],
+   "conseils": [
+    "Il y a deux showrooms côte à côte : l'autre contient des Pfister Growler, aussi demandées par Randy."
+   ],
+   "lieux": [
+    {
+     "x": 461.5,
+     "y": 569.7,
+     "approx": false,
+     "note": "Showroom, pointe nord de Southside",
+     "gtadb": "L1593",
+     "lieuGtadb": "Sunrise Premium Autos, El Joven Blvd, Southside, Vice City",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PC Gamer — voler la Bravado Banshee",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bravado-banshee-location/",
+     "date": "2026-11-26"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-26"
+  },
+  {
+   "id": "assassin-nipper-38",
+   "categorie": "armes-uniques",
+   "titre": "Assassin Nipper .38",
+   "sousTitre": "Revolver avec silencieux · gratuit",
+   "rarete": "Unique",
+   "statut": "confirme",
+   "fiche": "armes/assassin-nipper-38",
+   "infos": [
+    {
+     "label": "Prix",
+     "valeur": "Gratuit"
+    },
+    {
+     "label": "Accessoire",
+     "valeur": "Silencieux"
+    },
+    {
+     "label": "Dès le",
+     "valeur": "Chapitre 1"
+    }
+   ],
+   "securite": "Aucun combat.",
+   "methode": [
+    "Rends-toi en bateau à la pointe sud de l'île est des Permit Keys, près de la base militaire.",
+    "Active le mode Focus pour repérer la cache dans l'épave."
+   ],
+   "lieux": [
+    {
+     "x": 331.6,
+     "y": 710.7,
+     "approx": false,
+     "note": "Épave, pointe sud de l'île est",
+     "gtadb": "L3439",
+     "lieuGtadb": "Permit Keys, Mariana County",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PC Gamer — les meilleures armes uniques",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-weapons/",
+     "date": "2026-11-24"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-24"
+  },
+  {
+   "id": "scrapper-vf5c",
+   "categorie": "armes-uniques",
+   "titre": "Scrapper VF5C",
+   "sousTitre": "Pistolet-mitrailleur silencieux",
+   "rarete": "Unique",
+   "statut": "confirme",
+   "fiche": "armes/scrapper-vf5c",
+   "infos": [
+    {
+     "label": "Prix",
+     "valeur": "Gratuit (planque à vider)"
+    },
+    {
+     "label": "Accessoires",
+     "valeur": "Silencieux, chargeur étendu"
+    }
+   ],
+   "securite": "Planque du gang Kolt gardée : opération illégale à mener.",
+   "methode": [
+    "Monte au dernier étage du La Cascara Motel par l'escalier sud, moins gardé.",
+    "Longe les coursives extérieures jusqu'à la pièce du coffre : l'arme est à côté."
+   ],
+   "lieux": [
+    {
+     "x": 297.6,
+     "y": 387.9,
+     "approx": false,
+     "note": "Dernier étage, près du coffre",
+     "gtadb": "L806",
+     "lieuGtadb": "La Cascara Motel, Port Gellhorn",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PC Gamer — les meilleures armes uniques",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-weapons/",
+     "date": "2026-11-24"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-24"
+  },
+  {
+   "id": "kingfishers-laird-350",
+   "categorie": "armes-uniques",
+   "titre": "Kingfishers Laird 350",
+   "sousTitre": "Fusil de précision à verrou",
+   "rarete": "Unique",
+   "statut": "confirme",
+   "fiche": "armes/kingfishers-laird-350",
+   "infos": [
+    {
+     "label": "Prix",
+     "valeur": "Gratuit (planque)"
+    },
+    {
+     "label": "Dès le",
+     "valeur": "Chapitre 1"
+    }
+   ],
+   "securite": "Planque des Kingfishers, peu défendue. Attention au tigre.",
+   "methode": [
+    "Vide la planque des Kingfishers : l'arme y est exposée."
+   ],
+   "lieux": [
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "Planque des Kingfishers (position non relevée par la source)",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PC Gamer — les meilleures armes uniques",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-weapons/",
+     "date": "2026-11-24"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-24"
+  },
+  {
+   "id": "kolt-associates-556",
+   "categorie": "armes-uniques",
+   "titre": "Kolt & Associates 556",
+   "sousTitre": "Fusil d'assaut précis",
+   "rarete": "Unique",
+   "statut": "confirme",
+   "fiche": "armes/kolt-associates-556",
+   "infos": [
+    {
+     "label": "Prix",
+     "valeur": "Gratuit (planque)"
+    }
+   ],
+   "securite": "Petite planque Kolt : combat court, fuite facile.",
+   "methode": [
+    "Entre dans la planque Kolt : l'arme est dans une vitrine sur la table de la cuisine, près du coffre à pilules."
+   ],
+   "lieux": [
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "Planque Kolt (position non relevée par la source)",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PC Gamer — les meilleures armes uniques",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-weapons/",
+     "date": "2026-11-24"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-24"
+  },
+  {
+   "id": "tags-no-flusher",
+   "categorie": "collections",
+   "titre": "Tags « No Flusher »",
+   "sousTitre": "10 graffitis de toilettes bleues à scanner",
+   "rarete": "Collection",
+   "statut": "a-verifier",
+   "infos": [
+    {
+     "label": "Nombre",
+     "valeur": "15 tags dans Vice-Dale (PowerPyx) ; PC Gamer en décrit 10 pour la quête de Cal"
+    },
+    {
+     "label": "Outil",
+     "valeur": "Appli WAiNK It"
+    },
+    {
+     "label": "Récompense",
+     "valeur": "Accès au Truffade Thrax d'Andrew Node"
+    }
+   ],
+   "securite": "Aucune : ils sont au sol, sur les trottoirs de Vice Beach.",
+   "methode": [
+    "Ouvre l'appli WAiNK It et scanne chaque petit symbole de toilettes bleues.",
+    "Après le premier, Cal lance une conversation complotiste. Après le dixième, il t'envoie l'adresse de la planque."
+   ],
+   "lieux": [
+    {
+     "x": 566.8,
+     "y": 516.6,
+     "approx": false,
+     "note": "1 · Au sud-est de Nola, trottoir côté ouest",
+     "gtadb": "L4838",
+     "lieuGtadb": "Nola, Ocean Beach, Vice Beach",
+     "photo": null
+    },
+    {
+     "x": 566,
+     "y": 489.9,
+     "approx": true,
+     "note": "2 · À l'est de Podium Sports, trottoir sud vers la plage",
+     "zone": "Ocean Beach",
+     "photo": null
+    },
+    {
+     "x": 562.9,
+     "y": 507.9,
+     "approx": false,
+     "note": "3 · Bout est du pont vers Waxman Island, trottoir sud",
+     "gtadb": "L3064",
+     "lieuGtadb": "LTD Gas Station, Ocean Beach, Vice Beach",
+     "photo": null
+    },
+    {
+     "x": 566,
+     "y": 489.9,
+     "approx": true,
+     "note": "4 · À l'est d'Aural Expert, au nord de Venus Fitness",
+     "zone": "Ocean Beach",
+     "photo": null
+    },
+    {
+     "x": 572.1,
+     "y": 496.6,
+     "approx": false,
+     "note": "5 · Devant le bar Banana Hole",
+     "gtadb": "L43",
+     "lieuGtadb": "The Banana Hole, Shore Dr, Ocean Beach, Vice Beach",
+     "photo": null
+    },
+    {
+     "x": 566,
+     "y": 489.9,
+     "approx": true,
+     "note": "6 · Extrémité sud du grand parc de Vice Beach",
+     "zone": "Ocean Beach",
+     "photo": null
+    },
+    {
+     "x": 566,
+     "y": 489.9,
+     "approx": true,
+     "note": "7 · À l'ouest de Podium Sports, vers le rond-point",
+     "zone": "Ocean Beach",
+     "photo": null
+    },
+    {
+     "x": 562.5,
+     "y": 499.6,
+     "approx": false,
+     "note": "8 · À l'est de la banque Shorefront, au sud d'Easy Electronics",
+     "gtadb": "L67",
+     "lieuGtadb": "?, Shorefront Ave, Ocean Beach, Vice Beach",
+     "photo": null
+    },
+    {
+     "x": 567,
+     "y": 448.3,
+     "approx": true,
+     "note": "9 · Au nord de Marshal's Jewelry, bout est du grand parking",
+     "zone": "Washington Beach",
+     "photo": null
+    },
+    {
+     "x": 567,
+     "y": 448.3,
+     "approx": true,
+     "note": "10 · Carrefour d'Oldby Island, face à Ron Gas",
+     "zone": "Washington Beach",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PC Gamer — Truffade Thrax d'Andrew Node",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-truffade-thrax-andrew-node-no-flusher/",
+     "date": "2026-11-26"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-26"
+  },
+  {
+   "id": "personnes-disparues",
+   "categorie": "collections",
+   "spoiler": "complet",
+   "titre": "Personnes disparues",
+   "sousTitre": "Enquête : le tueur en série de Port Gellhorn",
+   "rarete": "Quête",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Disponible",
+     "valeur": "Dès le chapitre 1 (fin au chapitre 2)"
+    },
+    {
+     "label": "Récompense",
+     "valeur": "Relation du couple au maximum, lunettes du tueur (cosmétique)"
+    },
+    {
+     "label": "100 %",
+     "valeur": "Obligatoire"
+    }
+   ],
+   "securite": "Le combat final est dangereux si tu y vas seul : le tueur enlève ton partenaire.",
+   "methode": [
+    "Commence par les affiches dans le hall du Starlet Motel, ou directement par l'entrepôt abandonné près du garage de Mo (passage par une trappe).",
+    "Dans la pièce rouge, inspecte les trois casiers : les « photos inquiétantes » arrivent dans la galerie du téléphone.",
+    "Retrouve les trois victimes ci-dessous et appelle la ligne d'info du comté de Kelly après chaque découverte.",
+    "Retourne à l'entrepôt pour le rendez-vous : à deux, ton partenaire te sauve ; seul, il faudra le libérer dans une mine du comté de Lummox."
+   ],
+   "lieux": [
+    {
+     "x": 344.3,
+     "y": 403.4,
+     "approx": false,
+     "note": "Affiches dans le hall (début au chapitre 2)",
+     "gtadb": "L304",
+     "lieuGtadb": "Starlet Motel, Historic Route 628, Kelly County",
+     "photo": null
+    },
+    {
+     "x": 310.6,
+     "y": 409.6,
+     "approx": false,
+     "note": "Entrepôt abandonné près du garage de Mo : salle des trophées",
+     "gtadb": "L348",
+     "lieuGtadb": "Watkins Auto Parts, Port Gellhorn",
+     "photo": null
+    },
+    {
+     "x": 318.6,
+     "y": 370.6,
+     "approx": false,
+     "note": "Patrick Murray · parc de mobil-homes au nord du château d'eau, à l'ouest de Hank's Waffles",
+     "gtadb": "L310",
+     "lieuGtadb": "Hank's Waffles, Port Gellhorn",
+     "photo": null
+    },
+    {
+     "x": 306.9,
+     "y": 387.7,
+     "approx": false,
+     "note": "Susanne Keeble · coffre de la DeVanity rose (plaque PRTYGRL), casse face au drive-in",
+     "gtadb": "L3658",
+     "lieuGtadb": "Gellhorn Drive-In Theatre, Port Gellhorn",
+     "photo": null
+    },
+    {
+     "x": 275.7,
+     "y": 409.6,
+     "approx": false,
+     "note": "Donald Miller · voiture immergée dans une crique au sud-est du hangar",
+     "gtadb": "L3434",
+     "lieuGtadb": "Wild Hog Point, Kelly County",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PC Gamer — Personnes disparues",
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-missing-persons-locations/",
+     "date": "2026-11-26"
+    }
+   ],
+   "verifieLe": "2026-11-26"
+  },
+  {
+   "id": "crocodile-unique",
+   "categorie": "animaux",
+   "titre": "Crocodile unique",
+   "sousTitre": "Spécimen unique · Grassrivers",
+   "rarete": "Spécimen unique",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Type",
+     "valeur": "Spécimen unique"
+    },
+    {
+     "label": "Carnet",
+     "valeur": "Faune"
+    }
+   ],
+   "securite": "Animal dangereux : il attaque si tu approches.",
+   "methode": [
+    "Repère l'animal aux jumelles (roue des armes) ou approche-le en mode Focus (L2/LT), puis maintiens R1/RB pour l'étudier : il s'ajoute à ton carnet de faune."
+   ],
+   "lieux": [
+    {
+     "x": 403.4,
+     "y": 652.5,
+     "approx": true,
+     "note": "Île au nord de la grande île à l'ouest de Pelican Valley, au sud-ouest du Sunrise RV Park (approx.)",
+     "gtadb": "L265",
+     "lieuGtadb": "Sunrise RV Park, Mariana County",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "GameSpot — tous les animaux de GTA 6 et leurs emplacements",
+     "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "panthere-unique",
+   "categorie": "animaux",
+   "titre": "Panthère unique",
+   "sousTitre": "Spécimen unique · Belpoint Island",
+   "rarete": "Spécimen unique",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Type",
+     "valeur": "Spécimen unique"
+    },
+    {
+     "label": "Carnet",
+     "valeur": "Faune"
+    }
+   ],
+   "securite": "Animal dangereux : il attaque si tu approches.",
+   "methode": [
+    "Repère l'animal aux jumelles (roue des armes) ou approche-le en mode Focus (L2/LT), puis maintiens R1/RB pour l'étudier : il s'ajoute à ton carnet de faune."
+   ],
+   "lieux": [
+    {
+     "x": 264.3,
+     "y": 527.6,
+     "approx": true,
+     "note": "Belpoint Island, à l'ouest de Capri",
+     "zone": "Belpoint",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "GameSpot — tous les animaux de GTA 6 et leurs emplacements",
+     "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "alligator-des-marais-unique",
+   "categorie": "animaux",
+   "titre": "Alligator des marais unique",
+   "sousTitre": "Spécimen unique · Buckskin Swamp",
+   "rarete": "Spécimen unique",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Type",
+     "valeur": "Spécimen unique"
+    },
+    {
+     "label": "Carnet",
+     "valeur": "Faune"
+    }
+   ],
+   "securite": "Animal dangereux : il attaque si tu approches.",
+   "methode": [
+    "Repère l'animal aux jumelles (roue des armes) ou approche-le en mode Focus (L2/LT), puis maintiens R1/RB pour l'étudier : il s'ajoute à ton carnet de faune."
+   ],
+   "lieux": [
+    {
+     "x": 391.8,
+     "y": 467.2,
+     "approx": false,
+     "note": "Buckskin Swamp, comté de Kelly",
+     "gtadb": "L4094",
+     "lieuGtadb": "Buckskin Swamp",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "GameSpot — tous les animaux de GTA 6 et leurs emplacements",
+     "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "sanglier-unique",
+   "categorie": "animaux",
+   "titre": "Sanglier unique",
+   "sousTitre": "Spécimen unique · Port Gellhorn",
+   "rarete": "Spécimen unique",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Type",
+     "valeur": "Spécimen unique"
+    },
+    {
+     "label": "Carnet",
+     "valeur": "Faune"
+    }
+   ],
+   "securite": null,
+   "methode": [
+    "Repère l'animal aux jumelles (roue des armes) ou approche-le en mode Focus (L2/LT), puis maintiens R1/RB pour l'étudier : il s'ajoute à ton carnet de faune."
+   ],
+   "lieux": [
+    {
+     "x": 282.8,
+     "y": 410.4,
+     "approx": true,
+     "note": "À l'ouest de l'aérodrome de Port Gellhorn (approx.)",
+     "gtadb": "L1554",
+     "lieuGtadb": "Wild Hog Airfield, Port Gellhorn",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "GameSpot — tous les animaux de GTA 6 et leurs emplacements",
+     "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "renard-blanc-unique",
+   "categorie": "animaux",
+   "titre": "Renard blanc unique",
+   "sousTitre": "Spécimen unique · Selkie Hole",
+   "rarete": "Spécimen unique",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Type",
+     "valeur": "Spécimen unique"
+    },
+    {
+     "label": "Carnet",
+     "valeur": "Faune"
+    }
+   ],
+   "securite": null,
+   "methode": [
+    "Repère l'animal aux jumelles (roue des armes) ou approche-le en mode Focus (L2/LT), puis maintiens R1/RB pour l'étudier : il s'ajoute à ton carnet de faune."
+   ],
+   "lieux": [
+    {
+     "x": 383.2,
+     "y": 442.2,
+     "approx": true,
+     "note": "Selkie Hole, près d'Emerald Springs (approx.)",
+     "zone": "Emerald Springs",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "GameSpot — tous les animaux de GTA 6 et leurs emplacements",
+     "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "cerf-unique",
+   "categorie": "animaux",
+   "titre": "Cerf unique",
+   "sousTitre": "Spécimen unique · San Malo Bay",
+   "rarete": "Spécimen unique",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Type",
+     "valeur": "Spécimen unique"
+    },
+    {
+     "label": "Carnet",
+     "valeur": "Faune"
+    }
+   ],
+   "securite": null,
+   "methode": [
+    "Repère l'animal aux jumelles (roue des armes) ou approche-le en mode Focus (L2/LT), puis maintiens R1/RB pour l'étudier : il s'ajoute à ton carnet de faune."
+   ],
+   "lieux": [
+    {
+     "x": 331.3,
+     "y": 290.1,
+     "approx": false,
+     "note": "San Malo Bay, au nord-est de Grayson",
+     "gtadb": "L3438",
+     "lieuGtadb": "San Malo Bay, Lummox County",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "GameSpot — tous les animaux de GTA 6 et leurs emplacements",
+     "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "coyote-unique",
+   "categorie": "animaux",
+   "titre": "Coyote unique",
+   "sousTitre": "Spécimen unique · comté de Leonard",
+   "rarete": "Spécimen unique",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Type",
+     "valeur": "Spécimen unique"
+    },
+    {
+     "label": "Carnet",
+     "valeur": "Faune"
+    }
+   ],
+   "securite": null,
+   "methode": [
+    "Repère l'animal aux jumelles (roue des armes) ou approche-le en mode Focus (L2/LT), puis maintiens R1/RB pour l'étudier : il s'ajoute à ton carnet de faune."
+   ],
+   "lieux": [
+    {
+     "x": 470.2,
+     "y": 422.2,
+     "approx": true,
+     "note": "Champ au nord de l'aérodrome du comté, au nord de Belville et au sud du lac Leonida (approx.)",
+     "zone": "Belville",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "GameSpot — tous les animaux de GTA 6 et leurs emplacements",
+     "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "ours-noir-unique",
+   "categorie": "animaux",
+   "titre": "Ours noir unique",
+   "sousTitre": "Spécimen unique · Hamlet",
+   "rarete": "Spécimen unique",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Type",
+     "valeur": "Spécimen unique"
+    },
+    {
+     "label": "Carnet",
+     "valeur": "Faune"
+    }
+   ],
+   "securite": "Animal dangereux : il attaque si tu approches.",
+   "methode": [
+    "Repère l'animal aux jumelles (roue des armes) ou approche-le en mode Focus (L2/LT), puis maintiens R1/RB pour l'étudier : il s'ajoute à ton carnet de faune."
+   ],
+   "lieux": [
+    {
+     "x": 415.2,
+     "y": 617.1,
+     "approx": false,
+     "note": "Près du Boone Speedway, à Hamlet",
+     "gtadb": "L1570",
+     "lieuGtadb": "Boone Speedway, Hamlet",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "GameSpot — tous les animaux de GTA 6 et leurs emplacements",
+     "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "alligator-albinos",
+   "categorie": "animaux",
+   "titre": "Alligator américain albinos",
+   "sousTitre": "Variante ",
+   "rarete": "Variante",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Type",
+     "valeur": "Variante"
+    },
+    {
+     "label": "Carnet",
+     "valeur": "Faune"
+    }
+   ],
+   "securite": "Animal dangereux : il attaque si tu approches.",
+   "methode": [
+    "Repère l'animal aux jumelles (roue des armes) ou approche-le en mode Focus (L2/LT), puis maintiens R1/RB pour l'étudier : il s'ajoute à ton carnet de faune."
+   ],
+   "lieux": [
+    {
+     "x": 450.3,
+     "y": 364.1,
+     "approx": false,
+     "note": "Lac Leonida",
+     "gtadb": "L1000",
+     "lieuGtadb": "Lake Leonida, Leonard County",
+     "photo": null
+    },
+    {
+     "x": 531.3,
+     "y": 562.9,
+     "approx": true,
+     "note": "Gloriana Key",
+     "zone": "Gloriana Key",
+     "photo": null
+    },
+    {
+     "x": 403.4,
+     "y": 652.5,
+     "approx": false,
+     "note": "Grassrivers, apparition rare",
+     "gtadb": "L265",
+     "lieuGtadb": "Sunrise RV Park, Mariana County",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "GameSpot — tous les animaux de GTA 6 et leurs emplacements",
+     "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "caiman-albinos",
+   "categorie": "animaux",
+   "titre": "Caïman à lunettes albinos",
+   "sousTitre": "Variante ",
+   "rarete": "Variante",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Type",
+     "valeur": "Variante"
+    },
+    {
+     "label": "Carnet",
+     "valeur": "Faune"
+    }
+   ],
+   "securite": null,
+   "methode": [
+    "Repère l'animal aux jumelles (roue des armes) ou approche-le en mode Focus (L2/LT), puis maintiens R1/RB pour l'étudier : il s'ajoute à ton carnet de faune."
+   ],
+   "lieux": [
+    {
+     "x": 427.9,
+     "y": 612.3,
+     "approx": true,
+     "note": "Sous le pont à l'ouest de Hamlet (Route 82)",
+     "zone": "Hamlet",
+     "photo": null
+    },
+    {
+     "x": 391.8,
+     "y": 467.2,
+     "approx": false,
+     "note": "Rivière au sud-ouest de Buckskin Swamp",
+     "gtadb": "L4094",
+     "lieuGtadb": "Buckskin Swamp",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "GameSpot — tous les animaux de GTA 6 et leurs emplacements",
+     "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "panthere-noire",
+   "categorie": "animaux",
+   "titre": "Panthère noire de Leonida",
+   "sousTitre": "Variante  · Grassrivers",
+   "rarete": "Variante",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Type",
+     "valeur": "Variante"
+    },
+    {
+     "label": "Carnet",
+     "valeur": "Faune"
+    }
+   ],
+   "securite": "Animal dangereux : il attaque si tu approches.",
+   "methode": [
+    "Repère l'animal aux jumelles (roue des armes) ou approche-le en mode Focus (L2/LT), puis maintiens R1/RB pour l'étudier : il s'ajoute à ton carnet de faune."
+   ],
+   "lieux": [
+    {
+     "x": 403.4,
+     "y": 652.5,
+     "approx": false,
+     "note": "Île au nord-ouest du RV Park, à l'est d'un petit hameau au milieu du marais",
+     "gtadb": "L265",
+     "lieuGtadb": "Sunrise RV Park, Mariana County",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "GameSpot — tous les animaux de GTA 6 et leurs emplacements",
+     "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "lynx-noir",
+   "categorie": "animaux",
+   "titre": "Lynx noir de Leonida",
+   "sousTitre": "Variante  · Bobcat Key",
+   "rarete": "Variante",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Type",
+     "valeur": "Variante"
+    },
+    {
+     "label": "Carnet",
+     "valeur": "Faune"
+    }
+   ],
+   "securite": null,
+   "methode": [
+    "Repère l'animal aux jumelles (roue des armes) ou approche-le en mode Focus (L2/LT), puis maintiens R1/RB pour l'étudier : il s'ajoute à ton carnet de faune."
+   ],
+   "lieux": [
+    {
+     "x": 309.4,
+     "y": 559.7,
+     "approx": false,
+     "note": "Centre de l'île, au nord de la route circulaire, là où la mer rejoint la route",
+     "gtadb": "L1068",
+     "lieuGtadb": "Bobcat Key, Mariana County",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "GameSpot — tous les animaux de GTA 6 et leurs emplacements",
+     "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "renard-dore",
+   "categorie": "animaux",
+   "titre": "Renard doré",
+   "sousTitre": "Variante  · sud du comté de Kelly",
+   "rarete": "Variante",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Type",
+     "valeur": "Variante"
+    },
+    {
+     "label": "Carnet",
+     "valeur": "Faune"
+    }
+   ],
+   "securite": null,
+   "methode": [
+    "Repère l'animal aux jumelles (roue des armes) ou approche-le en mode Focus (L2/LT), puis maintiens R1/RB pour l'étudier : il s'ajoute à ton carnet de faune."
+   ],
+   "lieux": [
+    {
+     "x": 343.1,
+     "y": 475.8,
+     "approx": false,
+     "note": "Au nord-est du bar Hog House, près du panier de basket",
+     "gtadb": "L510",
+     "lieuGtadb": "Hog House, Kelly County",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "GameSpot — tous les animaux de GTA 6 et leurs emplacements",
+     "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "renard-noir",
+   "categorie": "animaux",
+   "titre": "Renard noir",
+   "sousTitre": "Variante ",
+   "rarete": "Variante",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Type",
+     "valeur": "Variante"
+    },
+    {
+     "label": "Carnet",
+     "valeur": "Faune"
+    }
+   ],
+   "securite": null,
+   "methode": [
+    "Repère l'animal aux jumelles (roue des armes) ou approche-le en mode Focus (L2/LT), puis maintiens R1/RB pour l'étudier : il s'ajoute à ton carnet de faune."
+   ],
+   "lieux": [
+    {
+     "x": 357,
+     "y": 613.3,
+     "approx": true,
+     "note": "Île au nord de la ville, près de la station radar",
+     "zone": "Watson Bay",
+     "photo": null
+    },
+    {
+     "x": 531.3,
+     "y": 562.9,
+     "approx": true,
+     "note": "Gloriana Key",
+     "zone": "Gloriana Key",
+     "photo": null
+    },
+    {
+     "x": 511.9,
+     "y": 394.3,
+     "approx": true,
+     "note": "Au nord de Waning Sands",
+     "zone": "Waning Sands",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "GameSpot — tous les animaux de GTA 6 et leurs emplacements",
+     "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "coyote-argente",
+   "categorie": "animaux",
+   "titre": "Coyote argenté",
+   "sousTitre": "Variante ",
+   "rarete": "Variante",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Type",
+     "valeur": "Variante"
+    },
+    {
+     "label": "Carnet",
+     "valeur": "Faune"
+    }
+   ],
+   "securite": null,
+   "methode": [
+    "Repère l'animal aux jumelles (roue des armes) ou approche-le en mode Focus (L2/LT), puis maintiens R1/RB pour l'étudier : il s'ajoute à ton carnet de faune."
+   ],
+   "lieux": [
+    {
+     "x": 357,
+     "y": 613.3,
+     "approx": true,
+     "note": "Petit secteur de marais entre Watson Bay et Hamlet",
+     "zone": "Watson Bay",
+     "photo": null
+    },
+    {
+     "x": 391.8,
+     "y": 467.2,
+     "approx": false,
+     "note": "Au sud-ouest de Buckskin Swamp, près du pont",
+     "gtadb": "L4094",
+     "lieuGtadb": "Buckskin Swamp",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "GameSpot — tous les animaux de GTA 6 et leurs emplacements",
+     "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "coyote-noir",
+   "categorie": "animaux",
+   "titre": "Coyote noir",
+   "sousTitre": "Variante ",
+   "rarete": "Variante",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Type",
+     "valeur": "Variante"
+    },
+    {
+     "label": "Carnet",
+     "valeur": "Faune"
+    }
+   ],
+   "securite": null,
+   "methode": [
+    "Repère l'animal aux jumelles (roue des armes) ou approche-le en mode Focus (L2/LT), puis maintiens R1/RB pour l'étudier : il s'ajoute à ton carnet de faune."
+   ],
+   "lieux": [
+    {
+     "x": 357,
+     "y": 613.3,
+     "approx": true,
+     "note": "Au nord de Watson Bay, près de la station radar",
+     "zone": "Watson Bay",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "GameSpot — tous les animaux de GTA 6 et leurs emplacements",
+     "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "raton-laveur-albinos",
+   "categorie": "animaux",
+   "titre": "Raton laveur albinos",
+   "sousTitre": "Variante  · comté de Kelly",
+   "rarete": "Variante",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Type",
+     "valeur": "Variante"
+    },
+    {
+     "label": "Carnet",
+     "valeur": "Faune"
+    }
+   ],
+   "securite": null,
+   "methode": [
+    "Repère l'animal aux jumelles (roue des armes) ou approche-le en mode Focus (L2/LT), puis maintiens R1/RB pour l'étudier : il s'ajoute à ton carnet de faune."
+   ],
+   "lieux": [
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "Le long de la rivière Saputka, au nord-ouest de Walker Farm",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "GameSpot — tous les animaux de GTA 6 et leurs emplacements",
+     "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "loutre-blanche",
+   "categorie": "animaux",
+   "titre": "Loutre blanche",
+   "sousTitre": "Variante  · comté de Kelly",
+   "rarete": "Variante",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Type",
+     "valeur": "Variante"
+    },
+    {
+     "label": "Carnet",
+     "valeur": "Faune"
+    }
+   ],
+   "securite": null,
+   "methode": [
+    "Repère l'animal aux jumelles (roue des armes) ou approche-le en mode Focus (L2/LT), puis maintiens R1/RB pour l'étudier : il s'ajoute à ton carnet de faune."
+   ],
+   "lieux": [
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "À l'ouest du pont de Kelly River North, au nord-ouest de Graffiti Bridge",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "GameSpot — tous les animaux de GTA 6 et leurs emplacements",
+     "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "cerf-pie",
+   "categorie": "animaux",
+   "titre": "Cerf de Virginie pie",
+   "sousTitre": "Variante ",
+   "rarete": "Variante",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Type",
+     "valeur": "Variante"
+    },
+    {
+     "label": "Carnet",
+     "valeur": "Faune"
+    }
+   ],
+   "securite": null,
+   "methode": [
+    "Repère l'animal aux jumelles (roue des armes) ou approche-le en mode Focus (L2/LT), puis maintiens R1/RB pour l'étudier : il s'ajoute à ton carnet de faune."
+   ],
+   "lieux": [
+    {
+     "x": 472.8,
+     "y": 653.6,
+     "approx": false,
+     "note": "Corsair Key",
+     "gtadb": "L1825",
+     "lieuGtadb": "Corsair Key, Mariana County",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "GameSpot — tous les animaux de GTA 6 et leurs emplacements",
+     "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "dindon-blanc",
+   "categorie": "animaux",
+   "titre": "Dindon sauvage blanc",
+   "sousTitre": "Variante ",
+   "rarete": "Variante",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Type",
+     "valeur": "Variante"
+    },
+    {
+     "label": "Carnet",
+     "valeur": "Faune"
+    }
+   ],
+   "securite": null,
+   "methode": [
+    "Repère l'animal aux jumelles (roue des armes) ou approche-le en mode Focus (L2/LT), puis maintiens R1/RB pour l'étudier : il s'ajoute à ton carnet de faune."
+   ],
+   "lieux": [
+    {
+     "x": 335.2,
+     "y": 300.3,
+     "approx": true,
+     "note": "Grand groupe au nord-est de Grayson et à Bonanza",
+     "zone": "Grayson",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "GameSpot — tous les animaux de GTA 6 et leurs emplacements",
+     "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "iguane-super-rouge",
+   "categorie": "animaux",
+   "titre": "Iguane super rouge",
+   "sousTitre": "Variante ",
+   "rarete": "Variante",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Type",
+     "valeur": "Variante"
+    },
+    {
+     "label": "Carnet",
+     "valeur": "Faune"
+    }
+   ],
+   "securite": null,
+   "methode": [
+    "Repère l'animal aux jumelles (roue des armes) ou approche-le en mode Focus (L2/LT), puis maintiens R1/RB pour l'étudier : il s'ajoute à ton carnet de faune."
+   ],
+   "lieux": [
+    {
+     "x": 511.9,
+     "y": 394.3,
+     "approx": true,
+     "note": "Là où vivent les iguanes verts (très rare partout)",
+     "zone": "Waning Sands",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "GameSpot — tous les animaux de GTA 6 et leurs emplacements",
+     "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "iguane-bleu",
+   "categorie": "animaux",
+   "titre": "Iguane axanthique bleu",
+   "sousTitre": "Variante ",
+   "rarete": "Variante",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Type",
+     "valeur": "Variante"
+    },
+    {
+     "label": "Carnet",
+     "valeur": "Faune"
+    }
+   ],
+   "securite": null,
+   "methode": [
+    "Repère l'animal aux jumelles (roue des armes) ou approche-le en mode Focus (L2/LT), puis maintiens R1/RB pour l'étudier : il s'ajoute à ton carnet de faune."
+   ],
+   "lieux": [
+    {
+     "x": 479.8,
+     "y": 308.2,
+     "approx": true,
+     "note": "Millport",
+     "zone": "Millport",
+     "photo": null
+    },
+    {
+     "x": 511.9,
+     "y": 394.3,
+     "approx": true,
+     "note": "Côte de Waning Sands",
+     "zone": "Waning Sands",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "GameSpot — tous les animaux de GTA 6 et leurs emplacements",
+     "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "crocodile-mute",
+   "categorie": "animaux",
+   "titre": "Crocodile mutant",
+   "sousTitre": "Variante mutée · étang radioactif",
+   "rarete": "Mutant",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Type",
+     "valeur": "Mutant"
+    },
+    {
+     "label": "Carnet",
+     "valeur": "Faune"
+    }
+   ],
+   "securite": "Animal dangereux : il attaque si tu approches.",
+   "methode": [
+    "Repère l'animal aux jumelles (roue des armes) ou approche-le en mode Focus (L2/LT), puis maintiens R1/RB pour l'étudier : il s'ajoute à ton carnet de faune."
+   ],
+   "lieux": [
+    {
+     "x": 462.3,
+     "y": 623.8,
+     "approx": false,
+     "note": "Étang à l'ouest de la centrale de Tortoise Head, à l'est de Hamlet",
+     "gtadb": "L879",
+     "lieuGtadb": "Tortoise Head Power Plant (S), Peregrine Bay",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "GameSpot — tous les animaux de GTA 6 et leurs emplacements",
+     "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "canard-mute",
+   "categorie": "animaux",
+   "titre": "Canard mutant",
+   "sousTitre": "Variante mutée",
+   "rarete": "Mutant",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Type",
+     "valeur": "Mutant"
+    },
+    {
+     "label": "Carnet",
+     "valeur": "Faune"
+    }
+   ],
+   "securite": null,
+   "methode": [
+    "Repère l'animal aux jumelles (roue des armes) ou approche-le en mode Focus (L2/LT), puis maintiens R1/RB pour l'étudier : il s'ajoute à ton carnet de faune."
+   ],
+   "lieux": [
+    {
+     "x": 462.3,
+     "y": 623.8,
+     "approx": false,
+     "note": "Même étang, à l'ouest de la centrale",
+     "gtadb": "L879",
+     "lieuGtadb": "Tortoise Head Power Plant (S), Peregrine Bay",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "GameSpot — tous les animaux de GTA 6 et leurs emplacements",
+     "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "goeland-mute",
+   "categorie": "animaux",
+   "titre": "Goéland mutant",
+   "sousTitre": "Variante mutée",
+   "rarete": "Mutant",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Type",
+     "valeur": "Mutant"
+    },
+    {
+     "label": "Carnet",
+     "valeur": "Faune"
+    }
+   ],
+   "securite": null,
+   "methode": [
+    "Repère l'animal aux jumelles (roue des armes) ou approche-le en mode Focus (L2/LT), puis maintiens R1/RB pour l'étudier : il s'ajoute à ton carnet de faune."
+   ],
+   "lieux": [
+    {
+     "x": 462.3,
+     "y": 623.8,
+     "approx": false,
+     "note": "À l'ouest de la centrale de Tortoise Head",
+     "gtadb": "L879",
+     "lieuGtadb": "Tortoise Head Power Plant (S), Peregrine Bay",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "GameSpot — tous les animaux de GTA 6 et leurs emplacements",
+     "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "caniche-festif",
+   "categorie": "animaux",
+   "titre": "Caniche festif",
+   "sousTitre": "Chien unique · Key Lento",
+   "rarete": "Spécimen unique",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Type",
+     "valeur": "Spécimen unique"
+    },
+    {
+     "label": "Carnet",
+     "valeur": "Faune"
+    }
+   ],
+   "securite": null,
+   "methode": [
+    "Repère l'animal aux jumelles (roue des armes) ou approche-le en mode Focus (L2/LT), puis maintiens R1/RB pour l'étudier : il s'ajoute à ton carnet de faune."
+   ],
+   "lieux": [
+    {
+     "x": 433.5,
+     "y": 696.9,
+     "approx": true,
+     "note": "Maison de Noël, au nord du commissariat de Key Lento",
+     "zone": "Key Lento",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "GameSpot — tous les animaux de GTA 6 et leurs emplacements",
+     "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "tigre-du-bengale",
+   "categorie": "animaux",
+   "titre": "Tigre du Bengale",
+   "sousTitre": "Espèce exotique",
+   "rarete": "Espèce exotique",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Type",
+     "valeur": "Espèce exotique"
+    },
+    {
+     "label": "Carnet",
+     "valeur": "Faune"
+    }
+   ],
+   "securite": "Animal dangereux : il attaque si tu approches.",
+   "methode": [
+    "Repère l'animal aux jumelles (roue des armes) ou approche-le en mode Focus (L2/LT), puis maintiens R1/RB pour l'étudier : il s'ajoute à ton carnet de faune."
+   ],
+   "lieux": [
+    {
+     "x": 403.4,
+     "y": 652.5,
+     "approx": false,
+     "note": "Sunrise RV Park",
+     "gtadb": "L265",
+     "lieuGtadb": "Sunrise RV Park, Mariana County",
+     "photo": null
+    },
+    {
+     "x": 506,
+     "y": 577.9,
+     "approx": true,
+     "note": "Installation au sud de Catalan Key",
+     "zone": "Catalan Key",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "GameSpot — tous les animaux de GTA 6 et leurs emplacements",
+     "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "orque",
+   "categorie": "animaux",
+   "titre": "Orque",
+   "sousTitre": "Mammifère marin · Oceanarium",
+   "rarete": "Spécimen unique",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Type",
+     "valeur": "Spécimen unique"
+    },
+    {
+     "label": "Carnet",
+     "valeur": "Faune"
+    }
+   ],
+   "securite": null,
+   "methode": [
+    "Repère l'animal aux jumelles (roue des armes) ou approche-le en mode Focus (L2/LT), puis maintiens R1/RB pour l'étudier : il s'ajoute à ton carnet de faune.",
+    "Pour les espèces marines, plonge (équipement de plongée) ou observe depuis un bateau."
+   ],
+   "lieux": [
+    {
+     "x": 512.3,
+     "y": 566.9,
+     "approx": false,
+     "note": "Bassin principal des spectacles",
+     "gtadb": "L2026",
+     "lieuGtadb": "Vice City Oceanarium, Catalan Key",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "GameSpot — tous les animaux de GTA 6 et leurs emplacements",
+     "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "aigle-royal",
+   "categorie": "animaux",
+   "titre": "Aigle royal",
+   "sousTitre": "Rapace ",
+   "rarete": "Espèce",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Type",
+     "valeur": "Espèce"
+    },
+    {
+     "label": "Carnet",
+     "valeur": "Faune"
+    }
+   ],
+   "securite": null,
+   "methode": [
+    "Repère l'animal aux jumelles (roue des armes) ou approche-le en mode Focus (L2/LT), puis maintiens R1/RB pour l'étudier : il s'ajoute à ton carnet de faune."
+   ],
+   "lieux": [
+    {
+     "x": 404.8,
+     "y": 312.9,
+     "approx": false,
+     "note": "Sommet du mont Kalaga",
+     "gtadb": "L530",
+     "lieuGtadb": "Mount Kalaga, Lummox County",
+     "photo": null
+    },
+    {
+     "x": 330.7,
+     "y": 346.7,
+     "approx": false,
+     "note": "Deux points très rares à l'est du verger",
+     "gtadb": "L3816",
+     "lieuGtadb": "Farmer Scrumpy's Petting Zoo, Kelly County",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "GameSpot — tous les animaux de GTA 6 et leurs emplacements",
+     "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "python-birman",
+   "categorie": "animaux",
+   "titre": "Python birman",
+   "sousTitre": "Reptile invasif ",
+   "rarete": "Espèce",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Type",
+     "valeur": "Espèce"
+    },
+    {
+     "label": "Carnet",
+     "valeur": "Faune"
+    }
+   ],
+   "securite": "Animal dangereux : il attaque si tu approches.",
+   "methode": [
+    "Repère l'animal aux jumelles (roue des armes) ou approche-le en mode Focus (L2/LT), puis maintiens R1/RB pour l'étudier : il s'ajoute à ton carnet de faune."
+   ],
+   "lieux": [
+    {
+     "x": 391.8,
+     "y": 467.2,
+     "approx": false,
+     "note": "Près de The Chomp Stop",
+     "gtadb": "L4094",
+     "lieuGtadb": "Buckskin Swamp",
+     "photo": null
+    },
+    {
+     "x": 335.2,
+     "y": 300.3,
+     "approx": true,
+     "note": "Au sud de Grayson",
+     "zone": "Grayson",
+     "photo": null
+    },
+    {
+     "x": 511.9,
+     "y": 394.3,
+     "approx": true,
+     "note": "Plage au nord-est de Waning Sands",
+     "zone": "Waning Sands",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "GameSpot — tous les animaux de GTA 6 et leurs emplacements",
+     "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "raie-manta",
+   "categorie": "animaux",
+   "titre": "Raie manta océanique géante",
+   "sousTitre": "Vie marine · plongée",
+   "rarete": "Vie marine",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Type",
+     "valeur": "Vie marine"
+    },
+    {
+     "label": "Carnet",
+     "valeur": "Faune"
+    }
+   ],
+   "securite": null,
+   "methode": [
+    "Repère l'animal aux jumelles (roue des armes) ou approche-le en mode Focus (L2/LT), puis maintiens R1/RB pour l'étudier : il s'ajoute à ton carnet de faune.",
+    "Pour les espèces marines, plonge (équipement de plongée) ou observe depuis un bateau."
+   ],
+   "lieux": [
+    {
+     "x": 433.5,
+     "y": 696.9,
+     "approx": true,
+     "note": "Au sud-est de l'île, près du port nord-est (en plongée)",
+     "zone": "Key Lento",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "GameSpot — tous les animaux de GTA 6 et leurs emplacements",
+     "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "requin-marteau",
+   "categorie": "animaux",
+   "titre": "Grand requin-marteau",
+   "sousTitre": "Vie marine · plongée",
+   "rarete": "Vie marine",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Type",
+     "valeur": "Vie marine"
+    },
+    {
+     "label": "Carnet",
+     "valeur": "Faune"
+    }
+   ],
+   "securite": "Animal dangereux : il attaque si tu approches.",
+   "methode": [
+    "Repère l'animal aux jumelles (roue des armes) ou approche-le en mode Focus (L2/LT), puis maintiens R1/RB pour l'étudier : il s'ajoute à ton carnet de faune.",
+    "Pour les espèces marines, plonge (équipement de plongée) ou observe depuis un bateau."
+   ],
+   "lieux": [
+    {
+     "x": 433.5,
+     "y": 696.9,
+     "approx": true,
+     "note": "Au large des îlots de la côte sud (prévois un harpon)",
+     "zone": "Key Lento",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "GameSpot — tous les animaux de GTA 6 et leurs emplacements",
+     "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "lamantin",
+   "categorie": "animaux",
+   "titre": "Lamantin de Leonida",
+   "sousTitre": "Mammifère marin",
+   "rarete": "Vie marine",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Type",
+     "valeur": "Vie marine"
+    },
+    {
+     "label": "Carnet",
+     "valeur": "Faune"
+    }
+   ],
+   "securite": null,
+   "methode": [
+    "Repère l'animal aux jumelles (roue des armes) ou approche-le en mode Focus (L2/LT), puis maintiens R1/RB pour l'étudier : il s'ajoute à ton carnet de faune.",
+    "Pour les espèces marines, plonge (équipement de plongée) ou observe depuis un bateau."
+   ],
+   "lieux": [
+    {
+     "x": 433.5,
+     "y": 696.9,
+     "approx": true,
+     "note": "Près du bar La Medusa",
+     "zone": "Key Lento",
+     "photo": null
+    },
+    {
+     "x": 450.3,
+     "y": 364.1,
+     "approx": false,
+     "note": "Lac Leonida",
+     "gtadb": "L1000",
+     "lieuGtadb": "Lake Leonida, Leonard County",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "GameSpot — tous les animaux de GTA 6 et leurs emplacements",
+     "url": "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+     "date": "2026-11-27"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-27"
+  },
+  {
+   "id": "pegassi-vitello",
+   "categorie": "vehicules-rares",
+   "titre": "Pegassi Vitello",
+   "sousTitre": "Commande de Randy · 17 150 $",
+   "rarete": "Commande",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Rachat par Randy",
+     "valeur": "17 150 $ (moins les dégâts, plus un bonus si intacte)"
+    },
+    {
+     "label": "Déblocage",
+     "valeur": "Chapitre 3, après « Clonin' Keys, Makin' Gs »"
+    },
+    {
+     "label": "Outil",
+     "valeur": "Cloneur de clés"
+    }
+   ],
+   "securite": "Traceur avancé : la police arrive vite si tu traînes.",
+   "methode": [
+    "Garage de droite d'une villa à la pointe sud-est de Waning Sands. Sors par le portail.",
+    "Démarre-la avec le cloneur de clés, puis livre-la au garage de Randy (Balsero)."
+   ],
+   "conseils": [
+    "Les voitures de Randy ont un traceur avancé : livre-les vite à son garage de Balsero. Une station-service juste au nord permet de réparer avant la livraison."
+   ],
+   "lieux": [
+    {
+     "x": 511.9,
+     "y": 394.3,
+     "approx": true,
+     "note": "Garage de droite d'une villa à la pointe sud-est de Waning Sands. Sors par le portail.",
+     "zone": "Waning Sands",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Liste de souhaits de Randy",
+     "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "pegassi-infernus",
+   "categorie": "vehicules-rares",
+   "titre": "'96 Pegassi Infernus",
+   "sousTitre": "Commande de Randy · 15 600 $",
+   "rarete": "Commande",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Rachat par Randy",
+     "valeur": "15 600 $ (moins les dégâts, plus un bonus si intacte)"
+    },
+    {
+     "label": "Déblocage",
+     "valeur": "Chapitre 3, après « Clonin' Keys, Makin' Gs »"
+    },
+    {
+     "label": "Outil",
+     "valeur": "Cloneur de clés"
+    }
+   ],
+   "securite": "Fourrière gardée par la police : entre discrètement.",
+   "methode": [
+    "Fourrière de police dans un parking à étages : porte d'escalier côté sud, code 5270, puis 7e étage près de l'escalier.",
+    "Démarre-la avec le cloneur de clés, puis livre-la au garage de Randy (Balsero)."
+   ],
+   "conseils": [
+    "Les voitures de Randy ont un traceur avancé : livre-les vite à son garage de Balsero. Une station-service juste au nord permet de réparer avant la livraison."
+   ],
+   "lieux": [
+    {
+     "x": 491.9,
+     "y": 475.8,
+     "approx": true,
+     "note": "Fourrière de police dans un parking à étages : porte d'escalier côté sud, code 5270, puis 7e étage près de l'escalier.",
+     "zone": "Crosstown",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Liste de souhaits de Randy",
+     "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "buckingham-windsor-drop",
+   "categorie": "vehicules-rares",
+   "titre": "Buckingham Windsor Drop",
+   "sousTitre": "Commande de Randy · 7 100 $",
+   "rarete": "Commande",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Rachat par Randy",
+     "valeur": "7 100 $ (moins les dégâts, plus un bonus si intacte)"
+    },
+    {
+     "label": "Déblocage",
+     "valeur": "Chapitre 3, après « Clonin' Keys, Makin' Gs »"
+    },
+    {
+     "label": "Outil",
+     "valeur": "Cloneur de clés"
+    }
+   ],
+   "securite": "Traceur avancé : la police arrive vite si tu traînes.",
+   "methode": [
+    "Deux exemplaires dans la concession de Bayside : prends celui de l'angle nord-est et sors par le mur est.",
+    "Démarre-la avec le cloneur de clés, puis livre-la au garage de Randy (Balsero)."
+   ],
+   "conseils": [
+    "Les voitures de Randy ont un traceur avancé : livre-les vite à son garage de Balsero. Une station-service juste au nord permet de réparer avant la livraison."
+   ],
+   "lieux": [
+    {
+     "x": 504.4,
+     "y": 490.5,
+     "approx": true,
+     "note": "Concession de Bayside, à l'ouest de Dynamix Fitness (approx.)",
+     "gtadb": "L486",
+     "lieuGtadb": "Panos Plaza, Bayside, Vice City",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Liste de souhaits de Randy",
+     "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "pegassi-toros",
+   "categorie": "vehicules-rares",
+   "titre": "Pegassi Toros",
+   "sousTitre": "Commande de Randy · 13 250 $",
+   "rarete": "Commande",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Rachat par Randy",
+     "valeur": "13 250 $ (moins les dégâts, plus un bonus si intacte)"
+    },
+    {
+     "label": "Déblocage",
+     "valeur": "Chapitre 3, après « Clonin' Keys, Makin' Gs »"
+    },
+    {
+     "label": "Outil",
+     "valeur": "Cloneur de clés"
+    }
+   ],
+   "securite": "Traceur avancé : la police arrive vite si tu traînes.",
+   "methode": [
+    "Dans le showroom hexagonal du centre. Absent ? Sauvegarde et recharge pour renouveler les voitures exposées.",
+    "Démarre-la avec le cloneur de clés, puis livre-la au garage de Randy (Balsero)."
+   ],
+   "conseils": [
+    "Les voitures de Randy ont un traceur avancé : livre-les vite à son garage de Balsero. Une station-service juste au nord permet de réparer avant la livraison."
+   ],
+   "lieux": [
+    {
+     "x": 461.5,
+     "y": 569.7,
+     "approx": false,
+     "note": "Showrooms hexagonaux, angle nord-est de Southside",
+     "gtadb": "L1593",
+     "lieuGtadb": "Sunrise Premium Autos, El Joven Blvd, Southside, Vice City",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Liste de souhaits de Randy",
+     "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "pegassi-tempesta",
+   "categorie": "vehicules-rares",
+   "titre": "Pegassi Tempesta",
+   "sousTitre": "Commande de Randy · 16 300 $",
+   "rarete": "Commande",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Rachat par Randy",
+     "valeur": "16 300 $ (moins les dégâts, plus un bonus si intacte)"
+    },
+    {
+     "label": "Déblocage",
+     "valeur": "Chapitre 3, après « Clonin' Keys, Makin' Gs »"
+    },
+    {
+     "label": "Outil",
+     "valeur": "Cloneur de clés"
+    }
+   ],
+   "securite": "Traceur avancé : la police arrive vite si tu traînes.",
+   "methode": [
+    "Allée de la 4e maison au nord de la route centrale de Vespucci Island.",
+    "Démarre-la avec le cloneur de clés, puis livre-la au garage de Randy (Balsero)."
+   ],
+   "conseils": [
+    "Les voitures de Randy ont un traceur avancé : livre-les vite à son garage de Balsero. Une station-service juste au nord permet de réparer avant la livraison."
+   ],
+   "lieux": [
+    {
+     "x": 527.5,
+     "y": 472.7,
+     "approx": true,
+     "note": "Allée de la 4e maison au nord de la route centrale de Vespucci Island.",
+     "zone": "Rialto Islands",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Liste de souhaits de Randy",
+     "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "ascot-paragon",
+   "categorie": "vehicules-rares",
+   "titre": "Ascot Paragon",
+   "sousTitre": "Commande de Randy · 14 755 $",
+   "rarete": "Commande",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Rachat par Randy",
+     "valeur": "14 755 $ (moins les dégâts, plus un bonus si intacte)"
+    },
+    {
+     "label": "Déblocage",
+     "valeur": "Chapitre 3, après « Clonin' Keys, Makin' Gs »"
+    },
+    {
+     "label": "Outil",
+     "valeur": "Cloneur de clés"
+    }
+   ],
+   "securite": "Traceur avancé : la police arrive vite si tu traînes.",
+   "methode": [
+    "Angle sud de la concession de Bayside ; sors par le mur est.",
+    "Démarre-la avec le cloneur de clés, puis livre-la au garage de Randy (Balsero)."
+   ],
+   "conseils": [
+    "Les voitures de Randy ont un traceur avancé : livre-les vite à son garage de Balsero. Une station-service juste au nord permet de réparer avant la livraison."
+   ],
+   "lieux": [
+    {
+     "x": 504.4,
+     "y": 490.5,
+     "approx": true,
+     "note": "Concession de Bayside, à l'ouest de Dynamix Fitness (approx.)",
+     "gtadb": "L486",
+     "lieuGtadb": "Panos Plaza, Bayside, Vice City",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Liste de souhaits de Randy",
+     "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "ocelot-jugular",
+   "categorie": "vehicules-rares",
+   "titre": "Ocelot Jugular",
+   "sousTitre": "Commande de Randy · 9 650 $",
+   "rarete": "Commande",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Rachat par Randy",
+     "valeur": "9 650 $ (moins les dégâts, plus un bonus si intacte)"
+    },
+    {
+     "label": "Déblocage",
+     "valeur": "Chapitre 3, après « Clonin' Keys, Makin' Gs »"
+    },
+    {
+     "label": "Outil",
+     "valeur": "Cloneur de clés"
+    }
+   ],
+   "securite": "Traceur avancé : la police arrive vite si tu traînes.",
+   "methode": [
+    "Garage verrouillé d'une maison au nord du Peewees de Belville.",
+    "Démarre-la avec le cloneur de clés, puis livre-la au garage de Randy (Balsero)."
+   ],
+   "conseils": [
+    "Les voitures de Randy ont un traceur avancé : livre-les vite à son garage de Balsero. Une station-service juste au nord permet de réparer avant la livraison."
+   ],
+   "lieux": [
+    {
+     "x": 470.2,
+     "y": 422.2,
+     "approx": true,
+     "note": "Garage verrouillé d'une maison au nord du Peewees de Belville.",
+     "zone": "Belville",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Liste de souhaits de Randy",
+     "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "buckingham-jubilee",
+   "categorie": "vehicules-rares",
+   "titre": "Buckingham Jubilee",
+   "sousTitre": "Commande de Randy · 15 650 $",
+   "rarete": "Commande",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Rachat par Randy",
+     "valeur": "15 650 $ (moins les dégâts, plus un bonus si intacte)"
+    },
+    {
+     "label": "Déblocage",
+     "valeur": "Chapitre 3, après « Clonin' Keys, Makin' Gs »"
+    },
+    {
+     "label": "Outil",
+     "valeur": "Cloneur de clés"
+    }
+   ],
+   "securite": "Traceur avancé : la police arrive vite si tu traînes.",
+   "methode": [
+    "Derrière l'accueil de la concession de Bayside : sors doucement par les portes. Un autre est garé à Vespucci Island avec la Furia.",
+    "Démarre-la avec le cloneur de clés, puis livre-la au garage de Randy (Balsero)."
+   ],
+   "conseils": [
+    "Les voitures de Randy ont un traceur avancé : livre-les vite à son garage de Balsero. Une station-service juste au nord permet de réparer avant la livraison."
+   ],
+   "lieux": [
+    {
+     "x": 504.4,
+     "y": 490.5,
+     "approx": true,
+     "note": "Concession de Bayside, à l'ouest de Dynamix Fitness (approx.)",
+     "gtadb": "L486",
+     "lieuGtadb": "Panos Plaza, Bayside, Vice City",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Liste de souhaits de Randy",
+     "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "grotti-itali-rsx",
+   "categorie": "vehicules-rares",
+   "titre": "Grotti Itali RSX",
+   "sousTitre": "Commande de Randy · 16 600 $",
+   "rarete": "Commande",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Rachat par Randy",
+     "valeur": "16 600 $ (moins les dégâts, plus un bonus si intacte)"
+    },
+    {
+     "label": "Déblocage",
+     "valeur": "Chapitre 3, après « Clonin' Keys, Makin' Gs »"
+    },
+    {
+     "label": "Outil",
+     "valeur": "Cloneur de clés"
+    }
+   ],
+   "securite": "Traceur avancé : la police arrive vite si tu traînes.",
+   "methode": [
+    "Angle sud de la concession de Bayside ; sors par le mur est.",
+    "Démarre-la avec le cloneur de clés, puis livre-la au garage de Randy (Balsero)."
+   ],
+   "conseils": [
+    "Les voitures de Randy ont un traceur avancé : livre-les vite à son garage de Balsero. Une station-service juste au nord permet de réparer avant la livraison."
+   ],
+   "lieux": [
+    {
+     "x": 504.4,
+     "y": 490.5,
+     "approx": true,
+     "note": "Concession de Bayside, à l'ouest de Dynamix Fitness (approx.)",
+     "gtadb": "L486",
+     "lieuGtadb": "Panos Plaza, Bayside, Vice City",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Liste de souhaits de Randy",
+     "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "pfister-growler",
+   "categorie": "vehicules-rares",
+   "titre": "Pfister Growler",
+   "sousTitre": "Commande de Randy · 12 100 $",
+   "rarete": "Commande",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Rachat par Randy",
+     "valeur": "12 100 $ (moins les dégâts, plus un bonus si intacte)"
+    },
+    {
+     "label": "Déblocage",
+     "valeur": "Chapitre 3, après « Clonin' Keys, Makin' Gs »"
+    },
+    {
+     "label": "Outil",
+     "valeur": "Cloneur de clés"
+    }
+   ],
+   "securite": "Traceur avancé : la police arrive vite si tu traînes.",
+   "methode": [
+    "Dans et autour du showroom hexagonal nord.",
+    "Démarre-la avec le cloneur de clés, puis livre-la au garage de Randy (Balsero)."
+   ],
+   "conseils": [
+    "Les voitures de Randy ont un traceur avancé : livre-les vite à son garage de Balsero. Une station-service juste au nord permet de réparer avant la livraison."
+   ],
+   "lieux": [
+    {
+     "x": 461.5,
+     "y": 569.7,
+     "approx": false,
+     "note": "Showrooms hexagonaux, angle nord-est de Southside",
+     "gtadb": "L1593",
+     "lieuGtadb": "Sunrise Premium Autos, El Joven Blvd, Southside, Vice City",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Liste de souhaits de Randy",
+     "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "bravado-gauntlet-hellfire",
+   "categorie": "vehicules-rares",
+   "titre": "Bravado Gauntlet Hellfire",
+   "sousTitre": "Commande de Randy · 9 200 $",
+   "rarete": "Commande",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Rachat par Randy",
+     "valeur": "9 200 $ (moins les dégâts, plus un bonus si intacte)"
+    },
+    {
+     "label": "Déblocage",
+     "valeur": "Chapitre 3, après « Clonin' Keys, Makin' Gs »"
+    },
+    {
+     "label": "Outil",
+     "valeur": "Cloneur de clés"
+    }
+   ],
+   "securite": "Traceur avancé : la police arrive vite si tu traînes.",
+   "methode": [
+    "Parking couvert de l'hôtel au sud-ouest de Hair by Clair. On en voit aussi à la casse M7 de Hamlet.",
+    "Démarre-la avec le cloneur de clés, puis livre-la au garage de Randy (Balsero)."
+   ],
+   "conseils": [
+    "Les voitures de Randy ont un traceur avancé : livre-les vite à son garage de Balsero. Une station-service juste au nord permet de réparer avant la livraison."
+   ],
+   "lieux": [
+    {
+     "x": 297.3,
+     "y": 506.1,
+     "approx": true,
+     "note": "Parking couvert de l'hôtel au sud-ouest de Hair by Clair. On en voit aussi à la casse M7 de Hamlet.",
+     "zone": "Capri",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Liste de souhaits de Randy",
+     "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "piccia-furia",
+   "categorie": "vehicules-rares",
+   "titre": "Piccia Furia",
+   "sousTitre": "Commande de Randy · 20 200 $",
+   "rarete": "Commande",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Rachat par Randy",
+     "valeur": "20 200 $ (moins les dégâts, plus un bonus si intacte)"
+    },
+    {
+     "label": "Déblocage",
+     "valeur": "Chapitre 3, après « Clonin' Keys, Makin' Gs »"
+    },
+    {
+     "label": "Outil",
+     "valeur": "Cloneur de clés"
+    }
+   ],
+   "securite": "Traceur avancé : la police arrive vite si tu traînes.",
+   "methode": [
+    "Allée de la 2e maison au nord de la route centrale de Vespucci Island (un Jubilee est garé à côté).",
+    "Démarre-la avec le cloneur de clés, puis livre-la au garage de Randy (Balsero)."
+   ],
+   "conseils": [
+    "Les voitures de Randy ont un traceur avancé : livre-les vite à son garage de Balsero. Une station-service juste au nord permet de réparer avant la livraison."
+   ],
+   "lieux": [
+    {
+     "x": 527.5,
+     "y": 472.7,
+     "approx": true,
+     "note": "Allée de la 2e maison au nord de la route centrale de Vespucci Island (un Jubilee est garé à côté).",
+     "zone": "Rialto Islands",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Liste de souhaits de Randy",
+     "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "benefactor-dubsta",
+   "categorie": "vehicules-rares",
+   "titre": "Benefactor Dubsta",
+   "sousTitre": "Commande de Randy · 5 650 $",
+   "rarete": "Commande",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Rachat par Randy",
+     "valeur": "5 650 $ (moins les dégâts, plus un bonus si intacte)"
+    },
+    {
+     "label": "Déblocage",
+     "valeur": "Chapitre 3, après « Clonin' Keys, Makin' Gs »"
+    },
+    {
+     "label": "Outil",
+     "valeur": "Cloneur de clés"
+    }
+   ],
+   "securite": "Traceur avancé : la police arrive vite si tu traînes.",
+   "methode": [
+    "Deux garées à gauche de l'entrée de la concession de Bayside.",
+    "Démarre-la avec le cloneur de clés, puis livre-la au garage de Randy (Balsero)."
+   ],
+   "conseils": [
+    "Les voitures de Randy ont un traceur avancé : livre-les vite à son garage de Balsero. Une station-service juste au nord permet de réparer avant la livraison."
+   ],
+   "lieux": [
+    {
+     "x": 504.4,
+     "y": 490.5,
+     "approx": true,
+     "note": "Concession de Bayside, à l'ouest de Dynamix Fitness (approx.)",
+     "gtadb": "L486",
+     "lieuGtadb": "Panos Plaza, Bayside, Vice City",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Liste de souhaits de Randy",
+     "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "gallivanter-baller-st-d",
+   "categorie": "vehicules-rares",
+   "titre": "Gallivanter Baller ST-D",
+   "sousTitre": "Commande de Randy · 20 200 $",
+   "rarete": "Commande",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Rachat par Randy",
+     "valeur": "20 200 $ (moins les dégâts, plus un bonus si intacte)"
+    },
+    {
+     "label": "Déblocage",
+     "valeur": "Chapitre 3, après « Clonin' Keys, Makin' Gs »"
+    },
+    {
+     "label": "Outil",
+     "valeur": "Cloneur de clés"
+    }
+   ],
+   "securite": "Traceur avancé : la police arrive vite si tu traînes.",
+   "methode": [
+    "Allée de la 2e maison au nord de la route centrale de Casanova Island.",
+    "Démarre-la avec le cloneur de clés, puis livre-la au garage de Randy (Balsero)."
+   ],
+   "conseils": [
+    "Les voitures de Randy ont un traceur avancé : livre-les vite à son garage de Balsero. Une station-service juste au nord permet de réparer avant la livraison."
+   ],
+   "lieux": [
+    {
+     "x": 527.5,
+     "y": 472.7,
+     "approx": true,
+     "note": "Allée de la 2e maison au nord de la route centrale de Casanova Island.",
+     "zone": "Rialto Islands",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Liste de souhaits de Randy",
+     "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "granforma-zorrusso",
+   "categorie": "vehicules-rares",
+   "titre": "Granforma Zorrusso",
+   "sousTitre": "Supercar · première commande de Randy",
+   "rarete": "Mission",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Mission",
+     "valeur": "Clonin' Keys, Makin' Gs (chapitre 3)"
+    },
+    {
+     "label": "Récompense",
+     "valeur": "Cloneur de clés et liste de Randy"
+    }
+   ],
+   "securite": "Volée pendant la mission principale.",
+   "methode": [
+    "Livrée automatiquement pendant la mission principale du chapitre 3 : c'est elle qui débloque le cloneur de clés."
+   ],
+   "lieux": [
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "Pendant la mission principale « Clonin' Keys, Makin' Gs »",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Liste de souhaits de Randy",
+     "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "declasse-mamba-gt",
+   "categorie": "vehicules-rares",
+   "titre": "Declasse Mamba GT",
+   "sousTitre": "Mission de Randy · ¡Dale Mamba!",
+   "rarete": "Mission",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Récompense",
+     "valeur": "12 110 $ + bonus d'état"
+    },
+    {
+     "label": "Déblocage",
+     "valeur": "Environ 5 livraisons pour Randy"
+    },
+    {
+     "label": "Bonus",
+     "valeur": "Les voitures à traceur avancé peuvent ensuite être immatriculées et revendues"
+    }
+   ],
+   "securite": "Villa privée de Leaf Links : il faut trouver la clé à l'intérieur.",
+   "methode": [
+    "Après environ 5 livraisons, va à Leaf Links et appelle Randy.",
+    "Trouve la clé de la Mamba GT dans la villa, puis livre la voiture."
+   ],
+   "lieux": [
+    {
+     "x": 528.8,
+     "y": 434.5,
+     "approx": true,
+     "note": "Villa de Leaf Links (approx.)",
+     "zone": "Leaf Links",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — ¡Dale Mamba!",
+     "url": "https://www.powerpyx.com/gta-6-dale-mamba-steal-the-declasse-mamba-gt-walkthrough/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "pegassi-tempesta-raul",
+   "categorie": "vehicules-rares",
+   "titre": "Tempesta de Raul",
+   "sousTitre": "Cadeau de Randy + garage",
+   "rarete": "Unique",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Récompense",
+     "valeur": "Tempesta de Raul + garage Domestic Timbers"
+    },
+    {
+     "label": "Déblocage",
+     "valeur": "Après « Delivery Day »"
+    }
+   ],
+   "securite": "Aucune : c'est un cadeau.",
+   "methode": [
+    "Termine la chaîne de Randy : liste de souhaits, ¡Dale Mamba!, Mansion Thrax, Delivery Day.",
+    "Lance « Collect the Tempesta » au garage de Randy, à Balsero."
+   ],
+   "lieux": [
+    {
+     "x": 442.2,
+     "y": 493.6,
+     "approx": true,
+     "note": "Garage de Randy (approx.)",
+     "zone": "Balsero",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Collect the Tempesta",
+     "url": "https://www.powerpyx.com/gta-6-collect-the-tempesta-walkthrough/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "wyman-67-transgressor",
+   "categorie": "vehicules-rares",
+   "titre": "'67 Transgressor",
+   "sousTitre": "Restauration de Wyman · 3 épaves",
+   "rarete": "Édition Ultimate",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Quête",
+     "valeur": "Find Cars for Wyman (chapitre 2)"
+    },
+    {
+     "label": "Scans",
+     "valeur": "3 épaves à Port Gellhorn"
+    },
+    {
+     "label": "Édition",
+     "valeur": "Ultimate uniquement"
+    }
+   ],
+   "securite": "Aucune : épaves abandonnées à scanner avec WAiNK.",
+   "methode": [
+    "Termine « Thrillbillies » puis « Collect the Dominator Buggy » : Wyman t'envoie ses recherches.",
+    "Scanne chaque épave avec l'appli WAiNK (3 épaves à Port Gellhorn).",
+    "Coût de remontage : 1 500 $.",
+    "Wyman rappelle environ un jour plus tard : paie-le par BuckMe, puis récupère la voiture à sa casse, à l'est de Capri."
+   ],
+   "conseils": [
+    "Bug connu : la quête peut se bloquer si tu la commences au chapitre 4. Fais-la aux chapitres 2 ou 3.",
+    "Pense à immatriculer la voiture pour la garder et l'appeler via Scooter Bros."
+   ],
+   "lieux": [
+    {
+     "x": 306.7,
+     "y": 393.7,
+     "approx": true,
+     "note": "1 · Au sud du garage Dirt Merchants",
+     "zone": "Port Gellhorn",
+     "photo": null
+    },
+    {
+     "x": 306.7,
+     "y": 393.7,
+     "approx": true,
+     "note": "2 · Au nord-ouest de la caravane de Dunk, au milieu du parc de mobil-homes",
+     "zone": "Port Gellhorn",
+     "photo": null
+    },
+    {
+     "x": 306.7,
+     "y": 393.7,
+     "approx": true,
+     "note": "3 · Garage derrière la maison en face de la planque Kolt & Associates",
+     "zone": "Port Gellhorn",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Voitures de Wyman",
+     "url": "https://www.powerpyx.com/gta-6-find-cars-for-wyman-walkthrough-all-wyman-car-locations/",
+     "date": "2026-11-28"
+    },
+    {
+     "titre": "PowerPyx — Bonus de l'édition Ultimate",
+     "url": "https://www.powerpyx.com/gta-6-how-to-get-ultimate-edition-rewards/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "wyman-70-riata",
+   "categorie": "vehicules-rares",
+   "titre": "'70 Riata (Survivor)",
+   "sousTitre": "Restauration de Wyman · 3 épaves",
+   "rarete": "Édition Ultimate",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Quête",
+     "valeur": "Find Cars for Wyman (chapitre 2)"
+    },
+    {
+     "label": "Scans",
+     "valeur": "3 épaves dans le comté de Mariana"
+    },
+    {
+     "label": "Édition",
+     "valeur": "Ultimate uniquement"
+    }
+   ],
+   "securite": "Aucune : épaves abandonnées à scanner avec WAiNK.",
+   "methode": [
+    "Termine « Thrillbillies » puis « Collect the Dominator Buggy » : Wyman t'envoie ses recherches.",
+    "Scanne chaque épave avec l'appli WAiNK (3 épaves dans le comté de Mariana).",
+    "Wyman rappelle environ un jour plus tard : paie-le par BuckMe, puis récupère la voiture à sa casse, à l'est de Capri."
+   ],
+   "conseils": [
+    "Bug connu : la quête peut se bloquer si tu la commences au chapitre 4. Fais-la aux chapitres 2 ou 3.",
+    "Pense à immatriculer la voiture pour la garder et l'appeler via Scooter Bros."
+   ],
+   "lieux": [
+    {
+     "x": 313.9,
+     "y": 712.5,
+     "approx": true,
+     "note": "1 · Sous une maison à l'est du Xero Food Mart de Southwind",
+     "zone": "Southwind",
+     "photo": null
+    },
+    {
+     "x": 433.5,
+     "y": 696.9,
+     "approx": true,
+     "note": "2 · Sous une maison au nord du Key Lento Mini Mart",
+     "zone": "Key Lento",
+     "photo": null
+    },
+    {
+     "x": 428.5,
+     "y": 660.6,
+     "approx": true,
+     "note": "3 · Station-service abandonnée au nord du Grassrivers Cafe & Deli (approx.)",
+     "gtadb": "L625",
+     "lieuGtadb": "Grassrivers Visitor Center, Mariana County",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Voitures de Wyman",
+     "url": "https://www.powerpyx.com/gta-6-find-cars-for-wyman-walkthrough-all-wyman-car-locations/",
+     "date": "2026-11-28"
+    },
+    {
+     "titre": "PowerPyx — Bonus de l'édition Ultimate",
+     "url": "https://www.powerpyx.com/gta-6-how-to-get-ultimate-edition-rewards/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "wyman-64-mamba-gt",
+   "categorie": "vehicules-rares",
+   "titre": "'64 Mamba GT (Endurance)",
+   "sousTitre": "Restauration de Wyman · 4 épaves",
+   "rarete": "Édition Ultimate",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Quête",
+     "valeur": "Find Cars for Wyman (chapitre 2)"
+    },
+    {
+     "label": "Scans",
+     "valeur": "4 épaves (Kelly et Lummox)"
+    },
+    {
+     "label": "Édition",
+     "valeur": "Ultimate uniquement"
+    }
+   ],
+   "securite": "Aucune : épaves abandonnées à scanner avec WAiNK.",
+   "methode": [
+    "Termine « Thrillbillies » puis « Collect the Dominator Buggy » : Wyman t'envoie ses recherches.",
+    "Scanne chaque épave avec l'appli WAiNK (4 épaves (Kelly et Lummox)).",
+    "Wyman rappelle environ un jour plus tard : paie-le par BuckMe, puis récupère la voiture à sa casse, à l'est de Capri."
+   ],
+   "conseils": [
+    "Bug connu : la quête peut se bloquer si tu la commences au chapitre 4. Fais-la aux chapitres 2 ou 3.",
+    "Pense à immatriculer la voiture pour la garder et l'appeler via Scooter Bros."
+   ],
+   "lieux": [
+    {
+     "x": 383.2,
+     "y": 442.2,
+     "approx": true,
+     "note": "1 · Garage d'une ferme à l'ouest d'Emerald Springs, juste à l'ouest de l'autoroute",
+     "zone": "Emerald Springs",
+     "photo": null
+    },
+    {
+     "x": 427.7,
+     "y": 381.4,
+     "approx": false,
+     "note": "2 · Garage à l'arrière, au sud du Xero Gas d'Ambrosia",
+     "gtadb": "L406",
+     "lieuGtadb": "Xero Gas Station, Ambrosia",
+     "photo": null
+    },
+    {
+     "x": 386.8,
+     "y": 363.4,
+     "approx": false,
+     "note": "3 · Dans l'étang au nord de la piste du Thrillbilly Mud Club",
+     "gtadb": "L512",
+     "lieuGtadb": "Thrillbilly Mud Club, Route 32, Kelly County",
+     "photo": null
+    },
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "4 · À l'est de Bonanza, dans l'eau au saut du pont cassé",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Voitures de Wyman",
+     "url": "https://www.powerpyx.com/gta-6-find-cars-for-wyman-walkthrough-all-wyman-car-locations/",
+     "date": "2026-11-28"
+    },
+    {
+     "titre": "PowerPyx — Bonus de l'édition Ultimate",
+     "url": "https://www.powerpyx.com/gta-6-how-to-get-ultimate-edition-rewards/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "wyman-reynolds-kit-car",
+   "categorie": "vehicules-rares",
+   "titre": "Reynolds Kit Car (Revival)",
+   "sousTitre": "Restauration de Wyman · 5 épaves",
+   "rarete": "Édition Ultimate",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Quête",
+     "valeur": "Find Cars for Wyman (chapitre 2)"
+    },
+    {
+     "label": "Scans",
+     "valeur": "5 épaves, une par région"
+    },
+    {
+     "label": "Édition",
+     "valeur": "Ultimate uniquement"
+    }
+   ],
+   "securite": "Aucune : épaves abandonnées à scanner avec WAiNK.",
+   "methode": [
+    "Termine « Thrillbillies » puis « Collect the Dominator Buggy » : Wyman t'envoie ses recherches.",
+    "Scanne chaque épave avec l'appli WAiNK (5 épaves, une par région).",
+    "Wyman rappelle environ un jour plus tard : paie-le par BuckMe, puis récupère la voiture à sa casse, à l'est de Capri."
+   ],
+   "conseils": [
+    "Bug connu : la quête peut se bloquer si tu la commences au chapitre 4. Fais-la aux chapitres 2 ou 3.",
+    "Pense à immatriculer la voiture pour la garder et l'appeler via Scooter Bros."
+   ],
+   "lieux": [
+    {
+     "x": 357,
+     "y": 613.3,
+     "approx": true,
+     "note": "1 · À l'est du Pay'n'Spray de Watson Bay",
+     "zone": "Watson Bay",
+     "photo": null
+    },
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "2 · Garage verrouillé au nord-ouest de Vice City Firearms",
+     "photo": null
+    },
+    {
+     "x": 297.3,
+     "y": 506.1,
+     "approx": true,
+     "note": "3 · Garage verrouillé d'une maison, route nord-ouest de Capri",
+     "zone": "Capri",
+     "photo": null
+    },
+    {
+     "x": 275.7,
+     "y": 409.6,
+     "approx": false,
+     "note": "4 · Conteneur sur la plage (outil de découpe, chapitre 3)",
+     "gtadb": "L3434",
+     "lieuGtadb": "Wild Hog Point, Kelly County",
+     "photo": null
+    },
+    {
+     "x": 527.5,
+     "y": 472.7,
+     "approx": true,
+     "note": "5 · Allée d'une maison près du terrain vide, nord de Casanova Island",
+     "zone": "Rialto Islands",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Voitures de Wyman",
+     "url": "https://www.powerpyx.com/gta-6-find-cars-for-wyman-walkthrough-all-wyman-car-locations/",
+     "date": "2026-11-28"
+    },
+    {
+     "titre": "PowerPyx — Bonus de l'édition Ultimate",
+     "url": "https://www.powerpyx.com/gta-6-how-to-get-ultimate-edition-rewards/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "wyman-72-deviant",
+   "categorie": "vehicules-rares",
+   "titre": "'72 Deviant",
+   "sousTitre": "Dernière restauration de Wyman",
+   "rarete": "Édition Ultimate",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Quête",
+     "valeur": "Find Cars for Wyman (chapitre 2)"
+    },
+    {
+     "label": "Scans",
+     "valeur": "aucun"
+    },
+    {
+     "label": "Édition",
+     "valeur": "Ultimate uniquement"
+    }
+   ],
+   "securite": "Aucune : épaves abandonnées à scanner avec WAiNK.",
+   "methode": [
+    "Termine « Thrillbillies » puis « Collect the Dominator Buggy » : Wyman t'envoie ses recherches.",
+    "Scanne chaque épave avec l'appli WAiNK (aucun).",
+    "Quelques jours après la 4e voiture, Wyman te la propose contre 1 000 $.",
+    "Wyman rappelle environ un jour plus tard : paie-le par BuckMe, puis récupère la voiture à sa casse, à l'est de Capri."
+   ],
+   "conseils": [
+    "Bug connu : la quête peut se bloquer si tu la commences au chapitre 4. Fais-la aux chapitres 2 ou 3.",
+    "Pense à immatriculer la voiture pour la garder et l'appeler via Scooter Bros."
+   ],
+   "lieux": [
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "Casse de Wyman, à l'est de Capri",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Voitures de Wyman",
+     "url": "https://www.powerpyx.com/gta-6-find-cars-for-wyman-walkthrough-all-wyman-car-locations/",
+     "date": "2026-11-28"
+    },
+    {
+     "titre": "PowerPyx — Bonus de l'édition Ultimate",
+     "url": "https://www.powerpyx.com/gta-6-how-to-get-ultimate-edition-rewards/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "1010-cheetah",
+   "categorie": "vehicules-rares",
+   "titre": "1010 Cheetah",
+   "sousTitre": "Récompense des 5 fresques 1010 + garage",
+   "rarete": "Unique",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Code du garage",
+     "valeur": "1010"
+    },
+    {
+     "label": "Récompense",
+     "valeur": "Garage Southside Storage"
+    },
+    {
+     "label": "Manquable",
+     "valeur": "Oui : il faut voir le post Snapmatic du chapitre 3"
+    }
+   ],
+   "securite": "Garage à digicode, sans gardes.",
+   "methode": [
+    "Photographie les 5 fresques 1010 (voir la collection dédiée).",
+    "Rends-toi à la pointe sud de Salton, juste au nord de Slator Towing Inc, et tape 1010.",
+    "La voiture n'est pas à toi : immatricule-la pour la garder."
+   ],
+   "lieux": [
+    {
+     "x": 465.8,
+     "y": 529.1,
+     "approx": true,
+     "note": "Pointe sud de Salton, au nord de Slator Towing Inc (approx.)",
+     "zone": "Salton",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Fresques 1010",
+     "url": "https://www.powerpyx.com/gta-6-all-1010-mural-locations/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "vapid-dominator-buggy",
+   "categorie": "vehicules-rares",
+   "titre": "'67 Vapid Dominator Buggy",
+   "sousTitre": "Édition Ultimate · Grassrivers",
+   "rarete": "Édition Ultimate",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Déblocage",
+     "valeur": "Peu après « Thrillbillies » (chapitre 2)"
+    },
+    {
+     "label": "Débloque",
+     "valeur": "La quête des voitures de Wyman"
+    }
+   ],
+   "securite": "Aucune.",
+   "methode": [
+    "Une icône violette apparaît environ un jour après « Thrillbillies ». La voiture est dans un garage de Grassrivers."
+   ],
+   "lieux": [
+    {
+     "x": 428.5,
+     "y": 660.6,
+     "approx": true,
+     "note": "Garage à Grassrivers (approx.)",
+     "gtadb": "L625",
+     "lieuGtadb": "Grassrivers Visitor Center, Mariana County",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Bonus de l'édition Ultimate",
+     "url": "https://www.powerpyx.com/gta-6-how-to-get-ultimate-edition-rewards/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "vapid-stanier-55",
+   "categorie": "vehicules-rares",
+   "titre": "'55 Vapid Stanier",
+   "sousTitre": "Édition Ultimate · Ocean Beach",
+   "rarete": "Édition Ultimate",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Déblocage",
+     "valeur": "Après « Welcome to Vice City » (chapitre 3)"
+    }
+   ],
+   "securite": "Aucune : garée dans la rue.",
+   "methode": [
+    "Suis l'icône violette : elle est garée au bord d'une rue d'Ocean Beach."
+   ],
+   "lieux": [
+    {
+     "x": 566,
+     "y": 489.9,
+     "approx": true,
+     "note": "Garée dans une rue d'Ocean Beach (approx.)",
+     "zone": "Ocean Beach",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Bonus de l'édition Ultimate",
+     "url": "https://www.powerpyx.com/gta-6-how-to-get-ultimate-edition-rewards/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "grotti-cheetah-95",
+   "categorie": "vehicules-rares",
+   "titre": "'95 Grotti Cheetah",
+   "sousTitre": "Édition Ultimate · Tequesta Retreat",
+   "rarete": "Édition Ultimate",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Déblocage",
+     "valeur": "Après « Honest Abe » (chapitre 5)"
+    }
+   ],
+   "securite": "Parking souterrain de résidence.",
+   "methode": [
+    "Descends au parking souterrain des Pegassi Residences : la rampe est à gauche de l'entrée du hall."
+   ],
+   "lieux": [
+    {
+     "x": 513.5,
+     "y": 545.8,
+     "approx": false,
+     "note": "Parking souterrain des Pegassi Residences",
+     "gtadb": "L130",
+     "lieuGtadb": "Pegassi Residences South Tower, Tequesta Retreat, Vice City",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Bonus de l'édition Ultimate",
+     "url": "https://www.powerpyx.com/gta-6-how-to-get-ultimate-edition-rewards/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "shizu-typhoon-squalo",
+   "categorie": "vehicules-rares",
+   "titre": "Shizu Typhoon Squalo",
+   "sousTitre": "Bateau · édition Ultimate · chapitre 4 seulement",
+   "rarete": "Édition Ultimate",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Disponible",
+     "valeur": "Chapitre 4 uniquement (manquable)"
+    },
+    {
+     "label": "Bonus",
+     "valeur": "Caisse d'explosifs à bord"
+    }
+   ],
+   "securite": "Aucune.",
+   "methode": [
+    "Le Squalo rose et bleu est amarré à Washington Beach pendant le chapitre 4."
+   ],
+   "lieux": [
+    {
+     "x": 567,
+     "y": 448.3,
+     "approx": true,
+     "note": "Amarré à Washington Beach (approx.)",
+     "zone": "Washington Beach",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Bonus de l'édition Ultimate",
+     "url": "https://www.powerpyx.com/gta-6-how-to-get-ultimate-edition-rewards/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "mister-mangrove-laird-350",
+   "categorie": "armes-uniques",
+   "titre": "Mister Mangrove Laird 350",
+   "sousTitre": "Fusil tranquillisant · récompense de Kirk",
+   "rarete": "Unique",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Prix",
+     "valeur": "Offert"
+    },
+    {
+     "label": "Quête",
+     "valeur": "Help Kirk Find Mr. Mangrove (chapitre 2, de nuit)"
+    }
+   ],
+   "securite": "Mission de nuit dans les marais.",
+   "methode": [
+    "Termine les deux premières quêtes de Kirk (voir « Le Skunk Ape »).",
+    "Monte dans l'hélicoptère de Kirk : il te donne le fusil immédiatement."
+   ],
+   "lieux": [
+    {
+     "x": 403.2,
+     "y": 661.6,
+     "approx": false,
+     "note": "Rendez-vous de Kirk près de Cottonmouth Lake",
+     "gtadb": "L3748",
+     "lieuGtadb": "Cottonmouth Lake, Mariana County",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Help Kirk Find Mr. Mangrove",
+     "url": "https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove-walkthrough/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "armes-edition-ultimate",
+   "categorie": "armes-uniques",
+   "titre": "Armes de l'édition Ultimate",
+   "sousTitre": "4 armes signées Jason et Lucia",
+   "rarete": "Édition Ultimate",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Armes",
+     "valeur": "Duval Signature ES9, Caminos Signature K17, Hawk & Little Morgan de Jason et de Lucia"
+    },
+    {
+     "label": "Où",
+     "valeur": "Toutes les Ammu-Nation"
+    }
+   ],
+   "securite": "Aucune.",
+   "methode": [
+    "Les pistolets signés se récupèrent dans le casier à armes d'une Ammu-Nation.",
+    "Les revolvers Morgan s'achètent en parlant au vendeur."
+   ],
+   "lieux": [
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "N'importe quelle Ammu-Nation (24 boutiques)",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Bonus de l'édition Ultimate",
+     "url": "https://www.powerpyx.com/gta-6-how-to-get-ultimate-edition-rewards/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "variantes-armes",
+   "categorie": "armes-uniques",
+   "titre": "130 variantes d'armes",
+   "sousTitre": "Skins et accessoires uniques à collectionner",
+   "rarete": "Collection",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Total",
+     "valeur": "196 armes : 53 armes à feu, 9 de mêlée, 4 explosifs, 130 variantes"
+    },
+    {
+     "label": "100 %",
+     "valeur": "50 armes standard sur 66 suffisent"
+    }
+   ],
+   "securite": "Beaucoup sont gardées dans les opérations de gangs (catégorie Braquages).",
+   "methode": [
+    "Les variantes ont des emplacements fixes, surtout dans les planques de gangs.",
+    "1 ou 2 variantes sont aussi en vente dans chaque Ammu-Nation, surtout celles à stock « Expanded ».",
+    "Récupère tes armes au casier d'une Ammu-Nation ou dans le coffre de ta voiture."
+   ],
+   "conseils": [
+    "Exemples connus : Gil's Kalinga .50, Raul's 1922, Donnie's H&L .38, Tyrone's W-10, Pete's KZ-59, Francisco's LMG 6, Twin's Laird 350."
+   ],
+   "lieux": [
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "Planques de gangs et Ammu-Nation",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Toutes les armes",
+     "url": "https://www.powerpyx.com/gta-6-all-weapons/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "skunk-ape",
+   "categorie": "quetes",
+   "titre": "Le Skunk Ape (Mr. Mangrove)",
+   "sousTitre": "Le « Bigfoot » des marais · quête de Kirk",
+   "rarete": "Easter egg",
+   "statut": "confirme",
+   "spoiler": "complet",
+   "infos": [
+    {
+     "label": "Étapes",
+     "valeur": "3 quêtes, de nuit"
+    },
+    {
+     "label": "Récompenses",
+     "valeur": "1 000 $, fusil Mister Mangrove, 10 000 $ selon la fin"
+    },
+    {
+     "label": "Trophée",
+     "valeur": "Compte pour Strangers & Freaks"
+    }
+   ],
+   "securite": "De nuit dans les marais : un sanglier géant te charge à la fin de la première quête.",
+   "methode": [
+    "Lis une affiche de Kirk sur le Skunk Ape (par exemple au bar Skeeter's, à Hamlet), puis appelle-le.",
+    "Quête 1 (chapitre 1, de nuit) : suis le drone de Kirk, inspecte le site d'alimentation et les griffures, puis l'effigie. Fuis le sanglier jusqu'au camion : 1 000 $.",
+    "Quête 2 : trouve 3 effigies sculptées sur des arbres de Pelican Valley.",
+    "Quête 3 (chapitre 2, de nuit, avec le même personnage) : chasse en hélicoptère près de Cottonmouth Lake. Tu joues ensuite une grenouille puis une mouche.",
+    "Le choix final décide de la fin : tirer sur Mr. Mangrove (10 000 $), tirer sur Kirk, ou ne rien faire."
+   ],
+   "conseils": [
+    "Prends la lampe torche (roue des armes) pour les phases de nuit.",
+    "On l'aperçoit aussi en monde libre au sud de Cottonmouth Lake et au sud de Watson Bay, selon d'autres guides."
+   ],
+   "lieux": [
+    {
+     "x": 431,
+     "y": 633.2,
+     "approx": false,
+     "note": "Affiche de Kirk au bar Skeeter's",
+     "gtadb": "L4719",
+     "lieuGtadb": "Skeeter's, Hamlet",
+     "photo": null
+    },
+    {
+     "x": 403.2,
+     "y": 661.6,
+     "approx": false,
+     "note": "Quête finale près de Cottonmouth Lake",
+     "gtadb": "L3748",
+     "lieuGtadb": "Cottonmouth Lake, Mariana County",
+     "photo": null
+    },
+    {
+     "x": 357,
+     "y": 613.3,
+     "approx": true,
+     "note": "Apparition signalée au sud de Watson Bay (approx.)",
+     "zone": "Watson Bay",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Search for the Skunk Ape",
+     "url": "https://www.powerpyx.com/gta-6-search-for-the-skunk-ape-walkthrough/",
+     "date": "2026-11-28"
+    },
+    {
+     "titre": "PowerPyx — Search for Tree Effigies",
+     "url": "https://www.powerpyx.com/gta-6-search-for-tree-effigies-locations-walkthrough/",
+     "date": "2026-11-28"
+    },
+    {
+     "titre": "PowerPyx — Help Kirk Find Mr. Mangrove",
+     "url": "https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove-walkthrough/",
+     "date": "2026-11-28"
+    }
+   ],
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "ovni",
+   "categorie": "quetes",
+   "titre": "L'OVNI",
+   "sousTitre": "Easter egg · trophée « The Truth Is Out There »",
+   "rarete": "Easter egg",
+   "statut": "confirme",
+   "spoiler": "leger",
+   "infos": [
+    {
+     "label": "Quand",
+     "valeur": "La nuit, après 2 h, seul"
+    },
+    {
+     "label": "Trophée",
+     "valeur": "The Truth Is Out There"
+    }
+   ],
+   "securite": "Aucune. L'apparition est aléatoire.",
+   "methode": [
+    "Roule au nord-ouest du Starlet Motel après 2 h du matin, sans ton partenaire.",
+    "Si une voiture abandonnée clignote au bord de la route, suis le sentier dans les bois : une lumière bleue brille dans le ciel.",
+    "Approche : l'OVNI relâche une femme enlevée. Propose-lui de l'aide et raccompagne-la à sa voiture."
+   ],
+   "conseils": [
+    "Pas de voiture qui clignote ? Pars et reviens plus tard."
+   ],
+   "lieux": [
+    {
+     "x": 344.3,
+     "y": 403.4,
+     "approx": false,
+     "note": "Route au nord-ouest du Starlet Motel",
+     "gtadb": "L304",
+     "lieuGtadb": "Starlet Motel, Historic Route 628, Kelly County",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Guide des trophées",
+     "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+     "date": "2026-11-28"
+    }
+   ],
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "liberer-orque",
+   "categorie": "quetes",
+   "titre": "Libérer l'orque",
+   "sousTitre": "Dodos Rising · Sisters of the Sea",
+   "rarete": "Mission",
+   "statut": "confirme",
+   "spoiler": "leger",
+   "infos": [
+    {
+     "label": "Disponible",
+     "valeur": "Tous les chapitres"
+    },
+    {
+     "label": "Récompense",
+     "valeur": "Aucune (le van des militants peut être gardé)"
+    },
+    {
+     "label": "Chaîne",
+     "valeur": "Bring Out the Chimp > Sisters of the Sea > Twin Flames > Dodo, Rise!"
+    }
+   ],
+   "securite": "Agents de sécurité dans l'Oceanarium, police pendant le transport.",
+   "methode": [
+    "Parle à Rosebud, la militante assise devant l'Oceanarium, et donne-lui tes coordonnées.",
+    "De nuit, suis-la dans l'Oceanarium, assomme les gardes et récupère son cristal au fond du bassin.",
+    "Vole le camion de l'orque (un tir en l'air fait fuir les ouvriers) et conduis-le jusqu'à Corsair Key."
+   ],
+   "lieux": [
+    {
+     "x": 512.3,
+     "y": 566.9,
+     "approx": false,
+     "note": "Militants devant l'Oceanarium",
+     "gtadb": "L2026",
+     "lieuGtadb": "Vice City Oceanarium, Catalan Key",
+     "photo": null
+    },
+    {
+     "x": 472.8,
+     "y": 653.6,
+     "approx": false,
+     "note": "Point de remise à l'eau",
+     "gtadb": "L1825",
+     "lieuGtadb": "Corsair Key, Mariana County",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Sisters of the Sea",
+     "url": "https://www.powerpyx.com/gta-6-sisters-of-the-sea-help-free-the-orca-walkthrough/",
+     "date": "2026-11-28"
+    }
+   ],
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "strangers-and-freaks",
+   "categorie": "quetes",
+   "titre": "Strangers & Freaks",
+   "sousTitre": "Toutes les missions annexes et leurs personnages",
+   "rarete": "Liste",
+   "statut": "confirme",
+   "spoiler": "leger",
+   "infos": [
+    {
+     "label": "Trophée",
+     "valeur": "8 chaînes à terminer"
+    },
+    {
+     "label": "Comptent",
+     "valeur": "Dr. Merle, Freddie, Dodos Rising, Scarlet, Kirk, Kyle, Alvan, Yago, Papa Audacity, Pilot Pete"
+    },
+    {
+     "label": "Ne comptent pas",
+     "valeur": "Shirley, Cal, Moses, Billy, Andy, Yasmani, Tyrone, Eddie Acosta, Shayna"
+    }
+   ],
+   "securite": "Certaines sont réservées à Jason ou à Lucia, ou se jouent de nuit.",
+   "methode": [
+    "Tous les chapitres : Dr. Merle (The Final Flush), Freddie, Dodos Rising, Scarlet.",
+    "Chapitre 1 : Shirley (manquable), Kenton (épaves), Cal, Kirk (Skunk Ape).",
+    "Chapitre 2 : Kyle (ferme McKittrick), Alvan (touristes disparus), Moses, Bret Vogel (Jason), Billy, Wyman (Ultimate).",
+    "Chapitre 3 : Yago (courses, Jason), Andy (Cellerica, Lucia), Yasmani, Randy, Tyrone (labos), Dunk, Papa Audacity.",
+    "Chapitre 4 : Eddie Acosta, Pilot Pete (livraisons, Jason), Shayna (Lucia, manquable)."
+   ],
+   "conseils": [
+    "Après chaque quête, la suivante met du temps à arriver : fais autre chose en attendant l'appel.",
+    "Missions manquables : Get Shirley's Rum et Steal the Scooter (chapitre 1), Race Against Yago, This is a Free Call From…"
+   ],
+   "lieux": [
+    {
+     "x": 387.5,
+     "y": 386.3,
+     "approx": false,
+     "note": "Kyle · ferme McKittrick",
+     "gtadb": "L4397",
+     "lieuGtadb": "McKittrick Farm, Kelly County",
+     "photo": null
+    },
+    {
+     "x": 425.2,
+     "y": 650.2,
+     "approx": false,
+     "note": "Pilot Pete · livraisons",
+     "gtadb": "L1562",
+     "lieuGtadb": "Southpoint Airfield, Mariana County",
+     "photo": null
+    },
+    {
+     "x": 374.6,
+     "y": 337.6,
+     "approx": false,
+     "note": "Pilot Pete · Avery Allen & Co.",
+     "gtadb": "L4798",
+     "lieuGtadb": "Avery Allen & Co. Aviation Services, Kelly County",
+     "photo": null
+    },
+    {
+     "x": 472.2,
+     "y": 428.2,
+     "approx": false,
+     "note": "Andy · Cellerica (Lucia)",
+     "gtadb": "L3583",
+     "lieuGtadb": "Cellerica Campus, Belville",
+     "photo": null
+    },
+    {
+     "x": 344.3,
+     "y": 403.4,
+     "approx": false,
+     "note": "Alvan · affiches des touristes disparus",
+     "gtadb": "L304",
+     "lieuGtadb": "Starlet Motel, Historic Route 628, Kelly County",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Strangers & Freaks",
+     "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+     "date": "2026-11-28"
+    }
+   ],
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "chasses-de-bret",
+   "categorie": "quetes",
+   "titre": "Chasses de Bret",
+   "sousTitre": "15 jeux de cibles et 9 animaux Snapmatic",
+   "rarete": "Chasse",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Déblocage",
+     "valeur": "Veteran Hunted (Jason, chapitre 2)"
+    },
+    {
+     "label": "Récompenses",
+     "valeur": "De 6 400 $ à 28 250 $ par animal légendaire"
+    },
+    {
+     "label": "Attention",
+     "valeur": "Ils disparaissent quand il pleut"
+    }
+   ],
+   "securite": "Panthère, ours, sangliers et alligators attaquent.",
+   "methode": [
+    "Termine les jeux de cibles de Bret pour débloquer la chasse légendaire.",
+    "Un animal n'apparaît qu'après l'indice de Bret (par SMS).",
+    "Tue-le d'une balle dans la tête (Mediator ou SM-69), puis envoie une photo Snapmatic à Bret ou rapporte la carcasse à sa boutique."
+   ],
+   "lieux": [
+    {
+     "x": 264.3,
+     "y": 527.6,
+     "approx": true,
+     "note": "Panthère · route centrale de Belpoint Island (8 600 à 15 000 $)",
+     "zone": "Belpoint",
+     "photo": null
+    },
+    {
+     "x": 427.9,
+     "y": 612.3,
+     "approx": true,
+     "note": "Ours noir · lisière rocheuse au sud de Hamlet (6 800 à 12 000 $)",
+     "zone": "Hamlet",
+     "photo": null
+    },
+    {
+     "x": 375.1,
+     "y": 661.1,
+     "approx": false,
+     "note": "Alligator · entre Wetman Bay et Cottonmouth Lake (16 250 à 28 250 $)",
+     "gtadb": "L3446",
+     "lieuGtadb": "Wetman Bay, Mariana County",
+     "photo": null
+    },
+    {
+     "x": 534.1,
+     "y": 439.5,
+     "approx": false,
+     "note": "Alligator du golf · étang du 4e trou de Leaf Links (14 250 à 25 000 $)",
+     "gtadb": "L431",
+     "lieuGtadb": "Leaf Links Golf Club?, Leaf Links, Vice Beach",
+     "photo": null
+    },
+    {
+     "x": 470.2,
+     "y": 422.2,
+     "approx": true,
+     "note": "Coyote · fermes au nord de Belville, fossé à l'est du champ (9 500 à 16 750 $)",
+     "zone": "Belville",
+     "photo": null
+    },
+    {
+     "x": 383.2,
+     "y": 442.2,
+     "approx": true,
+     "note": "Renard blanc · près de Howe Dairy, nord d'Emerald Springs (10 500 à 18 250 $)",
+     "zone": "Emerald Springs",
+     "photo": null
+    },
+    {
+     "x": 275.7,
+     "y": 409.6,
+     "approx": false,
+     "note": "Sanglier · au sud de la vieille station radar (10 500 à 18 250 $)",
+     "gtadb": "L3434",
+     "lieuGtadb": "Wild Hog Point, Kelly County",
+     "photo": null
+    },
+    {
+     "x": 391.8,
+     "y": 467.2,
+     "approx": false,
+     "note": "Alligator des marais · près de la cabane engloutie (7 900 à 13 750 $)",
+     "gtadb": "L4094",
+     "lieuGtadb": "Buckskin Swamp",
+     "photo": null
+    },
+    {
+     "x": 335.2,
+     "y": 300.3,
+     "approx": true,
+     "note": "Cerf · côte au nord-est de Grayson (6 400 à 11 250 $)",
+     "zone": "Grayson",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Animaux Snapmatic (légendaires)",
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "tresors-de-kenton",
+   "categorie": "quetes",
+   "titre": "Trésors de Kenton",
+   "sousTitre": "7 épaves, 41 trésors à remonter",
+   "rarete": "Plongée",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Déblocage",
+     "valeur": "Island Dreams (chapitre 1)"
+    },
+    {
+     "label": "100 %",
+     "valeur": "5 épaves sur 7"
+    },
+    {
+     "label": "Trophée",
+     "valeur": "This Was No Boat Accident"
+    }
+   ],
+   "securite": "Plongée : prends un bateau équipé d'une tenue de plongée.",
+   "methode": [
+    "Les épaves sont marquées de coffres violets. Plonge avec la tenue, puis sors le détecteur de métaux (roue des objets).",
+    "Rapporte les trésors à Kenton. Après 3 épaves, puis après « Maritime Dispute », il en révèle d'autres."
+   ],
+   "conseils": [
+    "Épaves : Nuestra Señora de la Ética Laxa, Nuestra Señora de la Noche, Urca de Cinco Torres, Nuestra Señora Lujuriosa, Urca de Santa Sierra, Bobcat Dive Site, Belpoint Strait."
+   ],
+   "lieux": [
+    {
+     "x": 309.4,
+     "y": 559.7,
+     "approx": false,
+     "note": "Bobcat Dive Site (au large)",
+     "gtadb": "L1068",
+     "lieuGtadb": "Bobcat Key, Mariana County",
+     "photo": null
+    },
+    {
+     "x": 264.3,
+     "y": 527.6,
+     "approx": true,
+     "note": "Belpoint Strait (au large)",
+     "zone": "Belpoint",
+     "photo": null
+    },
+    {
+     "x": 433.5,
+     "y": 696.9,
+     "approx": true,
+     "note": "Boutique de Kenton (approx.)",
+     "zone": "Key Lento",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Trésors de Kenton",
+     "url": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "voitures-pour-moses",
+   "categorie": "quetes",
+   "titre": "Voitures pour Moses",
+   "sousTitre": "Voler des voitures sans traceur",
+   "rarete": "Mission",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Déblocage",
+     "valeur": "Chapitre 2"
+    },
+    {
+     "label": "Accepte",
+     "valeur": "Voitures sans traceur"
+    }
+   ],
+   "securite": "Faible : voitures ordinaires.",
+   "methode": [
+    "Scanne la voiture avec WAiNK (maintenir la gâchette) pour vérifier qu'elle n'a pas de traceur.",
+    "Livre-la au garage de Moses, à Port Gellhorn."
+   ],
+   "lieux": [
+    {
+     "x": 306.7,
+     "y": 393.7,
+     "approx": true,
+     "note": "Garage de Moses (approx.)",
+     "zone": "Port Gellhorn",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Receleurs",
+     "url": "https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "labos-kitty-litter",
+   "categorie": "quetes",
+   "titre": "Labos Kitty Litter",
+   "sousTitre": "14 labos à détruire pour Tyrone",
+   "rarete": "Mission",
+   "statut": "confirme",
+   "spoiler": "leger",
+   "infos": [
+    {
+     "label": "Déblocage",
+     "valeur": "Here, Kitty Kitty (chapitre 3)"
+    },
+    {
+     "label": "Récompense",
+     "valeur": "2 000 à 2 500 $ par labo"
+    },
+    {
+     "label": "Trophée",
+     "valeur": "Spin On This!"
+    }
+   ],
+   "securite": "Gardes armés ; les chimistes peuvent mettre le feu au labo.",
+   "methode": [
+    "Repère la fumée rose dans la zone violette.",
+    "Fais exploser les bonbonnes de gaz, ou lance un cocktail Molotov dans la pièce.",
+    "Assez de labos détruits débloquent « Spin On This », contre le labo principal."
+   ],
+   "conseils": [
+    "À Balsero, le garage à digicode s'ouvre avec 1999 (code sur le panneau voisin)."
+   ],
+   "lieux": [
+    {
+     "x": 442.2,
+     "y": 493.6,
+     "approx": true,
+     "note": "3 labos (un garage à code 1999)",
+     "zone": "Balsero",
+     "photo": null
+    },
+    {
+     "x": 472.5,
+     "y": 484.9,
+     "approx": true,
+     "note": "1 labo · garage au centre, entrée par l'allée ouest",
+     "zone": "Rockridge",
+     "photo": null
+    },
+    {
+     "x": 491.9,
+     "y": 475.8,
+     "approx": true,
+     "note": "3 labos · dont un derrière Cross My Heart Tattoos",
+     "zone": "Crosstown",
+     "photo": null
+    },
+    {
+     "x": 505.5,
+     "y": 444.4,
+     "approx": true,
+     "note": "1 labo · bâtiment nord-ouest près de l'autoroute",
+     "zone": "Vice Decor District",
+     "photo": null
+    },
+    {
+     "x": 474.8,
+     "y": 508.5,
+     "approx": true,
+     "note": "1 labo · long bâtiment central",
+     "zone": "Little Cuba",
+     "photo": null
+    },
+    {
+     "x": 465.8,
+     "y": 529.1,
+     "approx": true,
+     "note": "1 labo · fenêtre ouverte côté est",
+     "zone": "Salton",
+     "photo": null
+    },
+    {
+     "x": 484.2,
+     "y": 545.4,
+     "approx": true,
+     "note": "1 labo · étage du motel en C",
+     "zone": "Tequesta",
+     "photo": null
+    },
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "Vice-Dale · caravane centrale, fenêtre est",
+     "photo": null
+    },
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "Labo de l'histoire · caravane du bloc central sud",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Labos Kitty Litter",
+     "url": "https://www.powerpyx.com/gta-6-all-kitty-litter-lab-locations/",
+     "date": "2026-11-28"
+    }
+   ],
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "cartes-a-collectionner",
+   "categorie": "collections",
+   "titre": "Cartes à collectionner",
+   "sousTitre": "18 séries, 480 cartes",
+   "rarete": "Collection",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Trophée",
+     "valeur": "Don't Touch My Deck (3 séries)"
+    },
+    {
+     "label": "100 %",
+     "valeur": "15 séries complètes"
+    },
+    {
+     "label": "Revente",
+     "valeur": "De 20 $ à plus de 1 000 $ en prêteur sur gages"
+    }
+   ],
+   "securite": "Certaines sont dans des maisons ou des locaux privés.",
+   "methode": [
+    "Dehors, cherche les boîtes jaunes murales et les boîtes à outils ; dedans, sur les meubles ou les murs.",
+    "Chaque couleur (bronze, argent, or…) compte comme une carte différente.",
+    "Vendre une carte ne la retire pas de ta collection."
+   ],
+   "conseils": [
+    "Séries : Flamingos, Narcos, Manatees, Club de Fútbol (Vice City) ; Swingers, Penetrators, Wrath (Liberty City) ; Corkers, Panic, Pounders (Los Santos) ; Backyard Wrestling, America's Next Top Hooker, danseuses Delights, Jack of Hearts et Nine1Nine, Legends of Ratface, Right Wing, Ed Comics.",
+    "La série Vice City Flamingos complète débloque le filtre de triche Bubblegum."
+   ],
+   "lieux": [
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "Partout dans Leonida",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Cartes à collectionner",
+     "url": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "waink-monuments",
+   "categorie": "collections",
+   "titre": "Scans WAiNK : monuments",
+   "sousTitre": "31 monuments à scanner",
+   "rarete": "Collection",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "WAiNK",
+     "valeur": "108 scans en 5 types (monuments, curiosités, sculptures, Peewees, No Flusher)"
+    },
+    {
+     "label": "100 %",
+     "valeur": "100 scans"
+    }
+   ],
+   "securite": "Aucune.",
+   "methode": [
+    "Ouvre l'appli WAiNK près du monument et scanne-le."
+   ],
+   "lieux": [
+    {
+     "x": 421,
+     "y": 385.9,
+     "approx": true,
+     "note": "Old Goliath",
+     "zone": "Ambrosia",
+     "photo": null
+    },
+    {
+     "x": 394.3,
+     "y": 526.4,
+     "approx": false,
+     "note": "Panneau Vice City",
+     "gtadb": "L456",
+     "lieuGtadb": "Vice City Sign, Vice City International Airport",
+     "photo": null
+    },
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "Bonanza Giant · Bonanza",
+     "photo": null
+    },
+    {
+     "x": 309.4,
+     "y": 559.7,
+     "approx": false,
+     "note": "Maison expérimentale de Bobcat Key",
+     "gtadb": "L1068",
+     "lieuGtadb": "Bobcat Key, Mariana County",
+     "photo": null
+    },
+    {
+     "x": 390.6,
+     "y": 265.3,
+     "approx": true,
+     "note": "Papeterie Lawton Co.",
+     "zone": "Moreau",
+     "photo": null
+    },
+    {
+     "x": 330.7,
+     "y": 346.7,
+     "approx": false,
+     "note": "Verger de Farmer Scrumpy",
+     "gtadb": "L3816",
+     "lieuGtadb": "Farmer Scrumpy's Petting Zoo, Kelly County",
+     "photo": null
+    },
+    {
+     "x": 491,
+     "y": 515.4,
+     "approx": true,
+     "note": "IAA's Friends of Freedom",
+     "zone": "Downtown",
+     "photo": null
+    },
+    {
+     "x": 530.5,
+     "y": 312.9,
+     "approx": true,
+     "note": "Bâtiment non identifié",
+     "zone": "Little Hardin Island",
+     "photo": null
+    },
+    {
+     "x": 356.2,
+     "y": 740.4,
+     "approx": true,
+     "note": "Thicc Herbie",
+     "zone": "Abismo Key",
+     "photo": null
+    },
+    {
+     "x": 259.4,
+     "y": 681.3,
+     "approx": false,
+     "note": "Radôme de Riquezas Keys",
+     "gtadb": "L2033",
+     "lieuGtadb": "Riquezas Keys, Mariana County",
+     "photo": null
+    },
+    {
+     "x": 306.7,
+     "y": 393.7,
+     "approx": true,
+     "note": "Fête foraine de Gellhorn",
+     "zone": "Port Gellhorn",
+     "photo": null
+    },
+    {
+     "x": 491,
+     "y": 515.4,
+     "approx": true,
+     "note": "Périscope de Downtown",
+     "zone": "Downtown",
+     "photo": null
+    },
+    {
+     "x": 532.7,
+     "y": 314.2,
+     "approx": false,
+     "note": "Phare St. Lucia",
+     "gtadb": "L3422",
+     "lieuGtadb": "St. Lucia Lighthouse, Little Hardin Island",
+     "photo": null
+    },
+    {
+     "x": 383.2,
+     "y": 442.2,
+     "approx": true,
+     "note": "Sky Ride",
+     "zone": "Emerald Springs",
+     "photo": null
+    },
+    {
+     "x": 428.5,
+     "y": 660.6,
+     "approx": true,
+     "note": "Tour d'observation de Pelican Valley (approx.)",
+     "gtadb": "L625",
+     "lieuGtadb": "Grassrivers Visitor Center, Mariana County",
+     "photo": null
+    },
+    {
+     "x": 390.6,
+     "y": 265.3,
+     "approx": true,
+     "note": "Cabane du hors-la-loi",
+     "zone": "Moreau",
+     "photo": null
+    },
+    {
+     "x": 264.3,
+     "y": 527.6,
+     "approx": true,
+     "note": "Phare de Belpoint",
+     "zone": "Belpoint",
+     "photo": null
+    },
+    {
+     "x": 404.8,
+     "y": 312.9,
+     "approx": false,
+     "note": "Belvédère de Kalaga",
+     "gtadb": "L530",
+     "lieuGtadb": "Mount Kalaga, Lummox County",
+     "photo": null
+    },
+    {
+     "x": 335.2,
+     "y": 300.3,
+     "approx": true,
+     "note": "Cairns de Grayson",
+     "zone": "Grayson",
+     "photo": null
+    },
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "Observatoire Hoffman · nord du comté de Kelly",
+     "photo": null
+    },
+    {
+     "x": 512.7,
+     "y": 508,
+     "approx": false,
+     "note": "Dock Ring",
+     "gtadb": "L438",
+     "lieuGtadb": "Dock Ring, Shoreline, Vice City",
+     "photo": null
+    },
+    {
+     "x": 335.2,
+     "y": 300.3,
+     "approx": true,
+     "note": "Grayson Assembly",
+     "zone": "Grayson",
+     "photo": null
+    },
+    {
+     "x": 275.7,
+     "y": 409.6,
+     "approx": false,
+     "note": "Base radar de Wild Hog Point",
+     "gtadb": "L3434",
+     "lieuGtadb": "Wild Hog Point, Kelly County",
+     "photo": null
+    },
+    {
+     "x": 383.2,
+     "y": 442.2,
+     "approx": true,
+     "note": "Grande mamelle de Howe Dairy",
+     "zone": "Emerald Springs",
+     "photo": null
+    },
+    {
+     "x": 433.5,
+     "y": 696.9,
+     "approx": true,
+     "note": "Tour Badger R&D",
+     "zone": "Key Lento",
+     "photo": null
+    },
+    {
+     "x": 531.3,
+     "y": 562.9,
+     "approx": true,
+     "note": "Aqua Stadium",
+     "zone": "Gloriana Key",
+     "photo": null
+    },
+    {
+     "x": 389.7,
+     "y": 419.4,
+     "approx": false,
+     "note": "Château d'eau de Tucker's Citrus Farms",
+     "gtadb": "L402",
+     "lieuGtadb": "Tucker's Tower, Kelly County",
+     "photo": null
+    },
+    {
+     "x": 502.4,
+     "y": 497.9,
+     "approx": false,
+     "note": "Sahara Arena",
+     "gtadb": "L187",
+     "lieuGtadb": "Sahara Arena, Catalan Blvd, Shoreline, Vice City",
+     "photo": null
+    },
+    {
+     "x": 461.8,
+     "y": 479.6,
+     "approx": false,
+     "note": "Fleeca Field",
+     "gtadb": "L196",
+     "lieuGtadb": "Fleeca Field, Rockridge, Vice City",
+     "photo": null
+    },
+    {
+     "x": 475.1,
+     "y": 298.6,
+     "approx": true,
+     "note": "Amphithéâtre de Tallaloko (approx.)",
+     "gtadb": "L2660",
+     "lieuGtadb": "Tallaloko River, Lummox County",
+     "photo": null
+    },
+    {
+     "x": 502.3,
+     "y": 570.3,
+     "approx": false,
+     "note": "Stade de Courtland Park",
+     "gtadb": "L127",
+     "lieuGtadb": "Courtland Park Tennis Complex, Catalan Key",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Scans WAiNK : monuments",
+     "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "waink-curiosites",
+   "categorie": "collections",
+   "titre": "Scans WAiNK : curiosités",
+   "sousTitre": "35 curiosités, dont les débris spatiaux C0-B8",
+   "rarete": "Collection",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Bonus",
+     "valeur": "Scanner tous les débris spatiaux débloque le filtre Powdered Sugar"
+    }
+   ],
+   "securite": "Aucune.",
+   "methode": [
+    "Scanne chaque curiosité avec WAiNK."
+   ],
+   "lieux": [
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "Épave d'aéroglisseur · Sandbars (comté de Kelly)",
+     "photo": null
+    },
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "Épave du Meerwunder · Featherstone Islands",
+     "photo": null
+    },
+    {
+     "x": 421,
+     "y": 385.9,
+     "approx": true,
+     "note": "Résidence anti-sucre",
+     "zone": "Ambrosia",
+     "photo": null
+    },
+    {
+     "x": 331.6,
+     "y": 710.7,
+     "approx": false,
+     "note": "Navire espion abandonné",
+     "gtadb": "L3439",
+     "lieuGtadb": "Permit Keys, Mariana County",
+     "photo": null
+    },
+    {
+     "x": 373.4,
+     "y": 450.5,
+     "approx": false,
+     "note": "Camp Moonflower",
+     "gtadb": "L1553",
+     "lieuGtadb": "Emerald River, Kelly County",
+     "photo": null
+    },
+    {
+     "x": 375.1,
+     "y": 661.1,
+     "approx": false,
+     "note": "Requins morts",
+     "gtadb": "L3446",
+     "lieuGtadb": "Wetman Bay, Mariana County",
+     "photo": null
+    },
+    {
+     "x": 390.6,
+     "y": 265.3,
+     "approx": true,
+     "note": "Empreintes fossiles",
+     "zone": "Moreau",
+     "photo": null
+    },
+    {
+     "x": 331.6,
+     "y": 710.7,
+     "approx": false,
+     "note": "Site de fête sur la plage",
+     "gtadb": "L3439",
+     "lieuGtadb": "Permit Keys, Mariana County",
+     "photo": null
+    },
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "Allée des fées · sud-ouest du comté de Lummox",
+     "photo": null
+    },
+    {
+     "x": 512.3,
+     "y": 566.9,
+     "approx": false,
+     "note": "Sirène en vitrine",
+     "gtadb": "L2026",
+     "lieuGtadb": "Vice City Oceanarium, Catalan Key",
+     "photo": null
+    },
+    {
+     "x": 390.6,
+     "y": 265.3,
+     "approx": true,
+     "note": "Ruines espagnoles",
+     "zone": "Moreau",
+     "photo": null
+    },
+    {
+     "x": 475.1,
+     "y": 298.6,
+     "approx": true,
+     "note": "Substance intrigante · lac Tallaloko (approx.)",
+     "gtadb": "L2660",
+     "lieuGtadb": "Tallaloko River, Lummox County",
+     "photo": null
+    },
+    {
+     "x": 297.3,
+     "y": 506.1,
+     "approx": true,
+     "note": "Maison d'Halloween",
+     "zone": "Capri",
+     "photo": null
+    },
+    {
+     "x": 433.5,
+     "y": 696.9,
+     "approx": true,
+     "note": "Maison de Noël",
+     "zone": "Key Lento",
+     "photo": null
+    },
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "Dino Golf · Frogswater",
+     "photo": null
+    },
+    {
+     "x": 375.1,
+     "y": 661.1,
+     "approx": false,
+     "note": "Ferme des No Flusher",
+     "gtadb": "L3446",
+     "lieuGtadb": "Wetman Bay, Mariana County",
+     "photo": null
+    },
+    {
+     "x": 373.4,
+     "y": 450.5,
+     "approx": false,
+     "note": "Maison abandonnée",
+     "gtadb": "L1553",
+     "lieuGtadb": "Emerald River, Kelly County",
+     "photo": null
+    },
+    {
+     "x": 404.8,
+     "y": 312.9,
+     "approx": false,
+     "note": "Belvédère des amoureux",
+     "gtadb": "L530",
+     "lieuGtadb": "Mount Kalaga, Lummox County",
+     "photo": null
+    },
+    {
+     "x": 335.2,
+     "y": 300.3,
+     "approx": true,
+     "note": "Cimetière pour animaux",
+     "zone": "Grayson",
+     "photo": null
+    },
+    {
+     "x": 436.6,
+     "y": 663.9,
+     "approx": false,
+     "note": "Piano sur une île déserte",
+     "gtadb": "L3451",
+     "lieuGtadb": "Shoeless Keys, Mariana County",
+     "photo": null
+    },
+    {
+     "x": 566,
+     "y": 489.9,
+     "approx": true,
+     "note": "Véhicules promotionnels en sable",
+     "zone": "Ocean Beach",
+     "photo": null
+    },
+    {
+     "x": 470.2,
+     "y": 422.2,
+     "approx": true,
+     "note": "Topiaires de Belville",
+     "zone": "Belville",
+     "photo": null
+    },
+    {
+     "x": 356.2,
+     "y": 740.4,
+     "approx": true,
+     "note": "Carcasse d'Abismo Key",
+     "zone": "Abismo Key",
+     "photo": null
+    },
+    {
+     "x": 375.1,
+     "y": 661.1,
+     "approx": false,
+     "note": "Carcasse de Wetman Bay",
+     "gtadb": "L3446",
+     "lieuGtadb": "Wetman Bay, Mariana County",
+     "photo": null
+    },
+    {
+     "x": 294.6,
+     "y": 712.1,
+     "approx": false,
+     "note": "Carcasse de Goose Key",
+     "gtadb": "L354",
+     "lieuGtadb": "Mile Zero Air Station, Goose Key",
+     "photo": null
+    },
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "Moteur C0-B8 · mine d'or Mac Alister",
+     "photo": null
+    },
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "Débris C0-B8 · Featherstone Islands",
+     "photo": null
+    },
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "Carénage C0-B8 · Featherstone Islands",
+     "photo": null
+    },
+    {
+     "x": 566.3,
+     "y": 554.3,
+     "approx": true,
+     "note": "Grande entrée",
+     "zone": "Dalton Island",
+     "photo": null
+    },
+    {
+     "x": 331.6,
+     "y": 710.7,
+     "approx": false,
+     "note": "Poteau indicateur",
+     "gtadb": "L3439",
+     "lieuGtadb": "Permit Keys, Mariana County",
+     "photo": null
+    },
+    {
+     "x": 421,
+     "y": 385.9,
+     "approx": true,
+     "note": "Maison vaisseau spatial",
+     "zone": "Ambrosia",
+     "photo": null
+    },
+    {
+     "x": 403.2,
+     "y": 661.6,
+     "approx": false,
+     "note": "Étang aux couleurs vives",
+     "gtadb": "L3748",
+     "lieuGtadb": "Cottonmouth Lake, Mariana County",
+     "photo": null
+    },
+    {
+     "x": 357,
+     "y": 613.3,
+     "approx": true,
+     "note": "Enclos à animal non identifié (UAP)",
+     "zone": "Watson Bay",
+     "photo": null
+    },
+    {
+     "x": 383.2,
+     "y": 442.2,
+     "approx": true,
+     "note": "Selkie Hole",
+     "zone": "Emerald Springs",
+     "photo": null
+    },
+    {
+     "x": 433.5,
+     "y": 696.9,
+     "approx": true,
+     "note": "Chalet sous-marin Plunge Masters",
+     "zone": "Key Lento",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Scans WAiNK : curiosités",
+     "url": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "waink-sculptures",
+   "categorie": "collections",
+   "titre": "Scans WAiNK : sculptures",
+   "sousTitre": "23 sculptures et statues",
+   "rarete": "Collection",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Compte pour",
+     "valeur": "Les 100 scans WAiNK du 100 %"
+    }
+   ],
+   "securite": "Aucune.",
+   "methode": [
+    "Scanne chaque sculpture avec WAiNK."
+   ],
+   "lieux": [
+    {
+     "x": 491,
+     "y": 515.4,
+     "approx": true,
+     "note": "Leonida Snow",
+     "zone": "Downtown",
+     "photo": null
+    },
+    {
+     "x": 505.5,
+     "y": 444.4,
+     "approx": true,
+     "note": "Gimme All Your Oil",
+     "zone": "Vice Decor District",
+     "photo": null
+    },
+    {
+     "x": 504.4,
+     "y": 490.5,
+     "approx": false,
+     "note": "Flam Gummies",
+     "gtadb": "L486",
+     "lieuGtadb": "Panos Plaza, Bayside, Vice City",
+     "photo": null
+    },
+    {
+     "x": 436.6,
+     "y": 663.9,
+     "approx": false,
+     "note": "Statue du centre d'accueil de Grassrivers",
+     "gtadb": "L3451",
+     "lieuGtadb": "Shoeless Keys, Mariana County",
+     "photo": null
+    },
+    {
+     "x": 475.1,
+     "y": 298.6,
+     "approx": true,
+     "note": "T-Rex de la casse (approx.)",
+     "gtadb": "L2660",
+     "lieuGtadb": "Tallaloko River, Lummox County",
+     "photo": null
+    },
+    {
+     "x": 433.5,
+     "y": 696.9,
+     "approx": true,
+     "note": "Plaque Fatal Incursion",
+     "zone": "Key Lento",
+     "photo": null
+    },
+    {
+     "x": 472.8,
+     "y": 653.6,
+     "approx": false,
+     "note": "Sculpture Triangler",
+     "gtadb": "L1825",
+     "lieuGtadb": "Corsair Key, Mariana County",
+     "photo": null
+    },
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "Chariot to Valhalla · sud-ouest du comté de Lummox",
+     "photo": null
+    },
+    {
+     "x": 306.7,
+     "y": 393.7,
+     "approx": true,
+     "note": "Monument de Leonida",
+     "zone": "Port Gellhorn",
+     "photo": null
+    },
+    {
+     "x": 479.8,
+     "y": 308.2,
+     "approx": true,
+     "note": "Mother Rushwood",
+     "zone": "Millport",
+     "photo": null
+    },
+    {
+     "x": 566,
+     "y": 489.9,
+     "approx": true,
+     "note": "Large Lure",
+     "zone": "Ocean Beach",
+     "photo": null
+    },
+    {
+     "x": 500.9,
+     "y": 478.8,
+     "approx": true,
+     "note": "Jardin de Catalan Blvd",
+     "zone": "Bayside",
+     "photo": null
+    },
+    {
+     "x": 474.6,
+     "y": 571.5,
+     "approx": true,
+     "note": "Colossus",
+     "zone": "Peacock Bay",
+     "photo": null
+    },
+    {
+     "x": 536.7,
+     "y": 483,
+     "approx": true,
+     "note": "Mémorial Blanco",
+     "zone": "Salton Memorial Island",
+     "photo": null
+    },
+    {
+     "x": 391.8,
+     "y": 467.2,
+     "approx": false,
+     "note": "Totem de Buckskin Swamp",
+     "gtadb": "L4094",
+     "lieuGtadb": "Buckskin Swamp",
+     "photo": null
+    },
+    {
+     "x": 484.2,
+     "y": 545.4,
+     "approx": true,
+     "note": "Fontaine pixel",
+     "zone": "Tequesta",
+     "photo": null
+    },
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "Mascotte Thrillbilly · Frogswater",
+     "photo": null
+    },
+    {
+     "x": 297.3,
+     "y": 506.1,
+     "approx": true,
+     "note": "La grande dinde de Capri",
+     "zone": "Capri",
+     "photo": null
+    },
+    {
+     "x": 567,
+     "y": 448.3,
+     "approx": true,
+     "note": "Neptune Rises",
+     "zone": "Washington Beach",
+     "photo": null
+    },
+    {
+     "x": 567,
+     "y": 448.3,
+     "approx": true,
+     "note": "Sculpture du Vice Museum of Art",
+     "zone": "Washington Beach",
+     "photo": null
+    },
+    {
+     "x": 433.5,
+     "y": 696.9,
+     "approx": true,
+     "note": "The Wonder Whale",
+     "zone": "Key Lento",
+     "photo": null
+    },
+    {
+     "x": 567,
+     "y": 448.3,
+     "approx": true,
+     "note": "Statue Princess Robot Bubblegum",
+     "zone": "Washington Beach",
+     "photo": null
+    },
+    {
+     "x": 356.1,
+     "y": 351.8,
+     "approx": false,
+     "note": "Monument à la suprématie leonidienne",
+     "gtadb": "L1341",
+     "lieuGtadb": "Manifest Canyon, Kelly County",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Scans WAiNK : sculptures",
+     "url": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "panneaux-peewees",
+   "categorie": "collections",
+   "titre": "Panneaux Peewees",
+   "sousTitre": "4 panneaux · tenue Mr Enigma x Peewees",
+   "rarete": "Collection",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Récompense",
+     "valeur": "Casquette et t-shirt Mr Enigma x Peewees (pour les deux héros)"
+    }
+   ],
+   "securite": "Aucune (bord d'autoroute).",
+   "methode": [
+    "Scanne les 4 panneaux avec WAiNK, sur la bonne face.",
+    "Parle au gérant du Peewees de Belville pour recevoir la tenue."
+   ],
+   "lieux": [
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "1 · Face ouest, entre les voies de l'autoroute, limite Grassrivers et nord du comté de Mariana",
+     "photo": null
+    },
+    {
+     "x": 442.2,
+     "y": 493.6,
+     "approx": true,
+     "note": "2 · Face ouest, au nord-ouest du Ron Stop'n'Snack de Balsero",
+     "zone": "Balsero",
+     "photo": null
+    },
+    {
+     "x": 511.9,
+     "y": 394.3,
+     "approx": true,
+     "note": "3 · Face nord, rive est du lac Leonida, près du Mount Hailes Club",
+     "zone": "Waning Sands",
+     "photo": null
+    },
+    {
+     "x": 335.2,
+     "y": 300.3,
+     "approx": true,
+     "note": "4 · Face nord, au sud-est de Grayson",
+     "zone": "Grayson",
+     "photo": null
+    },
+    {
+     "x": 470.2,
+     "y": 422.2,
+     "approx": true,
+     "note": "Récompense · Peewees de Belville",
+     "zone": "Belville",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Panneaux Peewees",
+     "url": "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "fresques-1010",
+   "categorie": "collections",
+   "titre": "Fresques 1010",
+   "sousTitre": "5 fresques à photographier · manquable",
+   "rarete": "Manquable",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Récompense",
+     "valeur": "1010 Cheetah + garage"
+    },
+    {
+     "label": "Condition",
+     "valeur": "Voir le post Snapmatic du début du chapitre 3"
+    }
+   ],
+   "securite": "Toits gardés pour certaines.",
+   "methode": [
+    "Consulte le post Snapmatic des fresques au début du chapitre 3. Sans lui, les photos ne comptent pas.",
+    "Photographie les 5 fresques, puis va chercher la Cheetah à Salton (code 1010)."
+   ],
+   "lieux": [
+    {
+     "x": 472.5,
+     "y": 484.9,
+     "approx": true,
+     "note": "1 · Toit des Parlor Apartments, bâtiment rond côté ouest",
+     "zone": "Rockridge",
+     "photo": null
+    },
+    {
+     "x": 491,
+     "y": 515.4,
+     "approx": true,
+     "note": "2 · Toit du Compliance Theater : grimpe à l'antenne sud",
+     "zone": "Downtown",
+     "photo": null
+    },
+    {
+     "x": 491,
+     "y": 515.4,
+     "approx": true,
+     "note": "3 · Toit d'Extraction Service, angle nord-ouest",
+     "zone": "Downtown",
+     "photo": null
+    },
+    {
+     "x": 558.6,
+     "y": 470,
+     "approx": false,
+     "note": "4 · Sous le parking au sud-est du bar Effluvia",
+     "gtadb": "L104",
+     "lieuGtadb": "Effluvia, Ocean Beach, Vice Beach",
+     "photo": null
+    },
+    {
+     "x": 491.9,
+     "y": 475.8,
+     "approx": true,
+     "note": "5 · Station de métro Mule City Line, quand le train peint est à quai",
+     "zone": "Crosstown",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Fresques 1010",
+     "url": "https://www.powerpyx.com/gta-6-all-1010-mural-locations/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "decouvertes-sous-marines",
+   "categorie": "collections",
+   "titre": "Découvertes sous-marines",
+   "sousTitre": "33 épaves et sites sous l'eau",
+   "rarete": "Collection",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "100 %",
+     "valeur": "Les 33"
+    }
+   ],
+   "securite": "Prévois la tenue de plongée.",
+   "methode": [
+    "Va sur place en bateau et plonge : la visite suffit, pas besoin de trésors.",
+    "Liste : Map > Exploration > Underwater Discoveries."
+   ],
+   "conseils": [
+    "Dont : galion, jet privé, avion de ligne, sous-marin, hélicoptère, yacht, chasseur, hôtel sous-marin, récifs de tramways, cercle de selfies et sculpture du Kraken."
+   ],
+   "lieux": [
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "29 dans le comté de Mariana",
+     "photo": null
+    },
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "2 dans le comté de Kelly (Burg Facility 3, Selfie Circle)",
+     "photo": null
+    },
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "1 à Vice-Dale (Kraken Sculpture)",
+     "photo": null
+    },
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "1 dans le comté de Leonard (Burg Facility 2)",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Découvertes sous-marines",
+     "url": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "montres-de-luxe",
+   "categorie": "collections",
+   "titre": "Montres de luxe",
+   "sousTitre": "34 montres cachées",
+   "rarete": "Collection",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "100 %",
+     "valeur": "70 styles sur 79 (montres, styles de magazines, tatouages)"
+    },
+    {
+     "label": "Triche",
+     "valeur": "10 montres : avancer l'heure ; 20 : figer l'heure"
+    }
+   ],
+   "securite": "Souvent dans des planques ou des villas.",
+   "methode": [
+    "Visibles ensuite dans la garde-robe, rubrique Accessoires."
+   ],
+   "conseils": [
+    "Fais un doigt d'honneur au robot Domestobot : un compartiment caché s'ouvre.",
+    "L'une se trouve derrière le code 955214, noté sur un toit.",
+    "Une autre vient d'un événement aléatoire du matin sur la plage : seul, suis les aboiements d'un chien."
+   ],
+   "lieux": [
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "8 dans le comté de Mariana",
+     "photo": null
+    },
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "18 à Vice-Dale",
+     "photo": null
+    },
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "Comtés de Leonard, Kelly et Lummox",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Montres de luxe",
+     "url": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "meditations",
+   "categorie": "collections",
+   "titre": "Méditations",
+   "sousTitre": "10 lieux, 18 méditations",
+   "rarete": "Collection",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Trophée",
+     "valeur": "Positive Mental Attitude"
+    },
+    {
+     "label": "100 %",
+     "valeur": "15 sur 18"
+    },
+    {
+     "label": "Astuce",
+     "valeur": "Chaque lieu compte une fois par personnage"
+    }
+   ],
+   "securite": "Aucune.",
+   "methode": [
+    "Médite à chaque lieu avec Jason, puis avec Lucia.",
+    "Le dernier lieu, au sommet du mont Kalaga, n'apparaît qu'après tous les autres."
+   ],
+   "lieux": [
+    {
+     "x": 297.3,
+     "y": 506.1,
+     "approx": true,
+     "note": "Banc de sable au large de la côte ouest de Capri",
+     "zone": "Capri",
+     "photo": null
+    },
+    {
+     "x": 391.8,
+     "y": 467.2,
+     "approx": false,
+     "note": "Ponton près d'une tour de guet",
+     "gtadb": "L4094",
+     "lieuGtadb": "Buckskin Swamp",
+     "photo": null
+    },
+    {
+     "x": 373.4,
+     "y": 450.5,
+     "approx": false,
+     "note": "Camp Moonflower, au bord de l'Emerald River",
+     "gtadb": "L1553",
+     "lieuGtadb": "Emerald River, Kelly County",
+     "photo": null
+    },
+    {
+     "x": 356.1,
+     "y": 351.8,
+     "approx": false,
+     "note": "Là où la voie ferrée croise l'autoroute",
+     "gtadb": "L1341",
+     "lieuGtadb": "Manifest Canyon, Kelly County",
+     "photo": null
+    },
+    {
+     "x": 390.6,
+     "y": 265.3,
+     "approx": true,
+     "note": "Roue à aubes d'une papeterie en ruine",
+     "zone": "Moreau",
+     "photo": null
+    },
+    {
+     "x": 411,
+     "y": 298.1,
+     "approx": false,
+     "note": "Tour au-dessus d'une mine",
+     "gtadb": "L3817",
+     "lieuGtadb": "Mount Kalaga National Park Visitor Center, Lummox County",
+     "photo": null
+    },
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "Cascade au nord-ouest de Tallaloko",
+     "photo": null
+    },
+    {
+     "x": 511.9,
+     "y": 394.3,
+     "approx": true,
+     "note": "Rocher sur la plage, à l'est de Waning Sands",
+     "zone": "Waning Sands",
+     "photo": null
+    },
+    {
+     "x": 404.8,
+     "y": 312.9,
+     "approx": false,
+     "note": "Sommet du mont Kalaga, cercle de pierres (dernière)",
+     "gtadb": "L530",
+     "lieuGtadb": "Mount Kalaga, Lummox County",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Méditations",
+     "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "flamants-a-cocaine",
+   "categorie": "collections",
+   "titre": "Flamants à cocaïne",
+   "sousTitre": "125 flamants piégés",
+   "rarete": "Collection",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "100 %",
+     "valeur": "100 sur 125"
+    },
+    {
+     "label": "Triche",
+     "valeur": "50 détruits : flamant gonflable"
+    },
+    {
+     "label": "Reconnaître",
+     "valeur": "Bec noir et blanc"
+    }
+   ],
+   "securite": "Aucune.",
+   "methode": [
+    "Tire sur un flamant rose au bec noir et blanc : il libère un paquet de cocaïne à revendre."
+   ],
+   "lieux": [
+    {
+     "x": 264.3,
+     "y": 527.6,
+     "approx": true,
+     "note": "Une dizaine sur Belpoint Island, autour des feux de flamants",
+     "zone": "Belpoint",
+     "photo": null
+    },
+    {
+     "x": 433.5,
+     "y": 696.9,
+     "approx": true,
+     "note": "Jardins et rivages de Key Lento",
+     "zone": "Key Lento",
+     "photo": null
+    },
+    {
+     "x": 357,
+     "y": 613.3,
+     "approx": true,
+     "note": "Six autour de Watson Bay",
+     "zone": "Watson Bay",
+     "photo": null
+    },
+    {
+     "x": 297.3,
+     "y": 506.1,
+     "approx": true,
+     "note": "Six à Capri, dont la maison d'Halloween",
+     "zone": "Capri",
+     "photo": null
+    },
+    {
+     "x": 397,
+     "y": 624.5,
+     "approx": false,
+     "note": "Marais de Gullet Marsh",
+     "gtadb": "L3447",
+     "lieuGtadb": "Gullet Marsh, Mariana County",
+     "photo": null
+    },
+    {
+     "x": 331.6,
+     "y": 710.7,
+     "approx": false,
+     "note": "Devant une cabane, site de fête",
+     "gtadb": "L3439",
+     "lieuGtadb": "Permit Keys, Mariana County",
+     "photo": null
+    },
+    {
+     "x": 294.6,
+     "y": 712.1,
+     "approx": false,
+     "note": "Près du pont cassé",
+     "gtadb": "L354",
+     "lieuGtadb": "Mile Zero Air Station, Goose Key",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Flamants à cocaïne",
+     "url": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "magazines-livres",
+   "categorie": "collections",
+   "titre": "Magazines, livres et BD",
+   "sousTitre": "27 lectures + 7 boîtes à livres",
+   "rarete": "Collection",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "100 %",
+     "valeur": "30 lectures au total"
+    }
+   ],
+   "securite": "Quelques-uns sont dans des maisons occupées.",
+   "methode": [
+    "Lis chaque titre une fois. Beaucoup sont sur les présentoirs des supérettes."
+   ],
+   "lieux": [
+    {
+     "x": 313.9,
+     "y": 712.5,
+     "approx": true,
+     "note": "Orca, Remote Strike · Chicky's Tiki Bar et ponton voisin",
+     "zone": "Southwind",
+     "photo": null
+    },
+    {
+     "x": 433.5,
+     "y": 696.9,
+     "approx": true,
+     "note": "RX Men, Off the Hook · 247 de Key Lento",
+     "zone": "Key Lento",
+     "photo": null
+    },
+    {
+     "x": 427.9,
+     "y": 612.3,
+     "approx": true,
+     "note": "¡BOMBAZO!, Special Friends Force, Body Copy · 247 de Hamlet",
+     "zone": "Hamlet",
+     "photo": null
+    },
+    {
+     "x": 456.1,
+     "y": 576.7,
+     "approx": true,
+     "note": "Driveshaft, PÊCHE · Xero Food Mart de Southside",
+     "zone": "Southside",
+     "photo": null
+    },
+    {
+     "x": 505.5,
+     "y": 545.6,
+     "approx": true,
+     "note": "High Rollerz · gazebo à la pointe nord",
+     "zone": "Tequesta Retreat",
+     "photo": null
+    },
+    {
+     "x": 566,
+     "y": 489.9,
+     "approx": true,
+     "note": "Lethal By Design · appartement au nord du parc",
+     "zone": "Ocean Beach",
+     "photo": null
+    },
+    {
+     "x": 474.8,
+     "y": 508.5,
+     "approx": true,
+     "note": "Passion B.C., Ratface · motel et Ron Stop'n'Snack",
+     "zone": "Little Cuba",
+     "photo": null
+    },
+    {
+     "x": 483.1,
+     "y": 466.7,
+     "approx": true,
+     "note": "Ashes of Glory · maison au nord de chez Tyrone",
+     "zone": "La Perle",
+     "photo": null
+    },
+    {
+     "x": 501.3,
+     "y": 456,
+     "approx": true,
+     "note": "Lights, Camera… et Children of Wizard Wang",
+     "zone": "Stockyard",
+     "photo": null
+    },
+    {
+     "x": 528.8,
+     "y": 434.5,
+     "approx": true,
+     "note": "Endowed · villa la plus au nord, au bord de la piscine",
+     "zone": "Leaf Links",
+     "photo": null
+    },
+    {
+     "x": 470.2,
+     "y": 422.2,
+     "approx": true,
+     "note": "Help Me Help You Help Me · à côté de chez Andy",
+     "zone": "Belville",
+     "photo": null
+    },
+    {
+     "x": 297.3,
+     "y": 506.1,
+     "approx": true,
+     "note": "Two Pricks in the Bush · maison de la route nord-ouest",
+     "zone": "Capri",
+     "photo": null
+    },
+    {
+     "x": 313.5,
+     "y": 426.5,
+     "approx": false,
+     "note": "11:59, Foiled · Eager Beaver Express",
+     "gtadb": "L91",
+     "lieuGtadb": "Eager Beaver Express, Port Gellhorn",
+     "photo": null
+    },
+    {
+     "x": 330.7,
+     "y": 346.7,
+     "approx": false,
+     "note": "Manly Gaze · verger, par le tracteur",
+     "gtadb": "L3816",
+     "lieuGtadb": "Farmer Scrumpy's Petting Zoo, Kelly County",
+     "photo": null
+    },
+    {
+     "x": 477.5,
+     "y": 309.5,
+     "approx": false,
+     "note": "The Cowboy's Prayer… · Jacob's Tavern",
+     "gtadb": "L3398",
+     "lieuGtadb": "Jacob's Tavern Bar, Millport",
+     "photo": null
+    },
+    {
+     "x": 479.8,
+     "y": 308.2,
+     "approx": true,
+     "note": "Trigger Happy · camp de bûcherons",
+     "zone": "Millport",
+     "photo": null
+    },
+    {
+     "x": 357,
+     "y": 613.3,
+     "approx": true,
+     "note": "Boîte à livres · The Wizard's Ruin",
+     "zone": "Watson Bay",
+     "photo": null
+    },
+    {
+     "x": 433.5,
+     "y": 696.9,
+     "approx": true,
+     "note": "Boîte à livres · Killer Prom",
+     "zone": "Key Lento",
+     "photo": null
+    },
+    {
+     "x": 456.1,
+     "y": 576.7,
+     "approx": true,
+     "note": "Boîte à livres · Thighlander",
+     "zone": "Southside",
+     "photo": null
+    },
+    {
+     "x": 527.5,
+     "y": 472.7,
+     "approx": true,
+     "note": "Boîte à livres · Goodnight, Dollface",
+     "zone": "Rialto Islands",
+     "photo": null
+    },
+    {
+     "x": 511.9,
+     "y": 394.3,
+     "approx": true,
+     "note": "Boîte à livres · Outback Gas Junkie",
+     "zone": "Waning Sands",
+     "photo": null
+    },
+    {
+     "x": 421,
+     "y": 385.9,
+     "approx": true,
+     "note": "Boîte à livres · Humanity vs Space",
+     "zone": "Ambrosia",
+     "photo": null
+    },
+    {
+     "x": 297.3,
+     "y": 506.1,
+     "approx": true,
+     "note": "Boîte à livres · Badlands Revenge",
+     "zone": "Capri",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Magazines, livres et BD",
+     "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
+     "date": "2026-11-28"
+    },
+    {
+     "titre": "PowerPyx — Boîtes à livres",
+     "url": "https://www.powerpyx.com/gta-6-all-book-swap-locations/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "playlists-uniques",
+   "categorie": "collections",
+   "titre": "Playlists uniques",
+   "sousTitre": "2 playlists, 5 affiches",
+   "rarete": "Collection",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "100 %",
+     "valeur": "Les 2"
+    }
+   ],
+   "securite": "Aucune.",
+   "methode": [
+    "Scanne les affiches : la playlist arrive dans la radio (On Demand ou The Vault)."
+   ],
+   "lieux": [
+    {
+     "x": 483.1,
+     "y": 466.7,
+     "approx": true,
+     "note": "Sniper of La Perle · Aunt Zola's Soul Food, TWA Ponya Tattoo, Drip Drops",
+     "zone": "La Perle",
+     "photo": null
+    },
+    {
+     "x": 490.6,
+     "y": 474.7,
+     "approx": false,
+     "note": "Sniper of La Perle · cabine d'enregistrement est, 1er étage",
+     "gtadb": "L172",
+     "lieuGtadb": "Jack of Hearts, Miramar Dr, Crosstown, Vice City",
+     "photo": null
+    },
+    {
+     "x": 487.8,
+     "y": 497.4,
+     "approx": false,
+     "note": "The Vault Radio · affiche rouge à l'entrée",
+     "gtadb": "L556",
+     "lieuGtadb": "The Vault, Downtown, Vice City",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Playlists uniques",
+     "url": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "jeux-et-golf",
+   "categorie": "collections",
+   "titre": "Jeux vidéo et golfs",
+   "sousTitre": "4 jeux d'arcade, 5 parcours",
+   "rarete": "Activité",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Jeux",
+     "valeur": "Tenebrae Lux, Street Trash III, Time Jackers Rewind, Bang For Your Buck"
+    },
+    {
+     "label": "Trophée",
+     "valeur": "Stick Fiddler (finir un jeu)"
+    }
+   ],
+   "securite": "Aucune.",
+   "methode": [
+    "Trois jeux se lancent sur la console de ton salon ; Bang For Your Buck est sur les bornes d'arcade.",
+    "Le 100 % demande 2 minigolfs sur 3."
+   ],
+   "lieux": [
+    {
+     "x": 392.3,
+     "y": 489.4,
+     "approx": false,
+     "note": "Minigolf King Gator",
+     "gtadb": "L3785",
+     "lieuGtadb": "King Gator Adventure Golf, Buckskin",
+     "photo": null
+    },
+    {
+     "x": 511.9,
+     "y": 394.3,
+     "approx": true,
+     "note": "Minigolf Frontier Adventure et golf du Mount Hailes Club",
+     "zone": "Waning Sands",
+     "photo": null
+    },
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "Dino Golf Challenge · Frogswater",
+     "photo": null
+    },
+    {
+     "x": 534.1,
+     "y": 439.5,
+     "approx": false,
+     "note": "Golf de Leaf Links",
+     "gtadb": "L431",
+     "lieuGtadb": "Leaf Links Golf Club?, Leaf Links, Vice Beach",
+     "photo": null
+    },
+    {
+     "x": 306.7,
+     "y": 393.7,
+     "approx": true,
+     "note": "Borne d'arcade devant Bargain World",
+     "zone": "Port Gellhorn",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Jeux vidéo",
+     "url": "https://www.powerpyx.com/gta-6-all-video-game-locations/",
+     "date": "2026-11-28"
+    },
+    {
+     "titre": "PowerPyx — Golfs",
+     "url": "https://www.powerpyx.com/gta-6-all-golf-course-locations/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "codes-de-triche",
+   "categorie": "collections",
+   "titre": "Codes de triche",
+   "sousTitre": "61 codes, après l'histoire",
+   "rarete": "Secret",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Disponibles",
+     "valeur": "Après la fin de l'histoire, une fois débloqués"
+    },
+    {
+     "label": "Attention",
+     "valeur": "Ils désactivent trophées et sauvegarde"
+    }
+   ],
+   "securite": "Aucune.",
+   "methode": [
+    "Sors le téléphone (haut), maintiens L1/LB, appuie sur R1/RB, puis tape la combinaison.",
+    "250 000 $ : haut, droite, bas, gauche, haut, gauche, bas, droite.",
+    "Focus illimité : bas, haut, haut, bas, haut, bas, haut, bas, haut, droite.",
+    "Gilet pare-balles (100 entraînements) : bas, haut, gauche, haut, haut, haut, haut, haut, bas, bas.",
+    "Munitions max (25 médailles de bronze au stand de tir) : bas, haut, droite, bas, gauche, gauche, haut, haut, bas, gauche.",
+    "Changer la météo : bas, droite, haut, bas, droite, haut, droite."
+   ],
+   "conseils": [
+    "Liste complète dans le menu Progression > Triche, avec la condition de chaque code (montres, stands de tir, défis…)."
+   ],
+   "lieux": [
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "Menu Progression > Triche",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Tous les codes de triche",
+     "url": "https://www.powerpyx.com/gta-6-all-cheats/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "banques",
+   "categorie": "braquages",
+   "titre": "Banques",
+   "sousTitre": "14 petites agences, 8 grandes chambres fortes",
+   "rarete": "Braquage",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Petites banques",
+     "valeur": "Après « Credit Check » (chapitre 3) : 5 000 à 45 000 $"
+    },
+    {
+     "label": "Chambres fortes",
+     "valeur": "Après « That's Where the Money Is… » (fin du chapitre 4) : jusqu'à 205 000 $"
+    },
+    {
+     "label": "Trophée",
+     "valeur": "Maximum Withdrawal (5 chambres fortes)"
+    }
+   ],
+   "securite": "Chambre forte = 4 étoiles immédiates. Fuis à moto, puis change de véhicule.",
+   "methode": [
+    "Vide la caisse et le coffre de chaque agence ; le brouilleur de packs de teinture (Credit Check) permet de revendre les billets marqués.",
+    "Chambres fortes : suis un fourgon blindé. Quand le convoyeur entre, la chambre forte reste ouverte un moment.",
+    "Yasmani vend des tuyaux sur les fourgons (10 000 $) après ses premières missions."
+   ],
+   "lieux": [
+    {
+     "x": 433.5,
+     "y": 696.9,
+     "approx": true,
+     "note": "Fleeca Key Lento (5 à 20 k$)",
+     "zone": "Key Lento",
+     "photo": null
+    },
+    {
+     "x": 357,
+     "y": 613.3,
+     "approx": true,
+     "note": "Shorefront Watson Bay (5 à 20 k$)",
+     "zone": "Watson Bay",
+     "photo": null
+    },
+    {
+     "x": 295.3,
+     "y": 503.2,
+     "approx": false,
+     "note": "Gibson Brothers Bank (10 à 30 k$)",
+     "gtadb": "L2842",
+     "lieuGtadb": "Gibson Brothers Bank, Capri",
+     "photo": null
+    },
+    {
+     "x": 474.6,
+     "y": 571.5,
+     "approx": true,
+     "note": "Lombank et Fleeca Peacock Bay (5 à 20 k$)",
+     "zone": "Peacock Bay",
+     "photo": null
+    },
+    {
+     "x": 491,
+     "y": 515.4,
+     "approx": true,
+     "note": "Shorefront Downtown (5 à 15 k$) · chambres fortes Lombank et Fleeca (100 à 205 k$)",
+     "zone": "Downtown",
+     "photo": null
+    },
+    {
+     "x": 472.5,
+     "y": 484.9,
+     "approx": true,
+     "note": "Shorefront Rockridge (5 à 20 k$)",
+     "zone": "Rockridge",
+     "photo": null
+    },
+    {
+     "x": 500.9,
+     "y": 478.8,
+     "approx": true,
+     "note": "Lombank Bayside (15 à 45 k$)",
+     "zone": "Bayside",
+     "photo": null
+    },
+    {
+     "x": 567,
+     "y": 448.3,
+     "approx": true,
+     "note": "Fleeca Washington Beach (10 à 30 k$)",
+     "zone": "Washington Beach",
+     "photo": null
+    },
+    {
+     "x": 566,
+     "y": 489.9,
+     "approx": true,
+     "note": "Lombank, Fleeca, Shorefront (5 à 45 k$) · 4 chambres fortes (75 à 205 k$)",
+     "zone": "Ocean Beach",
+     "photo": null
+    },
+    {
+     "x": 468.5,
+     "y": 424.8,
+     "approx": false,
+     "note": "Druthers State Bank (15 à 45 k$)",
+     "gtadb": "L3860",
+     "lieuGtadb": "Druthers State Bank, Belville",
+     "photo": null
+    },
+    {
+     "x": 421,
+     "y": 385.9,
+     "approx": true,
+     "note": "Shorefront Ambrosia (5 à 15 k$)",
+     "zone": "Ambrosia",
+     "photo": null
+    },
+    {
+     "x": 484.2,
+     "y": 545.4,
+     "approx": true,
+     "note": "Chambre forte Fleeca Tequesta (65 à 110 k$)",
+     "zone": "Tequesta",
+     "photo": null
+    },
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "Chambre forte Fleeca VCIA (100 à 150 k$)",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Braquages de banques",
+     "url": "https://www.powerpyx.com/gta-6-all-bank-jobs-locations-bank-vaults/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "operations-de-gangs",
+   "categorie": "braquages",
+   "titre": "Opérations de gangs",
+   "sousTitre": "39 planques de 9 gangs",
+   "rarete": "Braquage",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Trophée",
+     "valeur": "Pest Control (une par gang)"
+    },
+    {
+     "label": "100 %",
+     "valeur": "Toutes"
+    },
+    {
+     "label": "Butin",
+     "valeur": "Coffre, drogue, montres, variantes d'armes"
+    }
+   ],
+   "securite": "Planques armées. Elles se remplissent à nouveau après un moment.",
+   "methode": [
+    "Une icône jaune apparaît quand tu entres dans la zone. Au survol, la carte indique le nombre d'objets de valeur.",
+    "Ramasse tous les objets de valeur pour la valider, puis revends la drogue à un receleur."
+   ],
+   "conseils": [
+    "Gangs : Kingfishers (3), Kolts & Associates (5), M7 (2), La Polilla Negra (2), Final Chapter (4), San4San (5), PTT Youngin$ (2, +1 Ultimate), Guardia Brothers (3), autres criminels (13)."
+   ],
+   "lieux": [
+    {
+     "x": 403.4,
+     "y": 652.5,
+     "approx": false,
+     "note": "Kingfishers · Sunrise RV Park",
+     "gtadb": "L265",
+     "lieuGtadb": "Sunrise RV Park, Mariana County",
+     "photo": null
+    },
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "Kingfishers · Fishing Shacks, Manatee Motel",
+     "photo": null
+    },
+    {
+     "x": 297.6,
+     "y": 387.9,
+     "approx": false,
+     "note": "Kolts · La Cascara Motel (Scrapper VF5C)",
+     "gtadb": "L806",
+     "lieuGtadb": "La Cascara Motel, Port Gellhorn",
+     "photo": null
+    },
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "Kolts · Kingpin Bowling, June Warehouse, Brooks Boatworks, Stash House",
+     "photo": null
+    },
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "M7 · M7 Compound, Weed Grow",
+     "photo": null
+    },
+    {
+     "x": 357,
+     "y": 613.3,
+     "approx": true,
+     "note": "La Polilla Negra · Watson Bay Safehouse, Palmer Fishing Warehouse",
+     "zone": "Watson Bay",
+     "photo": null
+    },
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "Final Chapter · Farm Fix Meth Lab, Biker Hideout, Hog Stars Garage, Irons Building Supply",
+     "photo": null
+    },
+    {
+     "x": 472.5,
+     "y": 474.6,
+     "approx": false,
+     "note": "San4San · JanJak's Garage, La Perle Trap House",
+     "gtadb": "L2796",
+     "lieuGtadb": "Janjak's Garage, La Perle, Vice City",
+     "photo": null
+    },
+    {
+     "x": 472.5,
+     "y": 484.9,
+     "approx": true,
+     "note": "San4San · Parlor Apartments",
+     "zone": "Rockridge",
+     "photo": null
+    },
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "San4San · Sound4Sound Studio, Illegal Sneaker Trade",
+     "photo": null
+    },
+    {
+     "x": 456.1,
+     "y": 576.7,
+     "approx": true,
+     "note": "PTT Youngin$ · Southside Trap House, Kamar Devon Community Center",
+     "zone": "Southside",
+     "photo": null
+    },
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "Guardia Brothers · Saber Shipping Yard, Casa Guardia, Saber Shipping Facility",
+     "photo": null
+    },
+    {
+     "x": 566,
+     "y": 489.9,
+     "approx": true,
+     "note": "Autres · Ocean Beach Lab",
+     "zone": "Ocean Beach",
+     "photo": null
+    },
+    {
+     "x": 527.5,
+     "y": 472.7,
+     "approx": true,
+     "note": "Autres · Vespucci Mansion",
+     "zone": "Rialto Islands",
+     "photo": null
+    },
+    {
+     "x": 465.8,
+     "y": 529.1,
+     "approx": true,
+     "note": "Autres · Slator Towing Inc",
+     "zone": "Salton",
+     "photo": null
+    },
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "Autres · Walker Farm, Mill Station Radar Base, Exotic Animals Front, Cigar Import Front, Gas Station Meth Front…",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Opérations de gangs",
+     "url": "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "bijouteries-et-commerces",
+   "categorie": "braquages",
+   "titre": "Bijouteries et commerces",
+   "sousTitre": "20 bijouteries, 15 prêteurs, 7 Payday Loans",
+   "rarete": "Braquage",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Bijouteries",
+     "valeur": "Après « Yasmani's Jewelry Jobs » (chapitre 3)"
+    },
+    {
+     "label": "Prêteurs sur gages",
+     "valeur": "Après « Coffee Break » (chapitre 2)"
+    },
+    {
+     "label": "Sans enjeu",
+     "valeur": "72 supérettes, 14 magasins d'alcool, 21 fast-foods"
+    }
+   ],
+   "securite": "Alarme et caméras : coupe-les dans l'arrière-boutique.",
+   "methode": [
+    "Menace le personnel, entre dans l'arrière-boutique, coupe l'alarme et efface les vidéos.",
+    "Brise les vitrines et vide le coffre. À deux, la sécurité abandonne plus facilement.",
+    "Distributeurs (via Yasmani) : arrache-les avec une voiture à treuil."
+   ],
+   "lieux": [
+    {
+     "x": null,
+     "y": null,
+     "approx": true,
+     "note": "Partout : filtre Carte > Braquages",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Types de braquages",
+     "url": "https://www.powerpyx.com/gta-6-all-robbery-types/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "receleurs",
+   "categorie": "braquages",
+   "titre": "Receleurs",
+   "sousTitre": "Où revendre drogue, bijoux et billets marqués",
+   "rarete": "Service",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "Meilleur pour la drogue",
+     "valeur": "Tyrone (La Perle)"
+    },
+    {
+     "label": "Meilleur pour bijoux et billets",
+     "valeur": "Yasmani (Little Cuba)"
+    },
+    {
+     "label": "Voitures",
+     "valeur": "Moses (sans traceur), Randy (traceur avancé)"
+    }
+   ],
+   "securite": "Aucune.",
+   "methode": [
+    "Dépose le sac de butin dans le conteneur du receleur (icône verte avec ses initiales).",
+    "Dès le chapitre 3, tu peux vendre depuis n'importe quel garage, ou laisser ton partenaire le faire (sac dans le coffre)."
+   ],
+   "conseils": [
+    "Brian et Donnie (Key Lento) ne sont disponibles qu'au chapitre 1."
+   ],
+   "lieux": [
+    {
+     "x": 483.1,
+     "y": 466.7,
+     "approx": true,
+     "note": "Tyrone",
+     "zone": "La Perle",
+     "photo": null
+    },
+    {
+     "x": 474.8,
+     "y": 508.5,
+     "approx": true,
+     "note": "Yasmani",
+     "zone": "Little Cuba",
+     "photo": null
+    },
+    {
+     "x": 442.2,
+     "y": 493.6,
+     "approx": true,
+     "note": "Randy · voitures à traceur avancé",
+     "zone": "Balsero",
+     "photo": null
+    },
+    {
+     "x": 306.7,
+     "y": 393.7,
+     "approx": true,
+     "note": "Moses (voitures) et Dunk",
+     "zone": "Port Gellhorn",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Receleurs",
+     "url": "https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  },
+  {
+   "id": "avions-et-helicos",
+   "categorie": "braquages",
+   "titre": "Avions et hélicoptères",
+   "sousTitre": "Où en prendre un sans alerte",
+   "rarete": "Astuce",
+   "statut": "confirme",
+   "infos": [
+    {
+     "label": "À éviter",
+     "valeur": "Les jets de l'aéroport international : avions de chasse aux trousses"
+    }
+   ],
+   "securite": "Préfère les pistes non gardées.",
+   "methode": [
+    "Les héliports (icône H en zoomant) ont presque toujours un hélicoptère. Monte par l'ascenseur des gratte-ciel."
+   ],
+   "lieux": [
+    {
+     "x": 433.5,
+     "y": 696.9,
+     "approx": true,
+     "note": "Avion sur la piste près de chez Jason",
+     "zone": "Key Lento",
+     "photo": null
+    },
+    {
+     "x": 427.9,
+     "y": 612.3,
+     "approx": true,
+     "note": "Hélicoptère sur l'héliport à l'est",
+     "zone": "Hamlet",
+     "photo": null
+    },
+    {
+     "x": 566,
+     "y": 489.9,
+     "approx": true,
+     "note": "Hélicoptère sur un toit d'hôtel",
+     "zone": "Ocean Beach",
+     "photo": null
+    },
+    {
+     "x": 282.8,
+     "y": 410.4,
+     "approx": false,
+     "note": "Avion et hélicoptère, au sud de Port Gellhorn",
+     "gtadb": "L1554",
+     "lieuGtadb": "Wild Hog Airfield, Port Gellhorn",
+     "photo": null
+    },
+    {
+     "x": 421,
+     "y": 385.9,
+     "approx": true,
+     "note": "Hélicoptère au nord d'Ambrosia",
+     "zone": "Ambrosia",
+     "photo": null
+    }
+   ],
+   "sources": [
+    {
+     "titre": "PowerPyx — Avions et hélicoptères",
+     "url": "https://www.powerpyx.com/gta-6-helicopter-plane-locations/",
+     "date": "2026-11-28"
+    }
+   ],
+   "spoiler": "aucun",
+   "verifieLe": "2026-11-28"
+  }
+ ]
+}

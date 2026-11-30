@@ -1,0 +1,205 @@
+[
+  {
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "tags": [
+      "histoire",
+      "chapitres"
+    ],
+    "maj": "2026-11-30",
+    "id": "structure-de-l-histoire",
+    "titre": "Structure de l'histoire",
+    "spoiler": false,
+    "resume": "5 chapitres et 91 missions principales : un récit plus proche de Red Dead Redemption 2 que de GTA 5 par sa longueur.",
+    "description": [
+      "Le mode histoire de GTA 6 compte cinq chapitres et 91 missions principales, selon le recensement de PC Gamer publié à la sortie.",
+      "Le premier chapitre se joue surtout avec Jason ; la possibilité de passer librement de Jason à Lucia se débloque au cours du chapitre 2.",
+      "Les fiches de chapitre ci-dessous restent sans révélation majeure : elles indiquent le nombre de missions, les lieux et les personnages principaux."
+    ],
+    "sources": [
+      {
+        "titre": "PC Gamer — liste des chapitres et missions de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "date": "2026-11-18"
+      },
+      {
+        "titre": "PC Gamer — personnages de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-characters/",
+        "date": "2026-11-24"
+      }
+    ],
+    "liens": [
+      "missions/chapitre-1-just-like-paradise",
+      "personnages/jason-duval",
+      "personnages/lucia-caminos"
+    ]
+  },
+  {
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "tags": [
+      "chapitre 1"
+    ],
+    "maj": "2026-11-30",
+    "id": "chapitre-1-just-like-paradise",
+    "titre": "Chapitre 1 — Just Like Paradise",
+    "spoiler": true,
+    "resume": "22 missions. Jason enchaîne les petits boulots pour Brian dans les Keys, jusqu'au retour de Lucia.",
+    "description": [
+      "Le chapitre s'ouvre sur un prologue avec Lucia en prison, puis suit surtout Jason : contrebande avec Donnie, travaux pour Brian Heder, coups montés avec Cal.",
+      "On y découvre aussi la plongée (avec le chasseur de trésors Kenton Rees) et les premières rencontres avec des gangs locaux.",
+      "Le chapitre se termine par la sortie de Lucia et les retrouvailles du duo. 22 missions au total, dont une volontairement masquée par PC Gamer pour éviter les révélations."
+    ],
+    "sources": [
+      {
+        "titre": "PC Gamer — liste des chapitres et missions de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "date": "2026-11-18"
+      }
+    ],
+    "liens": [
+      "missions/structure-de-l-histoire",
+      "missions/chapitre-2-paradise-lost",
+      "personnages/brian-heder",
+      "personnages/cal-hampton",
+      "personnages/donnie"
+    ]
+  },
+  {
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "tags": [
+      "chapitre 2"
+    ],
+    "maj": "2026-11-30",
+    "id": "chapitre-2-paradise-lost",
+    "titre": "Chapitre 2 — Paradise Lost",
+    "spoiler": true,
+    "resume": "11 missions. Direction Port Gellhorn : Lucia reprend pied et apprend à voler des voitures.",
+    "description": [
+      "Le chapitre déplace l'action à Port Gellhorn. Lucia s'y installe, se fait des alliés et apprend le vol de voitures auprès du mécanicien Moses « Mo » Watkins, qui lui fournit le slim jim.",
+      "C'est dans ce chapitre que l'on peut passer librement d'un protagoniste à l'autre.",
+      "11 missions au total."
+    ],
+    "sources": [
+      {
+        "titre": "PC Gamer — liste des chapitres et missions de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "date": "2026-11-18"
+      },
+      {
+        "titre": "PC Gamer — personnages de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-characters/",
+        "date": "2026-11-24"
+      }
+    ],
+    "liens": [
+      "missions/chapitre-1-just-like-paradise",
+      "missions/chapitre-3-tits-ass-drug-money",
+      "lieux/port-gellhorn",
+      "personnages/moses-watkins",
+      "guides/voler-des-voitures"
+    ]
+  },
+  {
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "tags": [
+      "chapitre 3",
+      "braquage"
+    ],
+    "maj": "2026-11-30",
+    "id": "chapitre-3-tits-ass-drug-money",
+    "titre": "Chapitre 3 — Tits Ass Drug Money",
+    "spoiler": true,
+    "resume": "26 missions. Arrivée à Vice City, entrée dans le milieu de la musique et préparation d'un gros braquage.",
+    "description": [
+      "Jason et Lucia arrivent à Vice City et rencontrent Dre'Quan Priest, Boobie Ike puis le braqueur Raul Bautista.",
+      "Le chapitre mêle trafics, contrats pour Only Raw Records et préparatifs d'un braquage de banque qui le conclut.",
+      "On y débloque aussi de nouveaux outils de vol de véhicules (cloneur de clés, outil de découpe). 26 missions au total."
+    ],
+    "sources": [
+      {
+        "titre": "PC Gamer — liste des chapitres et missions de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "date": "2026-11-18"
+      },
+      {
+        "titre": "PC Gamer — les voitures les plus rapides de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cars-list/",
+        "date": "2026-11-27"
+      }
+    ],
+    "liens": [
+      "missions/chapitre-2-paradise-lost",
+      "missions/chapitre-4-vice-city-baby",
+      "lieux/vice-city",
+      "personnages/dre-quan-priest",
+      "personnages/boobie-ike",
+      "personnages/raul-bautista"
+    ]
+  },
+  {
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "tags": [
+      "chapitre 4",
+      "braquage"
+    ],
+    "maj": "2026-11-30",
+    "id": "chapitre-4-vice-city-baby",
+    "titre": "Chapitre 4 — Vice City, Baby",
+    "spoiler": true,
+    "resume": "25 missions. Le duo installe sa base à Ocean Beach et monte un coup de grande ampleur.",
+    "description": [
+      "Jason et Lucia s'installent à Ocean Beach et multiplient les contacts : avocat, monde de la nuit, Real Dimez, sécurité de célébrités.",
+      "Le chapitre construit un braquage d'envergure qui sert de point culminant. 25 missions au total, dont une masquée pour éviter les révélations."
+    ],
+    "sources": [
+      {
+        "titre": "PC Gamer — liste des chapitres et missions de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "date": "2026-11-18"
+      }
+    ],
+    "liens": [
+      "missions/chapitre-3-tits-ass-drug-money",
+      "missions/chapitre-5-top-of-the-world-ma",
+      "personnages/real-dimez"
+    ]
+  },
+  {
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "tags": [
+      "chapitre 5",
+      "fin"
+    ],
+    "maj": "2026-11-30",
+    "id": "chapitre-5-top-of-the-world-ma",
+    "titre": "Chapitre 5 — Top of the World, Ma",
+    "spoiler": true,
+    "resume": "7 missions. Le dernier acte, jusqu'au dénouement.",
+    "description": [
+      "Chapitre court de 7 missions qui mène au final de l'histoire.",
+      "PC Gamer consacre un guide séparé aux différentes fins du jeu : le dénouement dépend donc en partie de tes choix."
+    ],
+    "sources": [
+      {
+        "titre": "PC Gamer — liste des chapitres et missions de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "date": "2026-11-18"
+      }
+    ],
+    "liens": [
+      "missions/chapitre-4-vice-city-baby",
+      "missions/structure-de-l-histoire"
+    ]
+  }
+]

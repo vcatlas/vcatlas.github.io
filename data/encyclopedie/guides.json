@@ -1,0 +1,223 @@
+[
+  {
+    "id": "plateformes-et-sortie",
+    "titre": "Sortie, plateformes et éditions",
+    "resume": "Sorti le 19 novembre 2026 sur PS5 et Xbox Series X|S, en éditions Standard et Ultimate.",
+    "description": [
+      "Grand Theft Auto VI est sorti le 19 novembre 2026 sur PlayStation 5 et Xbox Series X|S. Le préchargement numérique était ouvert depuis le 12 novembre. Aucune version PC n'a été annoncée officiellement à ce jour.",
+      "Deux éditions : Standard à 79,99 $ et Ultimate à 99,99 $ (prix américains ; les prix en euros varient selon la boutique et le pays). Les achats effectués avant le 20 novembre 2026 incluent le Vintage Vice City Pack, et les précommandes numériques un mois de GTA+.",
+      "Historique : sortie d'abord annoncée pour 2025, repoussée au 26 mai 2026 (annonce du 2 mai 2025), puis au 19 novembre 2026 (annonce du 6 novembre 2025). Précommandes ouvertes le 25 juin 2026."
+    ],
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "sources": [
+      {
+        "titre": "Site officiel de GTA VI — Rockstar Games",
+        "url": "https://www.rockstargames.com/VI"
+      },
+      {
+        "titre": "TechRadar — prix officiels",
+        "url": "https://www.techradar.com/gaming/we-finally-know-the-official-gta-6-price-its-expensive-but-not-too-bad"
+      },
+      {
+        "titre": "VICE — trailer de lancement et préchargement",
+        "url": "https://www.vice.com/en/article/gta-6-launch-trailer-jason-lucia-story-details/",
+        "date": "2026-10-15"
+      },
+      {
+        "titre": "GamesRadar+ — report à novembre 2026",
+        "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-delayed-6-more-months-as-rockstar-commits-to-november-2026-and-says-sorry",
+        "date": "2025-11-06"
+      }
+    ],
+    "liens": [
+      "lieux/leonida"
+    ],
+    "tags": [
+      "sortie",
+      "plateformes",
+      "PS5",
+      "Xbox",
+      "prix",
+      "éditions",
+      "précommande"
+    ],
+    "maj": "2026-11-29"
+  },
+  {
+    "id": "bien-demarrer",
+    "titre": "Bien démarrer à Leonida",
+    "resume": "Ce que les premiers retours disent du début de partie, et comment s'organiser avec VC Atlas.",
+    "description": [
+      "Le début de partie suit Jason dans les Leonida Keys, logé par Brian Heder, et Lucia à sa sortie du pénitencier. Les guides signalent des activités facultatives pour rénover la maison de Jason : elles ne bloquent pas l'histoire (à vérifier).",
+      "Les tests notent que l'histoire principale ne fait pas visiter toutes les régions : explorer librement Grassrivers, Port Gellhorn, Ambrosia et le mont Kalaga vaut le détour.",
+      "Avec VC Atlas : pose un repère personnel dès que tu découvres un lieu intéressant, marque les activités terminées, et exporte ton carnet de temps en temps pour ne rien perdre."
+    ],
+    "statut": "a-verifier",
+    "exemple": false,
+    "image": null,
+    "sources": [
+      {
+        "titre": "SVG — test de GTA 6",
+        "url": "https://www.svg.com/2320008/gta-6-review/"
+      },
+      {
+        "titre": "All Things How — activités de GTA 6",
+        "url": "https://allthings.how/gta-6-activities-and-minigames-everything-you-can-do-in-leonida/"
+      }
+    ],
+    "liens": [
+      "activites/renovation-propriete",
+      "guides/utiliser-vc-atlas",
+      "lieux/leonida"
+    ],
+    "tags": [
+      "débutant",
+      "conseils"
+    ],
+    "maj": "2026-11-29"
+  },
+  {
+    "id": "utiliser-vc-atlas",
+    "titre": "Utiliser VC Atlas",
+    "resume": "Carte, repères personnels, progression, favoris, sauvegarde et raccourcis.",
+    "description": [
+      "Carte : glisse pour te déplacer, molette ou pincement pour zoomer. Au clavier, place le focus sur la carte puis utilise les flèches, + et −, et 0 pour recadrer. Filtre par région ou catégorie ; la liste à gauche donne accès aux mêmes lieux sans manipuler la carte.",
+      "Repères personnels : « Ajouter un repère », puis clique sur la carte (ou « place-le au centre ») et donne-lui un nom et une note. Marque un lieu ou une activité comme « fait » pour suivre ta progression, et ajoute tes lieux préférés aux favoris.",
+      "Tout est enregistré dans ton navigateur, sans compte. Depuis « Profil », exporte une sauvegarde pour la transférer sur un autre appareil. Appuie sur / pour rechercher depuis n'importe quelle page ; les pages déjà consultées restent disponibles hors connexion."
+    ],
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "sources": [],
+    "liens": [
+      "guides/statuts-editoriaux",
+      "guides/bien-demarrer"
+    ],
+    "tags": [
+      "aide",
+      "clavier",
+      "favoris",
+      "progression",
+      "repères"
+    ],
+    "maj": "2026-11-29"
+  },
+  {
+    "id": "statuts-editoriaux",
+    "titre": "Comprendre les statuts éditoriaux",
+    "resume": "« Vérifié », « À confirmer », « Théorie », « À compléter » : ce que signifie chaque étiquette.",
+    "description": [
+      "Vérifié : l'information provient d'une source officielle (Rockstar Games, Take-Two Interactive) ou d'un média reconnu rapportant une annonce officielle, cité dans la fiche.",
+      "À confirmer : un signalement pas encore recoupé, ou des sources qui se contredisent.",
+      "Théorie : une hypothèse de joueurs, jamais présentée comme un fait.",
+      "À compléter : la fiche existe mais son contenu est partiel. Les fiches marquées « Exemple » sont des modèles qui ne décrivent rien du jeu. Sur la carte, un marqueur en pointillés indique une position approximative."
+    ],
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "sources": [],
+    "liens": [
+      "guides/contribuer"
+    ],
+    "tags": [
+      "aide",
+      "fiabilité"
+    ],
+    "maj": "2026-11-29"
+  },
+  {
+    "id": "contribuer",
+    "titre": "Ajouter ou corriger une fiche",
+    "resume": "Où se trouvent les fichiers de contenu et comment les modifier sans casser l'application.",
+    "description": [
+      "Chaque catégorie correspond à un fichier JSON dans public/data/encyclopedie/. Les lieux de la carte et les régions sont dans public/data/carte/marqueurs.json et les actualités dans public/data/actualites.json.",
+      "Après une modification, lance la commande npm run check : elle vérifie les champs obligatoires, les statuts, les liens internes et les coordonnées, puis régénère le plan du site.",
+      "N'ajoute que des images dont tu détiens les droits ou dont la licence autorise la réutilisation, et renseigne toujours le crédit et la source. Le guide complet se trouve dans docs/CONTENU.md."
+    ],
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "sources": [],
+    "liens": [
+      "guides/statuts-editoriaux"
+    ],
+    "tags": [
+      "aide",
+      "contribution"
+    ],
+    "maj": "2026-11-29"
+  },
+  {
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "tags": [
+      "voitures",
+      "argent"
+    ],
+    "maj": "2026-11-30",
+    "id": "voler-des-voitures",
+    "titre": "Voler des voitures : outils et revente",
+    "resume": "Slim jim, cloneur de clés, outil de découpe, traceurs : le vol de véhicules se débloque par étapes.",
+    "description": [
+      "Le vol de voitures a été repensé : les modèles protégés demandent des outils qui se débloquent au fil de l'histoire.",
+      "Slim jim : fourni par le mécanicien Mo au chapitre 2. Cloneur de clés et outil de découpe : chapitre 3. Certains véhicules sont équipés de traceurs.",
+      "Revente et commandes : Mo et Wyman rachètent les modèles qu'ils recherchent. Immatriculer une voiture volée a un coût, très élevé pour les modèles rares.",
+      "Pour viser haut : Royal Ruby Emerus (facile), Dolce Vita RSX (cloneur de clés), puis le Truffade Thrax d'Andrew Node."
+    ],
+    "sources": [
+      {
+        "titre": "PC Gamer — voler des voitures dans GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-steal-cars"
+      },
+      {
+        "titre": "PC Gamer — les voitures les plus rapides de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cars-list/",
+        "date": "2026-11-27"
+      },
+      {
+        "titre": "PC Gamer — personnages de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-characters/",
+        "date": "2026-11-24"
+      }
+    ],
+    "liens": [
+      "personnages/moses-watkins",
+      "personnages/wyman",
+      "vehicules/progen-emerus",
+      "vehicules/truffade-thrax-andrew-node"
+    ]
+  },
+  {
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "tags": [
+      "armes",
+      "débutant"
+    ],
+    "maj": "2026-11-30",
+    "id": "armes-gratuites-debut",
+    "titre": "Bien s'armer sans se ruiner",
+    "resume": "Récupérer des armes uniques gratuitement dès le chapitre 1 plutôt que de tout acheter.",
+    "description": [
+      "Les accessoires comme les silencieux coûtent cher en début de partie. Plusieurs armes uniques en sont déjà équipées et s'obtiennent gratuitement.",
+      "Priorité : l'Assassin Nipper .38 dans une épave des Permit Keys, sans combat. Ensuite, les planques de gang (Kingfishers, Kolt) cachent des armes près de leur coffre.",
+      "Suis ta collection dans Menu > Progression > Armes > Variantes."
+    ],
+    "sources": [
+      {
+        "titre": "PC Gamer — les meilleures armes uniques de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-weapons/",
+        "date": "2026-11-24"
+      }
+    ],
+    "liens": [
+      "armes/armes-uniques",
+      "armes/assassin-nipper-38",
+      "armes/scrapper-vf5c"
+    ]
+  }
+]

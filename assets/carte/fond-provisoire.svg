@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <!-- FOND PROVISOIRE — illustration originale VC Atlas.
+       Ne représente PAS la carte officielle de GTA VI.
+       À remplacer : voir docs/CARTE.md -->
+  <defs>
+    <pattern id="vagues" width="40" height="20" patternUnits="userSpaceOnUse">
+      <path d="M0 10 Q10 4 20 10 T40 10" fill="none" stroke="#8fcfd4" stroke-width="1.2"/>
+    </pattern>
+    <pattern id="marais" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M3 12 v-6 M8 13 v-8 M13 12 v-5" stroke="#7fa86a" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+  <rect width="1000" height="1000" fill="#b7e3e6"/>
+  <rect width="1000" height="1000" fill="url(#vagues)" opacity=".55"/>
+
+  <!-- Terre principale (forme imaginaire) -->
+  <path d="M230 0 L830 0 C845 120 805 210 790 300 C775 420 830 520 810 620 C798 700 748 765 695 805 C640 845 560 852 520 820 C470 782 432 700 402 622 C372 545 332 472 262 424 C200 382 138 360 118 300 C98 220 180 100 230 0 Z" fill="#f4e7c5" stroke="#d9c79b" stroke-width="3"/>
+  <!-- Plages -->
+  <path d="M810 620 C798 700 748 765 695 805" fill="none" stroke="#fff6dc" stroke-width="10" stroke-linecap="round"/>
+  <!-- Zone humide -->
+  <ellipse cx="565" cy="650" rx="125" ry="88" fill="#cfe3b3"/>
+  <ellipse cx="565" cy="650" rx="125" ry="88" fill="url(#marais)" opacity=".8"/>
+  <!-- Parc et relief -->
+  <path d="M560 90 L640 60 L740 95 L760 200 L690 250 L590 230 Z" fill="#b9d995"/>
+  <path d="M620 190 L650 130 L680 190 Z M670 200 L705 140 L735 200 Z" fill="#8fb874"/>
+  <!-- Lac -->
+  <ellipse cx="600" cy="430" rx="55" ry="38" fill="#9fd6dc" stroke="#7fc3ca" stroke-width="2"/>
+  <!-- Îles (arc imaginaire) -->
+  <g fill="#f4e7c5" stroke="#d9c79b" stroke-width="2">
+    <ellipse cx="500" cy="870" rx="34" ry="14"/>
+    <ellipse cx="440" cy="895" rx="28" ry="11"/>
+    <ellipse cx="380" cy="915" rx="30" ry="12"/>
+    <ellipse cx="318" cy="935" rx="24" ry="10"/>
+    <ellipse cx="262" cy="952" rx="22" ry="9"/>
+    <ellipse cx="210" cy="966" rx="18" ry="8"/>
+  </g>
+  <!-- Routes indicatives -->
+  <g fill="none" stroke="#e2a65a" stroke-width="4" stroke-linecap="round" opacity=".8">
+    <path d="M300 30 C330 160 430 260 520 300 C620 345 700 420 740 520 C770 600 760 660 740 700"/>
+    <path d="M150 300 C260 300 380 280 500 270"/>
+    <path d="M520 820 C480 850 450 880 380 915 C320 940 260 955 210 966"/>
+  </g>
+  <!-- Quadrillage de repérage (100 unités) -->
+  <g stroke="#0b6e75" stroke-opacity=".18" stroke-width="1">
+    <path d="M100 0V1000M200 0V1000M300 0V1000M400 0V1000M500 0V1000M600 0V1000M700 0V1000M800 0V1000M900 0V1000"/>
+    <path d="M0 100H1000M0 200H1000M0 300H1000M0 400H1000M0 500H1000M0 600H1000M0 700H1000M0 800H1000M0 900H1000"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="14" fill="#0b6e75" fill-opacity=".55">
+    <text x="104" y="16">100</text><text x="204" y="16">200</text><text x="304" y="16">300</text><text x="404" y="16">400</text><text x="504" y="16">500</text><text x="604" y="16">600</text><text x="704" y="16">700</text><text x="804" y="16">800</text><text x="904" y="16">900</text>
+    <text x="4" y="96">100</text><text x="4" y="196">200</text><text x="4" y="296">300</text><text x="4" y="396">400</text><text x="4" y="496">500</text><text x="4" y="596">600</text><text x="4" y="696">700</text><text x="4" y="796">800</text><text x="4" y="896">900</text>
+  </g>
+  <!-- Filigrane -->
+  <g font-family="system-ui, sans-serif" font-weight="800" font-size="46" fill="#0b3b45" fill-opacity=".09" text-anchor="middle">
+    <text x="500" y="250" transform="rotate(-24 500 250)">FOND PROVISOIRE · NON OFFICIEL</text>
+    <text x="500" y="560" transform="rotate(-24 500 560)">FOND PROVISOIRE · NON OFFICIEL</text>
+    <text x="500" y="870" transform="rotate(-24 500 870)">FOND PROVISOIRE · NON OFFICIEL</text>
+  </g>
+  <!-- Cartouche -->
+  <g font-family="system-ui, sans-serif">
+    <rect x="22" y="900" width="250" height="78" rx="10" fill="#ffffff" fill-opacity=".9" stroke="#0b6e75" stroke-opacity=".4"/>
+    <text x="36" y="928" font-size="17" font-weight="700" fill="#0b3b45">Fond provisoire</text>
+    <text x="36" y="950" font-size="12.5" fill="#24434c">Illustration de démonstration.</text>
+    <text x="36" y="967" font-size="12.5" fill="#24434c">Pas la carte officielle de GTA VI.</text>
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+{
+  "statutJeu": "Disponible depuis le 19 novembre 2026",
+  "misAJour": "2026-11-29",
+  "reperes": [
+    {
+      "libelle": "Sortie",
+      "valeur": "19 novembre 2026",
+      "statut": "confirme",
+      "lien": "guides/plateformes-et-sortie"
+    },
+    {
+      "libelle": "Plateformes",
+      "valeur": "PlayStation 5, Xbox Series X|S (pas de version PC annoncée)",
+      "statut": "confirme",
+      "lien": "guides/plateformes-et-sortie"
+    },
+    {
+      "libelle": "Prix de lancement (États-Unis)",
+      "valeur": "79,99 $ Standard · 99,99 $ Ultimate",
+      "statut": "confirme",
+      "lien": "guides/plateformes-et-sortie"
+    },
+    {
+      "libelle": "Protagonistes",
+      "valeur": "Lucia Caminos et Jason Duval",
+      "statut": "confirme",
+      "lien": "personnages/lucia-caminos"
+    },
+    {
+      "libelle": "Cadre",
+      "valeur": "État de Leonida, six régions dont Vice City",
+      "statut": "confirme",
+      "lien": "lieux/leonida"
+    },
+    {
+      "libelle": "Ventes du jour de lancement",
+      "valeur": "Estimations divergentes, chiffre officiel non recoupé",
+      "statut": "a-verifier",
+      "lien": null
+    }
+  ]
+}

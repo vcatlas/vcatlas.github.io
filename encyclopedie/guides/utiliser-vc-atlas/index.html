@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VC Atlas · Carte et wiki non officiels de GTA 6</title>
+  <meta name="description" content="Carte interactive, encyclopédie, guides et actualités de GTA 6 en français. Chaque information est sourcée et marquée « vérifié », « à confirmer », « théorie » ou « à compléter ».">
+  <meta name="theme-color" content="#14213d">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://vcatlas.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="VC Atlas">
+  <meta property="og:title" content="VC Atlas · Carte et wiki non officiels de GTA 6">
+  <meta property="og:description" content="Carte interactive, encyclopédie, guides et actualités de GTA 6 en français, avec sources et statuts éditoriaux.">
+  <meta property="og:image" content="https://vcatlas.github.io/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="VC Atlas, carte et wiki non officiels de GTA 6">
+  <meta property="og:url" content="https://vcatlas.github.io/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="preload" href="/data/categories.json" as="fetch" crossorigin>
+  <script>try{var t=localStorage.getItem('vcc:theme');if(t==='light')document.documentElement.dataset.theme='light';}catch(e){}</script>
+  <link rel="stylesheet" href="/css/app.css">
+  <script type="module" src="/js/main.js"></script>
+  <script>
+    // Ouvert en double-cliquant sur le fichier : l'application ne peut pas fonctionner ainsi.
+    if (location.protocol === 'file:') {
+      document.addEventListener('DOMContentLoaded', function () {
+        document.body.innerHTML = '<div style="font:16px/1.5 system-ui,sans-serif;max-width:34rem;margin:12vh auto;padding:28px;border-radius:16px;background:#14213d;color:#fff;box-shadow:0 0 0 2px #ef8a78">'
+          + '<h1 style="margin:0 0 12px;font-size:1.5rem;color:#ef8a78">VC Atlas doit être lancé</h1>'
+          + '<p>Ce fichier ne s’ouvre pas directement. Dans le dossier <b>gta6-compagnon</b>, double-clique sur '
+          + '<b style="color:#54b7b0">Lancer VC Atlas.bat</b> : l’application s’ouvrira toute seule dans le navigateur.</p></div>';
+      });
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="/" aria-label="VC Atlas, accueil">
+        <img src="/assets/logo.svg" alt="" width="36" height="36">
+        <span class="brand__text"><span class="brand__name">VC Atlas</span><span class="brand__tag">Le compagnon de Leonida · non officiel</span></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-principale">
+        <span aria-hidden="true" class="nav-toggle__bars"></span>
+        <span class="nav-toggle__label">Menu</span>
+      </button>
+
+      <nav id="nav-principale" class="site-nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="/carte" data-nav="atlas">Atlas</a></li>
+          <li><a href="/collections" data-nav="collections">Collections</a></li>
+          <li><a href="/progression" data-nav="progression">Progression</a></li>
+          <li><a href="/decouvertes" data-nav="decouvertes">Découvertes</a></li>
+          <li><a href="/profil" data-nav="profil">Profil <span class="badge-count" data-fav-count hidden></span></a></li>
+        </ul>
+      </nav>
+
+      <form class="header-search" role="search" action="/recherche" method="get" data-search-form>
+        <label class="visually-hidden" for="recherche-globale">Rechercher dans VC Atlas</label>
+        <input id="recherche-globale" name="q" type="search" placeholder="Rechercher un lieu, un personnage…" autocomplete="off" enterkeyhint="search">
+        <button type="submit" class="icon-btn" aria-label="Lancer la recherche">
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+      </form>
+      <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-label="Passer en thème clair" title="Thème clair / sombre">
+        <svg class="theme-toggle__sun" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg class="theme-toggle__moon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="network-banner" data-network-banner role="status" aria-live="polite" hidden></div>
+
+  <main id="contenu" class="site-main" tabindex="-1">
+    <div class="page-loading" role="status">
+      <span class="spinner" aria-hidden="true"></span>
+      <span>Chargement de VC Atlas…</span>
+    </div>
+    <noscript>
+      <div class="container prose">
+        <h1>JavaScript est nécessaire</h1>
+        <p>VC Atlas a besoin de JavaScript pour afficher la carte, la recherche et les fiches. Active-le dans ton navigateur puis recharge la page.</p>
+      </div>
+    </noscript>
+  </main>
+
+  <p class="visually-hidden" data-route-announcer aria-live="polite" aria-atomic="true"></p>
+
+  <!-- Barre d'onglets (mobile et tablette) -->
+  <nav class="tabbar" aria-label="Navigation principale (mobile)">
+    <a href="/carte" data-nav="atlas">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m3 6 6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg>
+      <span>Atlas</span>
+    </a>
+    <a href="/collections" data-nav="collections">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>
+      <span>Collections</span>
+    </a>
+    <a href="/progression" data-nav="progression">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+      <span>Progression</span>
+    </a>
+    <a href="/decouvertes" data-nav="decouvertes">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>
+      <span>Découvertes</span>
+    </a>
+    <a href="/profil" data-nav="profil">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+      <span>Profil</span><span class="badge-count tabbar__badge" data-fav-count hidden></span>
+    </a>
+  </nav>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p class="site-footer__disclaimer">
+        <strong>VC Atlas est un site de fans non officiel.</strong> Il n'est ni affilié, ni approuvé, ni soutenu par Rockstar Games ou Take-Two Interactive. Grand Theft Auto et les noms associés sont des marques de leurs propriétaires respectifs.
+      </p>
+      <ul class="site-footer__links">
+        <li><a href="/a-propos">À propos et sources</a></li>
+        <li><a href="/confidentialite">Confidentialité</a></li>
+        <li><a href="/encyclopedie/guides/contribuer">Proposer une correction</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

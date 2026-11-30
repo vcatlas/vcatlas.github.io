@@ -1,0 +1,660 @@
+[
+  {
+    "id": "lucia-caminos",
+    "titre": "Lucia Caminos",
+    "resume": "Protagoniste jouable. Elle sort tout juste du pénitencier de Leonida quand l'histoire commence.",
+    "description": [
+      "Lucia Caminos est l'une des deux protagonistes jouables de Grand Theft Auto VI. Elle ouvre le premier trailer (décembre 2023) et sa présentation officielle indique qu'elle vient de purger une peine au pénitencier de Leonida.",
+      "Dans le trailer de lancement (octobre 2026), Lucia appelle Jason depuis la prison ; le duo se retrouve ensuite pris dans une conspiration criminelle après un coup qui tourne mal.",
+      "Selon des tests publiés après la sortie, partager des activités avec Jason fait évoluer leur relation (à vérifier en jeu, voir la fiche dédiée)."
+    ],
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "sources": [
+      {
+        "titre": "Site officiel de GTA VI — Rockstar Games",
+        "url": "https://www.rockstargames.com/VI"
+      },
+      {
+        "titre": "PC Gamer — les personnages de GTA 6",
+        "url": "https://www.pcgamer.com/games/action/grand-theft-auto/gta6-characters"
+      },
+      {
+        "titre": "VICE — trailer de lancement",
+        "url": "https://www.vice.com/en/article/gta-6-launch-trailer-jason-lucia-story-details/",
+        "date": "2026-10-15"
+      }
+    ],
+    "liens": [
+      "personnages/jason-duval",
+      "lieux/leonida-penitentiary",
+      "activites/relation-jason-lucia"
+    ],
+    "tags": [
+      "protagoniste",
+      "jouable"
+    ],
+    "maj": "2026-11-29"
+  },
+  {
+    "id": "jason-duval",
+    "titre": "Jason Duval",
+    "resume": "Protagoniste jouable. Ancien militaire, il travaille pour des trafiquants dans les Leonida Keys.",
+    "description": [
+      "Jason Duval est le second protagoniste jouable. Sa présentation officielle en fait un ancien militaire qui travaille désormais pour des trafiquants de drogue locaux dans les Leonida Keys.",
+      "Le trailer de lancement précise qu'il a quitté l'armée en mauvais termes et peine à trouver du travail. Il est logé gratuitement par Brian Heder, en échange de coups de main.",
+      "Des tests indiquent que les premières heures proposent des activités facultatives pour remettre en état sa propriété au bord de l'eau avant l'arrivée de Lucia (à vérifier)."
+    ],
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "sources": [
+      {
+        "titre": "Site officiel de GTA VI — Rockstar Games",
+        "url": "https://www.rockstargames.com/VI"
+      },
+      {
+        "titre": "PC Gamer — les personnages de GTA 6",
+        "url": "https://www.pcgamer.com/games/action/grand-theft-auto/gta6-characters"
+      },
+      {
+        "titre": "VICE — trailer de lancement",
+        "url": "https://www.vice.com/en/article/gta-6-launch-trailer-jason-lucia-story-details/",
+        "date": "2026-10-15"
+      }
+    ],
+    "liens": [
+      "personnages/lucia-caminos",
+      "personnages/brian-heder",
+      "lieux/leonida-keys",
+      "activites/renovation-propriete"
+    ],
+    "tags": [
+      "protagoniste",
+      "jouable",
+      "armée"
+    ],
+    "maj": "2026-11-29"
+  },
+  {
+    "id": "brian-heder",
+    "titre": "Brian Heder",
+    "resume": "Trafiquant de longue date des Keys, il héberge Jason en échange de services.",
+    "description": [
+      "Brian Heder est présenté comme un trafiquant installé de longue date dans les Leonida Keys. Il laisse Jason vivre gratuitement dans l'une de ses propriétés, en échange d'aide pour des opérations d'intimidation.",
+      "Sa présentation mentionne aussi sa troisième épouse, Lori."
+    ],
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "sources": [
+      {
+        "titre": "Site officiel de GTA VI — Rockstar Games",
+        "url": "https://www.rockstargames.com/VI"
+      },
+      {
+        "titre": "Insider Gaming — personnages confirmés",
+        "url": "https://insider-gaming.com/all-confirmed-characters-in-gta-6/"
+      }
+    ],
+    "liens": [
+      "personnages/jason-duval",
+      "personnages/cal-hampton",
+      "lieux/leonida-keys"
+    ],
+    "tags": [
+      "Keys"
+    ],
+    "maj": "2026-11-29"
+  },
+  {
+    "id": "cal-hampton",
+    "titre": "Cal Hampton",
+    "resume": "Ami de Jason et associé de Brian, casanier amateur de bière et de théories du complot.",
+    "description": [
+      "Cal Hampton gravite autour de Jason et travaille avec Brian Heder. La presse le décrit, d'après sa présentation officielle, comme un casanier amateur de bière, porté sur les théories du complot."
+    ],
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "sources": [
+      {
+        "titre": "Site officiel de GTA VI — Rockstar Games",
+        "url": "https://www.rockstargames.com/VI"
+      },
+      {
+        "titre": "GamesRadar+ — présentation des personnages",
+        "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-gives-us-our-best-look-at-the-gta-6-characters-yet-from-a-beer-loving-conspiracy-believing-hermit-to-a-rap-duo-with-a-relentless-social-media-presence"
+      }
+    ],
+    "liens": [
+      "personnages/jason-duval",
+      "personnages/brian-heder"
+    ],
+    "tags": [],
+    "maj": "2026-11-29"
+  },
+  {
+    "id": "boobie-ike",
+    "titre": "Boobie Ike",
+    "resume": "Figure légendaire de Vice City reconvertie dans les affaires : immobilier, club et studio.",
+    "description": [
+      "Boobie Ike est présenté comme une légende locale de Vice City qui a transformé sa réussite de rue en affaires légales : immobilier, le club de strip-tease Jack of Hearts et un studio d'enregistrement.",
+      "Il a cofondé le label Only Raw Records avec Dre'Quan Priest."
+    ],
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "sources": [
+      {
+        "titre": "Site officiel de GTA VI — Rockstar Games",
+        "url": "https://www.rockstargames.com/VI"
+      },
+      {
+        "titre": "VGC — présentation des personnages",
+        "url": "https://www.videogameschronicle.com/news/gta-6s-cast-of-characters-revealed-including-a-conspiracy-theorist-and-strip-club-gangster"
+      }
+    ],
+    "liens": [
+      "lieux/vice-city",
+      "lieux/jack-of-hearts",
+      "lieux/only-raw-records",
+      "personnages/dre-quan-priest"
+    ],
+    "tags": [
+      "Vice City",
+      "musique"
+    ],
+    "maj": "2026-11-29"
+  },
+  {
+    "id": "dre-quan-priest",
+    "titre": "Dre'Quan Priest",
+    "resume": "Cofondateur du label Only Raw Records, qui a signé le duo Real Dimez.",
+    "description": [
+      "Dre'Quan Priest a cofondé Only Raw Records avec Boobie Ike, un label hip-hop de Vice City. Il a signé le duo Real Dimez, sur lequel le label mise pour percer.",
+      "La répartition exacte des rôles entre Dre'Quan et Boobie varie selon les sources : à vérifier en jeu."
+    ],
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "sources": [
+      {
+        "titre": "Site officiel de GTA VI — Rockstar Games",
+        "url": "https://www.rockstargames.com/VI"
+      },
+      {
+        "titre": "PC Gamer — les personnages de GTA 6",
+        "url": "https://www.pcgamer.com/games/action/grand-theft-auto/gta6-characters"
+      }
+    ],
+    "liens": [
+      "personnages/boobie-ike",
+      "personnages/real-dimez",
+      "lieux/only-raw-records"
+    ],
+    "tags": [
+      "musique",
+      "label"
+    ],
+    "maj": "2026-11-29"
+  },
+  {
+    "id": "real-dimez",
+    "titre": "Real Dimez",
+    "resume": "Duo de rap (Bae-Luxe et Roxy) très présent sur les réseaux sociaux.",
+    "description": [
+      "Real Dimez est un duo de rap formé de Bae-Luxe et Roxy, connu pour son omniprésence sur les réseaux sociaux. Le duo a signé chez Only Raw Records."
+    ],
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "sources": [
+      {
+        "titre": "Site officiel de GTA VI — Rockstar Games",
+        "url": "https://www.rockstargames.com/VI"
+      },
+      {
+        "titre": "GamesRadar+ — présentation des personnages",
+        "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-gives-us-our-best-look-at-the-gta-6-characters-yet-from-a-beer-loving-conspiracy-believing-hermit-to-a-rap-duo-with-a-relentless-social-media-presence"
+      }
+    ],
+    "liens": [
+      "personnages/dre-quan-priest",
+      "personnages/boobie-ike",
+      "lieux/only-raw-records"
+    ],
+    "tags": [
+      "musique",
+      "rap"
+    ],
+    "maj": "2026-11-29"
+  },
+  {
+    "id": "raul-bautista",
+    "titre": "Raul Bautista",
+    "resume": "Braqueur de banques chevronné, charmeur et calculateur.",
+    "description": [
+      "Raul Bautista est présenté comme un braqueur de banques expérimenté, au tempérament charmeur mais rusé.",
+      "Son rôle exact dans l'histoire est à compléter."
+    ],
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "sources": [
+      {
+        "titre": "Site officiel de GTA VI — Rockstar Games",
+        "url": "https://www.rockstargames.com/VI"
+      },
+      {
+        "titre": "Escapist — personnages de GTA 6",
+        "url": "https://www.escapistmagazine.com/all-gta-6-characters-revealed-so-far/"
+      }
+    ],
+    "liens": [
+      "personnages/jason-duval",
+      "personnages/lucia-caminos"
+    ],
+    "tags": [
+      "braquage"
+    ],
+    "maj": "2026-11-29"
+  },
+  {
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "tags": [
+      "entourage"
+    ],
+    "maj": "2026-11-30",
+    "id": "donnie",
+    "titre": "Donnie",
+    "resume": "Contrebandier de Brian, qui ne peut pas s'empêcher de se servir dans la marchandise.",
+    "description": [
+      "Donnie travaille pour Brian Heder comme contrebandier et accompagne Jason dans plusieurs missions du premier chapitre.",
+      "Voix : Brad Carter."
+    ],
+    "sources": [
+      {
+        "titre": "PC Gamer — personnages de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-characters/",
+        "date": "2026-11-24"
+      }
+    ],
+    "liens": [
+      "personnages/brian-heder",
+      "missions/chapitre-1-just-like-paradise"
+    ]
+  },
+  {
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "tags": [
+      "entourage"
+    ],
+    "maj": "2026-11-30",
+    "id": "andy",
+    "titre": "Andy",
+    "resume": "Meilleure amie de Lucia, prête à l'aider dès sa sortie de prison.",
+    "description": [
+      "Andy fait partie du cercle proche de Lucia et l'aide à reprendre pied après sa libération.",
+      "Voix : Mallory Wu."
+    ],
+    "sources": [
+      {
+        "titre": "PC Gamer — personnages de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-characters/",
+        "date": "2026-11-24"
+      }
+    ],
+    "liens": [
+      "personnages/lucia-caminos"
+    ]
+  },
+  {
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "tags": [
+      "entourage"
+    ],
+    "maj": "2026-11-30",
+    "id": "katterina-roselli",
+    "titre": "Katterina Roselli",
+    "resume": "Ancienne codétenue de Lucia, qui lui ouvre de nouvelles portes à Vice City.",
+    "description": [
+      "Katterina a partagé la cellule de Lucia. Elle reprend contact après sa libération et lui propose de nouvelles opportunités.",
+      "Voix : Edwina Rai."
+    ],
+    "sources": [
+      {
+        "titre": "PC Gamer — personnages de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-characters/",
+        "date": "2026-11-24"
+      }
+    ],
+    "liens": [
+      "personnages/lucia-caminos",
+      "personnages/mattia-tauro",
+      "lieux/leonida-penitentiary"
+    ]
+  },
+  {
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "tags": [
+      "entourage"
+    ],
+    "maj": "2026-11-30",
+    "id": "mattia-tauro",
+    "titre": "Mattia Tauro",
+    "resume": "Riche compagnon de Katterina, bien introduit dans le milieu criminel de Vice City.",
+    "description": [
+      "Mattia est le petit ami fortuné de Katterina Roselli, avec de solides liens dans la pègre de Vice City.",
+      "Voix : Massi Pregoni."
+    ],
+    "sources": [
+      {
+        "titre": "PC Gamer — personnages de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-characters/",
+        "date": "2026-11-24"
+      }
+    ],
+    "liens": [
+      "personnages/katterina-roselli"
+    ]
+  },
+  {
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "tags": [
+      "famille"
+    ],
+    "maj": "2026-11-30",
+    "id": "lorena-caminos",
+    "titre": "Lorena Caminos",
+    "resume": "Tante de Lucia, qui rend un grand service au couple.",
+    "description": [
+      "Lorena est la tante de Lucia et joue un rôle de soutien pour le duo.",
+      "Voix : Yadira Correa."
+    ],
+    "sources": [
+      {
+        "titre": "PC Gamer — personnages de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-characters/",
+        "date": "2026-11-24"
+      }
+    ],
+    "liens": [
+      "personnages/lucia-caminos"
+    ]
+  },
+  {
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "tags": [
+      "entourage"
+    ],
+    "maj": "2026-11-30",
+    "id": "lori-heder",
+    "titre": "Lori Heder",
+    "resume": "Troisième épouse de Brian et associée dans son trafic, gérée depuis leur chantier naval.",
+    "description": [
+      "Lori aide Brian à faire tourner son réseau de contrebande depuis leur chantier de bateaux.",
+      "Voix : Orlagh Cassidy."
+    ],
+    "sources": [
+      {
+        "titre": "PC Gamer — personnages de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-characters/",
+        "date": "2026-11-24"
+      }
+    ],
+    "liens": [
+      "personnages/brian-heder"
+    ]
+  },
+  {
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "tags": [
+      "voitures",
+      "contact"
+    ],
+    "maj": "2026-11-30",
+    "id": "moses-watkins",
+    "titre": "Moses « Mo » Watkins",
+    "resume": "Mécanicien qui achète les voitures volées et fournit le slim jim.",
+    "description": [
+      "Mo aide Jason et Lucia à tirer profit des voitures volées. Il leur fournit le slim jim et passe des commandes de modèles précis.",
+      "Voix : Aaron Morton."
+    ],
+    "sources": [
+      {
+        "titre": "PC Gamer — personnages de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-characters/",
+        "date": "2026-11-24"
+      }
+    ],
+    "liens": [
+      "guides/voler-des-voitures",
+      "missions/chapitre-2-paradise-lost"
+    ]
+  },
+  {
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "tags": [
+      "voitures",
+      "contact"
+    ],
+    "maj": "2026-11-30",
+    "id": "wyman",
+    "titre": "Wyman",
+    "resume": "Mécanicien et collectionneur prêt à payer cher les modèles rares.",
+    "description": [
+      "Wyman rachète les véhicules rares que tu lui déniches.",
+      "Voix : David Stishan."
+    ],
+    "sources": [
+      {
+        "titre": "PC Gamer — personnages de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-characters/",
+        "date": "2026-11-24"
+      }
+    ],
+    "liens": [
+      "guides/voler-des-voitures"
+    ]
+  },
+  {
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "tags": [
+      "plongée",
+      "contact"
+    ],
+    "maj": "2026-11-30",
+    "id": "kenton-rees",
+    "titre": "Kenton Rees",
+    "resume": "Chasseur de trésors qui initie Jason à la plongée.",
+    "description": [
+      "Kenton fait découvrir la plongée sous-marine à Jason et la recherche d'épaves et de trésors engloutis.",
+      "Voix : Machel Montano."
+    ],
+    "sources": [
+      {
+        "titre": "PC Gamer — personnages de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-characters/",
+        "date": "2026-11-24"
+      }
+    ],
+    "liens": [
+      "activites/sports-nautiques",
+      "missions/chapitre-1-just-like-paradise"
+    ]
+  },
+  {
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "tags": [
+      "police"
+    ],
+    "maj": "2026-11-30",
+    "id": "aldo-mendez",
+    "titre": "Capitaine Aldo Méndez",
+    "resume": "Officier du Vice City Police Department. Mauvaise nouvelle pour le duo.",
+    "description": [
+      "Le capitaine Méndez représente la police de Vice City face à Jason et Lucia.",
+      "Voix : Chris McKinney."
+    ],
+    "sources": [
+      {
+        "titre": "PC Gamer — personnages de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-characters/",
+        "date": "2026-11-24"
+      }
+    ],
+    "liens": [
+      "lieux/vice-city"
+    ]
+  },
+  {
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "tags": [],
+    "maj": "2026-11-30",
+    "id": "petra-navarro",
+    "titre": "Petra Navarro",
+    "resume": "Directrice des opérations de Megamundo, rencontrée par l'intermédiaire de Valentina.",
+    "description": [
+      "Petra Navarro est la COO de Megamundo. Le duo la croise via Valentina.",
+      "Voix : Elaine Del Valle."
+    ],
+    "sources": [
+      {
+        "titre": "PC Gamer — personnages de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-characters/",
+        "date": "2026-11-24"
+      }
+    ],
+    "liens": [
+      "personnages/valentina"
+    ]
+  },
+  {
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "tags": [
+      "contact"
+    ],
+    "maj": "2026-11-30",
+    "id": "valentina",
+    "titre": "Valentina",
+    "resume": "Personnage venu de GTA Online qui propose au duo des missions de protection.",
+    "description": [
+      "Valentina, déjà connue des joueurs de GTA Online, engage Jason et Lucia comme agents de sécurité.",
+      "Voix : Josephine Phoenix."
+    ],
+    "sources": [
+      {
+        "titre": "PC Gamer — personnages de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-characters/",
+        "date": "2026-11-24"
+      }
+    ],
+    "liens": [
+      "personnages/petra-navarro"
+    ]
+  },
+  {
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "tags": [
+      "rival"
+    ],
+    "maj": "2026-11-30",
+    "id": "kordell-grant",
+    "titre": "Kordell Grant",
+    "resume": "Culturiste et chef d'une bande rivale de Vice City.",
+    "description": [
+      "Kordell Grant dirige un groupe criminel concurrent à Vice City.",
+      "Voix : Michael Jai White."
+    ],
+    "sources": [
+      {
+        "titre": "PC Gamer — personnages de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-characters/",
+        "date": "2026-11-24"
+      }
+    ],
+    "liens": [
+      "lieux/vice-city"
+    ]
+  },
+  {
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "tags": [
+      "voisin"
+    ],
+    "maj": "2026-11-30",
+    "id": "mandy",
+    "titre": "Mandy",
+    "resume": "Voisine obsessionnelle de Jason.",
+    "description": [
+      "Mandy est la voisine envahissante de Jason. Pas de romance possible avec elle.",
+      "Voix : Lexie Shoaibi."
+    ],
+    "sources": [
+      {
+        "titre": "PC Gamer — personnages de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-characters/",
+        "date": "2026-11-24"
+      }
+    ],
+    "liens": [
+      "personnages/jason-duval"
+    ]
+  },
+  {
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "tags": [
+      "voisin"
+    ],
+    "maj": "2026-11-30",
+    "id": "shirley-baker",
+    "titre": "Shirley Baker",
+    "resume": "Voisine de Jason, spécialiste des courses les plus étranges.",
+    "description": [
+      "Shirley confie à Jason des commissions bizarres. Difficile de la rater.",
+      "Voix : Carolee Carmello."
+    ],
+    "sources": [
+      {
+        "titre": "PC Gamer — personnages de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-characters/",
+        "date": "2026-11-24"
+      }
+    ],
+    "liens": [
+      "personnages/jason-duval"
+    ]
+  }
+]

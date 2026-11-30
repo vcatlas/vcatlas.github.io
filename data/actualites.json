@@ -1,0 +1,106 @@
+[
+  {
+    "id": "ventes-lancement",
+    "date": "2026-11-20",
+    "titre": "Ventes du lancement : des estimations record, mais divergentes",
+    "resume": "Le cabinet Sensor Tower estime à environ 2,36 milliards de dollars et 24,6 millions d'exemplaires les ventes à la fin du jour de sortie, précommandes comprises. D'autres médias relaient un chiffre proche de 4 milliards attribué à l'éditeur, que nous n'avons pas pu recouper avec un communiqué officiel.",
+    "statut": "a-verifier",
+    "sources": [
+      { "nom": "Notebookcheck (estimation Sensor Tower)", "url": "https://notebookcheck.net/GTA-6-passes-2-36-billion-in-estimated-launch-day-sales.1455216.0.html" },
+      { "nom": "Deadline", "url": "https://deadline.com/2026/11/gta6-first-day-sales-4-billion-1237230465/" }
+    ],
+    "lien": null
+  },
+  {
+    "id": "sortie-mondiale",
+    "date": "2026-11-19",
+    "titre": "GTA 6 est disponible sur PS5 et Xbox Series X|S",
+    "resume": "Grand Theft Auto VI est sorti le 19 novembre 2026 sur PlayStation 5 et Xbox Series X|S, après deux reports. Aucune version PC n'a été annoncée à ce jour.",
+    "statut": "confirme",
+    "sources": [
+      { "nom": "Rockstar Games — site officiel", "url": "https://www.rockstargames.com/VI" },
+      { "nom": "Notebookcheck", "url": "https://notebookcheck.net/GTA-6-passes-2-36-billion-in-estimated-launch-day-sales.1455216.0.html" }
+    ],
+    "lien": "guides/plateformes-et-sortie"
+  },
+  {
+    "id": "prechargement",
+    "date": "2026-11-12",
+    "titre": "Ouverture du préchargement",
+    "resume": "Les versions numériques pouvaient être préchargées à partir du 12 novembre 2026, une semaine avant la sortie.",
+    "statut": "confirme",
+    "sources": [
+      { "nom": "VICE", "url": "https://www.vice.com/en/article/gta-6-launch-trailer-jason-lucia-story-details/" }
+    ],
+    "lien": "guides/plateformes-et-sortie"
+  },
+  {
+    "id": "trailer-lancement",
+    "date": "2026-10-15",
+    "titre": "Trailer de lancement : l'histoire de Jason et Lucia",
+    "resume": "Troisième trailer du jeu, centré sur le duo : Jason a quitté l'armée en mauvais termes, Lucia l'appelle depuis la prison, et un coup facile tourne mal. Rockstar précise que les images ont été capturées sur PS5 standard. La musique est signée Justice, également auteurs de la bande originale.",
+    "statut": "confirme",
+    "sources": [
+      { "nom": "VICE", "url": "https://www.vice.com/en/article/gta-6-launch-trailer-jason-lucia-story-details/" }
+    ],
+    "lien": "personnages/jason-duval"
+  },
+  {
+    "id": "precommandes-prix",
+    "date": "2026-06-25",
+    "titre": "Précommandes ouvertes : 79,99 $ et 99,99 $",
+    "resume": "Rockstar a ouvert les précommandes de l'édition Standard (79,99 $) et de l'édition Ultimate (99,99 $), prix américains. Les achats avant le 20 novembre 2026 incluent le Vintage Vice City Pack, et les précommandes numériques un mois de GTA+.",
+    "statut": "confirme",
+    "sources": [
+      { "nom": "TechRadar", "url": "https://www.techradar.com/gaming/we-finally-know-the-official-gta-6-price-its-expensive-but-not-too-bad" },
+      { "nom": "Engadget", "url": "https://engadget.com/2200483/rockstar-reveals-gta-6-pricing-launch/" }
+    ],
+    "lien": "guides/plateformes-et-sortie"
+  },
+  {
+    "id": "report-novembre-2026",
+    "date": "2025-11-06",
+    "titre": "Report au 19 novembre 2026",
+    "resume": "Rockstar Games et Take-Two annoncent un nouveau report, de mai à novembre 2026, à l'occasion des résultats trimestriels de Take-Two.",
+    "statut": "confirme",
+    "sources": [
+      { "nom": "GamesRadar+", "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-delayed-6-more-months-as-rockstar-commits-to-november-2026-and-says-sorry" },
+      { "nom": "TechRadar", "url": "https://www.techradar.com/gaming/grand-theft-auto-6-delayed-again-but-itll-still-ship-in-2026" }
+    ],
+    "lien": "guides/plateformes-et-sortie"
+  },
+  {
+    "id": "trailer-2",
+    "date": "2025-05-06",
+    "titre": "Deuxième trailer, personnages et régions dévoilés",
+    "resume": "Rockstar publie le deuxième trailer et présente sur son site huit personnages et les six régions de Leonida, accompagnés de dizaines de captures.",
+    "statut": "confirme",
+    "sources": [
+      { "nom": "Rockstar Games — site officiel", "url": "https://www.rockstargames.com/VI" },
+      { "nom": "Pure Xbox", "url": "https://www.purexbox.com/news/2025/05/gta-6-characters-locations-and-screenshots-revealed-in-massive-info-blowout" }
+    ],
+    "lien": "lieux/leonida"
+  },
+  {
+    "id": "report-mai-2026",
+    "date": "2025-05-02",
+    "titre": "Report au 26 mai 2026",
+    "resume": "Initialement prévu en 2025, le jeu est repoussé au 26 mai 2026. Cette date sera elle-même modifiée six mois plus tard.",
+    "statut": "confirme",
+    "sources": [
+      { "nom": "GamesRadar+", "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-release-date-set-for-may-2026-as-rockstars-long-awaited-open-world-blockbuster-is-delayed-out-of-this-year" }
+    ],
+    "lien": "guides/plateformes-et-sortie"
+  },
+  {
+    "id": "trailer-1",
+    "date": "2023-12-04",
+    "titre": "Premier trailer de GTA 6",
+    "resume": "Rockstar publie le premier trailer le 4 décembre 2023 au soir (heure de New York), soit dans la nuit du 5 décembre en France, avant l'horaire prévu après une fuite. Il présente Lucia et l'État de Leonida.",
+    "statut": "confirme",
+    "sources": [
+      { "nom": "Rockstar Newswire", "url": "https://www.rockstargames.com/newswire" }
+    ],
+    "lien": "personnages/lucia-caminos"
+  }
+]

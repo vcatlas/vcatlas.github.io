@@ -1,0 +1,108 @@
+{
+  "fond": {
+    "type": "tuiles",
+    "tuiles": "/data/carte/tuiles.json",
+    "src": null,
+    "largeur": 1024,
+    "hauteur": 1024,
+    "provisoire": false,
+    "titre": "Carte communautaire de Leonida",
+    "credit": "GTA VI Map Tiles — gtadb.org et contributeurs",
+    "source": "https://map.gtadb.org",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "modifications": "niveaux de zoom 0 à 4 uniquement",
+    "lieuxCommunautaires": "/data/carte/lieux-communautaires.json",
+    "fondProvisoire": "/assets/carte/fond-provisoire.svg",
+    "cadrage": [190, 215, 630, 790]
+  },
+  "regions": [
+    { "id": "vice-city", "nom": "Vice City", "accroche": "Plages, vie nocturne et cœur de l'histoire.", "couleur": "#d9480f", "fiche": "lieux/vice-city", "x": 506, "y": 500 },
+    { "id": "leonida-keys", "nom": "Leonida Keys", "accroche": "L'archipel du sud, point de départ de Jason.", "couleur": "#0b6e75", "fiche": "lieux/leonida-keys", "x": 440, "y": 690 },
+    { "id": "grassrivers", "nom": "Grassrivers", "accroche": "Marais et canaux, terrain de l'hydroglisseur.", "couleur": "#1d7a46", "fiche": "lieux/grassrivers", "x": 410, "y": 630 },
+    { "id": "port-gellhorn", "nom": "Port Gellhorn", "accroche": "La région portuaire de l'ouest et son circuit.", "couleur": "#41607a", "fiche": "lieux/port-gellhorn", "x": 307, "y": 400 },
+    { "id": "ambrosia", "nom": "Ambrosia", "accroche": "L'intérieur des terres : champs de canne et raffinerie.", "couleur": "#9a5b00", "fiche": "lieux/ambrosia", "x": 421, "y": 386 },
+    { "id": "mount-kalaga", "nom": "Mount Kalaga National Park", "accroche": "Forêts et reliefs, la Leonida sauvage.", "couleur": "#2f6b2f", "fiche": "lieux/mount-kalaga", "x": 418, "y": 290 }
+  ],
+  "types": [
+    { "id": "ville", "nom": "Villes", "singulier": "Ville", "couleur": "#d9480f", "symbole": "V" },
+    { "id": "region", "nom": "Régions", "singulier": "Région", "couleur": "#0b6e75", "symbole": "R" },
+    { "id": "point-interet", "nom": "Points d'intérêt", "singulier": "Point d'intérêt", "couleur": "#1d7a46", "symbole": "P" },
+    { "id": "activite", "nom": "Activités", "singulier": "Activité", "couleur": "#6a3fb5", "symbole": "A" },
+    { "id": "commerce", "nom": "Commerces", "singulier": "Commerce", "couleur": "#9a5b00", "symbole": "C" },
+    { "id": "mission", "nom": "Missions", "singulier": "Mission", "couleur": "#b8325c", "symbole": "M" }
+  ],
+  "marqueurs": [
+    {
+      "id": "vice-city", "titre": "Vice City", "type": "ville", "region": "vice-city",
+      "x": 506, "y": 500,
+      "description": "La grande ville côtière de Leonida : plages, vie nocturne et cœur de l'histoire.",
+      "statut": "confirme", "positionFictive": false, "exemple": false, "fiche": "lieux/vice-city",
+      "sources": [{ "nom": "Rockstar Games", "url": "https://www.rockstargames.com/VI" }]
+    },
+    {
+      "id": "jack-of-hearts", "titre": "Jack of Hearts", "type": "commerce", "region": "vice-city",
+      "x": 490.6, "y": 474.7, "gtadb": "5a7b1b",
+      "description": "Le club de strip-tease de Boobie Ike, sur Miramar Drive, à Crosstown.",
+      "statut": "confirme", "positionFictive": false, "exemple": false, "fiche": "lieux/jack-of-hearts",
+      "sources": [{ "nom": "Rockstar Games", "url": "https://www.rockstargames.com/VI" }, { "nom": "gtadb.org (position)", "url": "https://map.gtadb.org" }]
+    },
+    {
+      "id": "leonida-keys", "titre": "Leonida Keys", "type": "region", "region": "leonida-keys",
+      "x": 440, "y": 690,
+      "description": "L'archipel du sud, où Jason vit chez Brian Heder au début de l'histoire.",
+      "statut": "confirme", "positionFictive": false, "exemple": false, "fiche": "lieux/leonida-keys"
+    },
+    {
+      "id": "grassrivers", "titre": "Grassrivers", "type": "region", "region": "grassrivers",
+      "x": 410, "y": 630,
+      "description": "Marais inspirés des Everglades.",
+      "statut": "confirme", "positionFictive": false, "exemple": false, "fiche": "lieux/grassrivers"
+    },
+    {
+      "id": "hydroglisseurs-grassrivers", "titre": "Balades en hydroglisseur", "type": "activite", "region": "grassrivers",
+      "x": 416.5, "y": 660,
+      "description": "L'hydroglisseur serait l'un des seuls moyens fiables de circuler dans les marais. Point de départ à relever en jeu.",
+      "statut": "a-verifier", "positionFictive": true, "exemple": false, "fiche": "vehicules/hydroglisseur",
+      "sources": [{ "nom": "SVG", "url": "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/" }]
+    },
+    {
+      "id": "port-gellhorn", "titre": "Port Gellhorn", "type": "region", "region": "port-gellhorn",
+      "x": 307, "y": 400,
+      "description": "Région portuaire de l'ouest de Leonida.",
+      "statut": "confirme", "positionFictive": false, "exemple": false, "fiche": "lieux/port-gellhorn"
+    },
+    {
+      "id": "gellhorn-raceway", "titre": "Gellhorn International Raceway", "type": "activite", "region": "port-gellhorn",
+      "x": 301.6, "y": 439.3, "gtadb": "7b5042",
+      "description": "Le premier vrai circuit automobile de la série, à Port Gellhorn.",
+      "statut": "confirme", "positionFictive": false, "exemple": false, "fiche": "activites/courses-et-tout-terrain",
+      "sources": [{ "nom": "gtadb.org", "url": "https://map.gtadb.org" }, { "nom": "SVG", "url": "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/" }]
+    },
+    {
+      "id": "thrillbilly-mud-club", "titre": "Thrillbilly Mud Club", "type": "activite", "region": null,
+      "x": 386.8, "y": 363.4, "gtadb": "7a8d7b",
+      "description": "Défis tout-terrain, courses et cascades, sur la Route 32 (Kelly County).",
+      "statut": "confirme", "positionFictive": false, "exemple": false, "fiche": "activites/courses-et-tout-terrain",
+      "sources": [{ "nom": "gtadb.org", "url": "https://map.gtadb.org" }]
+    },
+    {
+      "id": "ambrosia", "titre": "Ambrosia", "type": "region", "region": "ambrosia",
+      "x": 421, "y": 386,
+      "description": "Région de l'intérieur des terres : sucrerie Allied Crystal, champs de canne et petite ville.",
+      "statut": "confirme", "positionFictive": false, "exemple": false, "fiche": "lieux/ambrosia"
+    },
+    {
+      "id": "mount-kalaga", "titre": "Mount Kalaga National Park", "type": "region", "region": "mount-kalaga",
+      "x": 418, "y": 290,
+      "description": "Parc national boisé, la région la plus sauvage de Leonida.",
+      "statut": "confirme", "positionFictive": false, "exemple": false, "fiche": "lieux/mount-kalaga"
+    },
+    {
+      "id": "exemple-point-interet", "titre": "Exemple — point d'intérêt", "type": "point-interet", "region": null,
+      "x": 520, "y": 560,
+      "description": "Marqueur d'exemple, sans rapport avec le jeu. Dupliquez-le pour ajouter un vrai lieu.",
+      "statut": "a-completer", "positionFictive": true, "exemple": true, "fiche": null
+    }
+  ]
+}

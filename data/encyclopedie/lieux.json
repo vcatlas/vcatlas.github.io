@@ -1,0 +1,318 @@
+[
+  {
+    "id": "leonida",
+    "titre": "Leonida",
+    "resume": "L'État fictif de GTA 6, découpé en six régions, de Vice City aux forêts du mont Kalaga.",
+    "description": [
+      "Leonida est l'État fictif dans lequel se déroule Grand Theft Auto VI, inspiré de la Floride. Rockstar l'a nommé dès le premier trailer, puis présenté région par région sur son site en mai 2025.",
+      "Les six régions officielles sont Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia et Mount Kalaga National Park. Les tests publiés à la sortie saluent unanimement la taille et la densité de la carte.",
+      "Les estimations chiffrées de superficie qui circulent ne proviennent pas de Rockstar : elles ne sont pas reprises ici."
+    ],
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "sources": [
+      {
+        "titre": "Site officiel de GTA VI — Rockstar Games",
+        "url": "https://www.rockstargames.com/VI"
+      },
+      {
+        "titre": "SVG — test de GTA 6",
+        "url": "https://www.svg.com/2320008/gta-6-review/"
+      }
+    ],
+    "liens": [
+      "lieux/vice-city",
+      "lieux/leonida-keys",
+      "lieux/grassrivers",
+      "lieux/port-gellhorn",
+      "lieux/ambrosia",
+      "lieux/mount-kalaga"
+    ],
+    "tags": [
+      "état",
+      "région",
+      "carte"
+    ],
+    "maj": "2026-11-29"
+  },
+  {
+    "id": "vice-city",
+    "titre": "Vice City",
+    "resume": "La grande ville côtière de Leonida : plages, vie nocturne et cœur de l'histoire.",
+    "description": [
+      "Vice City est la principale ville de Leonida et l'une de ses six régions. Elle réunit plages, quartiers résidentiels et vie nocturne, et sert de cadre à une grande partie de l'histoire.",
+      "On y trouve notamment le club Jack of Hearts de Boobie Ike et le label Only Raw Records.",
+      "Liste des quartiers : à compléter à partir d'observations en jeu."
+    ],
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "sources": [
+      {
+        "titre": "Site officiel de GTA VI — Rockstar Games",
+        "url": "https://www.rockstargames.com/VI"
+      }
+    ],
+    "liens": [
+      "lieux/leonida",
+      "lieux/jack-of-hearts",
+      "lieux/only-raw-records",
+      "personnages/boobie-ike"
+    ],
+    "tags": [
+      "ville",
+      "plage",
+      "région"
+    ],
+    "maj": "2026-11-29"
+  },
+  {
+    "id": "leonida-keys",
+    "titre": "Leonida Keys",
+    "resume": "Chapelet d'îles au sud de l'État, où Jason travaille pour des trafiquants.",
+    "description": [
+      "Les Leonida Keys forment un archipel inspiré des Keys de Floride. C'est là que vivent Jason et Brian Heder au début de l'histoire.",
+      "Points d'intérêt détaillés : à compléter."
+    ],
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "sources": [
+      {
+        "titre": "Site officiel de GTA VI — Rockstar Games",
+        "url": "https://www.rockstargames.com/VI"
+      },
+      {
+        "titre": "SVG — guide de la carte",
+        "url": "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+      }
+    ],
+    "liens": [
+      "lieux/leonida",
+      "personnages/jason-duval",
+      "personnages/brian-heder"
+    ],
+    "tags": [
+      "îles",
+      "région"
+    ],
+    "maj": "2026-11-29"
+  },
+  {
+    "id": "grassrivers",
+    "titre": "Grassrivers",
+    "resume": "Vastes marécages inspirés des Everglades, où l'hydroglisseur est roi.",
+    "description": [
+      "Grassrivers est une région de marais et de canaux inspirée des Everglades. Selon les guides publiés après la sortie, l'hydroglisseur y est l'un des seuls moyens fiables de circuler sur l'eau."
+    ],
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "sources": [
+      {
+        "titre": "Site officiel de GTA VI — Rockstar Games",
+        "url": "https://www.rockstargames.com/VI"
+      },
+      {
+        "titre": "SVG — guide de la carte",
+        "url": "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+      }
+    ],
+    "liens": [
+      "lieux/leonida",
+      "vehicules/hydroglisseur"
+    ],
+    "tags": [
+      "marais",
+      "nature",
+      "région"
+    ],
+    "maj": "2026-11-29"
+  },
+  {
+    "id": "port-gellhorn",
+    "titre": "Port Gellhorn",
+    "resume": "Région portuaire de l'ouest, qui accueille le Gellhorn International Raceway.",
+    "description": [
+      "Port Gellhorn fait partie des six régions officielles de Leonida.",
+      "La carte communautaire gtadb.org y situe le Gellhorn International Raceway, premier vrai circuit de la série, ainsi qu'une gare, un drive-in et un relais routier (à vérifier en jeu)."
+    ],
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "sources": [
+      {
+        "titre": "Site officiel de GTA VI — Rockstar Games",
+        "url": "https://www.rockstargames.com/VI"
+      },
+      {
+        "titre": "gtadb.org — carte communautaire (CC BY 4.0)",
+        "url": "https://map.gtadb.org"
+      }
+    ],
+    "liens": [
+      "lieux/leonida",
+      "activites/courses-et-tout-terrain"
+    ],
+    "tags": [
+      "port",
+      "région"
+    ],
+    "maj": "2026-11-29"
+  },
+  {
+    "id": "ambrosia",
+    "titre": "Ambrosia",
+    "resume": "L'intérieur des terres : sucrerie Allied Crystal et champs de canne.",
+    "description": [
+      "Ambrosia fait partie des six régions officielles de Leonida.",
+      "D'après la carte communautaire gtadb.org, la région est dominée par la sucrerie Allied Crystal (silos, entrepôts, stade) et les champs de canne, avec son propre poste de police et un circuit, l'Ambrosia Raceway Park (à vérifier en jeu)."
+    ],
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "sources": [
+      {
+        "titre": "Site officiel de GTA VI — Rockstar Games",
+        "url": "https://www.rockstargames.com/VI"
+      },
+      {
+        "titre": "gtadb.org — carte communautaire (CC BY 4.0)",
+        "url": "https://map.gtadb.org"
+      }
+    ],
+    "liens": [
+      "lieux/leonida"
+    ],
+    "tags": [
+      "région"
+    ],
+    "maj": "2026-11-29"
+  },
+  {
+    "id": "mount-kalaga",
+    "titre": "Mount Kalaga National Park",
+    "resume": "Parc national boisé, la région la plus sauvage de Leonida.",
+    "description": [
+      "Mount Kalaga National Park est la région forestière de Leonida. Les guides la présentent comme l'opposé des plages de Vice City : forêts, reliefs et grands espaces.",
+      "Activités propres à la région : à vérifier en jeu."
+    ],
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "sources": [
+      {
+        "titre": "Site officiel de GTA VI — Rockstar Games",
+        "url": "https://www.rockstargames.com/VI"
+      },
+      {
+        "titre": "SVG — guide de la carte",
+        "url": "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+      }
+    ],
+    "liens": [
+      "lieux/leonida",
+      "activites/peche-et-chasse"
+    ],
+    "tags": [
+      "forêt",
+      "nature",
+      "région"
+    ],
+    "maj": "2026-11-29"
+  },
+  {
+    "id": "jack-of-hearts",
+    "titre": "Jack of Hearts",
+    "resume": "Le club de strip-tease de Boobie Ike, à Vice City.",
+    "description": [
+      "Le Jack of Hearts est le club de strip-tease tenu par Boobie Ike à Vice City, mentionné dans sa présentation officielle.",
+      "La carte communautaire gtadb.org le situe sur Miramar Drive, dans le quartier de Crosstown."
+    ],
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "sources": [
+      {
+        "titre": "Site officiel de GTA VI — Rockstar Games",
+        "url": "https://www.rockstargames.com/VI"
+      },
+      {
+        "titre": "gtadb.org — carte communautaire (CC BY 4.0)",
+        "url": "https://map.gtadb.org"
+      }
+    ],
+    "liens": [
+      "personnages/boobie-ike",
+      "lieux/vice-city"
+    ],
+    "tags": [
+      "club",
+      "Vice City"
+    ],
+    "maj": "2026-11-29"
+  },
+  {
+    "id": "only-raw-records",
+    "titre": "Only Raw Records",
+    "resume": "Le label hip-hop de Boobie Ike et Dre'Quan Priest.",
+    "description": [
+      "Only Raw Records est le label hip-hop de Vice City cofondé par Boobie Ike et Dre'Quan Priest. Real Dimez y est signé.",
+      "L'emplacement exact du studio est à vérifier en jeu."
+    ],
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "sources": [
+      {
+        "titre": "Site officiel de GTA VI — Rockstar Games",
+        "url": "https://www.rockstargames.com/VI"
+      },
+      {
+        "titre": "PC Gamer — les personnages de GTA 6",
+        "url": "https://www.pcgamer.com/games/action/grand-theft-auto/gta6-characters"
+      }
+    ],
+    "liens": [
+      "personnages/boobie-ike",
+      "personnages/dre-quan-priest",
+      "personnages/real-dimez"
+    ],
+    "tags": [
+      "musique",
+      "label",
+      "Vice City"
+    ],
+    "maj": "2026-11-29"
+  },
+  {
+    "id": "leonida-penitentiary",
+    "titre": "Pénitencier de Leonida",
+    "resume": "La prison d'où sort Lucia au début de l'histoire.",
+    "description": [
+      "Le pénitencier de Leonida est mentionné dans la présentation officielle de Lucia, qui vient d'y purger une peine. Le premier trailer s'ouvre sur des scènes en détention.",
+      "La carte communautaire gtadb.org recense une « Leonida State Prison » dans le Kelly County : il pourrait s'agir du même établissement (à vérifier)."
+    ],
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "sources": [
+      {
+        "titre": "PC Gamer — les personnages de GTA 6",
+        "url": "https://www.pcgamer.com/games/action/grand-theft-auto/gta6-characters"
+      },
+      {
+        "titre": "gtadb.org — carte communautaire (CC BY 4.0)",
+        "url": "https://map.gtadb.org"
+      }
+    ],
+    "liens": [
+      "personnages/lucia-caminos"
+    ],
+    "tags": [
+      "prison"
+    ],
+    "maj": "2026-11-29"
+  }
+]

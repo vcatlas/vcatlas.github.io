@@ -1,0 +1,174 @@
+[
+  {
+    "id": "peche-et-chasse",
+    "titre": "Pêche et chasse",
+    "resume": "Activités de plein air citées par plusieurs guides et tests publiés à la sortie.",
+    "description": [
+      "La pêche et la chasse font partie des activités rapportées par la presse après la sortie.",
+      "À vérifier en jeu : lieux de pratique, équipement nécessaire et récompenses."
+    ],
+    "statut": "a-verifier",
+    "exemple": false,
+    "image": null,
+    "sources": [
+      {
+        "titre": "All Things How — activités de GTA 6",
+        "url": "https://allthings.how/gta-6-activities-and-minigames-everything-you-can-do-in-leonida/"
+      }
+    ],
+    "liens": [
+      "lieux/mount-kalaga",
+      "lieux/grassrivers"
+    ],
+    "tags": [
+      "nature",
+      "loisir"
+    ],
+    "maj": "2026-11-29"
+  },
+  {
+    "id": "sports-nautiques",
+    "titre": "Sports nautiques",
+    "resume": "Courses de jet-ski, kayak, plongée et hydroglisseur sont rapportés.",
+    "description": [
+      "Les guides publiés après la sortie citent des courses de jet-ski, du kayak, de la plongée sous-marine et des balades en hydroglisseur.",
+      "La liste et les emplacements varient selon les sources : à vérifier en jeu."
+    ],
+    "statut": "a-verifier",
+    "exemple": false,
+    "image": null,
+    "sources": [
+      {
+        "titre": "SVG — guide de la carte",
+        "url": "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+      },
+      {
+        "titre": "All Things How — activités de GTA 6",
+        "url": "https://allthings.how/gta-6-activities-and-minigames-everything-you-can-do-in-leonida/"
+      }
+    ],
+    "liens": [
+      "vehicules/hydroglisseur",
+      "lieux/leonida-keys",
+      "lieux/grassrivers"
+    ],
+    "tags": [
+      "eau",
+      "jet-ski",
+      "kayak",
+      "plongée"
+    ],
+    "maj": "2026-11-29"
+  },
+  {
+    "id": "courses-et-tout-terrain",
+    "titre": "Courses et tout-terrain",
+    "resume": "Thrillbilly Mud Club et Gellhorn International Raceway, premier vrai circuit de la série.",
+    "description": [
+      "Le Thrillbilly Mud Club propose des défis tout-terrain, des courses et des cascades ; la carte communautaire gtadb.org le situe sur la Route 32, dans le Kelly County.",
+      "Le Gellhorn International Raceway, premier circuit de taille réelle de la série, se trouve à Port Gellhorn d'après la même carte. Un autre circuit, l'Ambrosia Raceway Park, y est aussi recensé.",
+      "Conditions d'accès et épreuves : à vérifier en jeu."
+    ],
+    "statut": "a-verifier",
+    "exemple": false,
+    "image": null,
+    "sources": [
+      {
+        "titre": "SVG — guide de la carte",
+        "url": "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+      },
+      {
+        "titre": "gtadb.org — carte communautaire (CC BY 4.0)",
+        "url": "https://map.gtadb.org"
+      }
+    ],
+    "liens": [
+      "lieux/port-gellhorn",
+      "lieux/ambrosia"
+    ],
+    "tags": [
+      "course",
+      "circuit",
+      "tout-terrain",
+      "Thrillbilly"
+    ],
+    "maj": "2026-11-29"
+  },
+  {
+    "id": "basket-et-base-jump",
+    "titre": "Basket-ball et base jump",
+    "resume": "Deux autres activités citées par les guides de lancement.",
+    "description": [
+      "Le basket-ball et le base jump figurent dans les listes d'activités publiées après la sortie.",
+      "Emplacements et conditions de déblocage : à vérifier."
+    ],
+    "statut": "a-verifier",
+    "exemple": false,
+    "image": null,
+    "sources": [
+      {
+        "titre": "All Things How — activités de GTA 6",
+        "url": "https://allthings.how/gta-6-activities-and-minigames-everything-you-can-do-in-leonida/"
+      }
+    ],
+    "liens": [],
+    "tags": [
+      "sport"
+    ],
+    "maj": "2026-11-29"
+  },
+  {
+    "id": "renovation-propriete",
+    "titre": "Rénover la propriété de Jason",
+    "resume": "Des activités facultatives au début du jeu pour préparer la maison avant l'arrivée de Lucia.",
+    "description": [
+      "Selon les guides, les premières heures proposent plusieurs activités facultatives pour remettre en état la propriété de Jason au bord de l'eau avant l'arrivée de Lucia.",
+      "Certains tests regrettent que ce système de rénovation ne s'étende pas à davantage de maisons (à vérifier)."
+    ],
+    "statut": "a-verifier",
+    "exemple": false,
+    "image": null,
+    "sources": [
+      {
+        "titre": "All Things How — activités de GTA 6",
+        "url": "https://allthings.how/gta-6-activities-and-minigames-everything-you-can-do-in-leonida/"
+      }
+    ],
+    "liens": [
+      "personnages/jason-duval",
+      "personnages/lucia-caminos"
+    ],
+    "tags": [
+      "maison",
+      "début de partie"
+    ],
+    "maj": "2026-11-29"
+  },
+  {
+    "id": "relation-jason-lucia",
+    "titre": "Activités en duo et relation",
+    "resume": "Faire des activités avec Lucia ferait évoluer la relation du duo.",
+    "description": [
+      "Des guides indiquent que partager des activités avec Lucia renforce la relation entre les deux protagonistes, ce qui peut débloquer des dialogues ou des passages de l'histoire.",
+      "Fonctionnement exact : à vérifier en jeu."
+    ],
+    "statut": "a-verifier",
+    "exemple": false,
+    "image": null,
+    "sources": [
+      {
+        "titre": "All Things How — activités de GTA 6",
+        "url": "https://allthings.how/gta-6-activities-and-minigames-everything-you-can-do-in-leonida/"
+      }
+    ],
+    "liens": [
+      "personnages/lucia-caminos",
+      "personnages/jason-duval"
+    ],
+    "tags": [
+      "relation",
+      "duo"
+    ],
+    "maj": "2026-11-29"
+  }
+]

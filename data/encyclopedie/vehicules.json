@@ -1,0 +1,135 @@
+[
+  {
+    "id": "hydroglisseur",
+    "titre": "Hydroglisseur (airboat)",
+    "resume": "Le moyen de transport de référence dans les marais de Grassrivers.",
+    "description": [
+      "L'hydroglisseur apparaît dans les trailers et, selon les guides de lancement, il est l'un des seuls moyens fiables de traverser les eaux de Grassrivers.",
+      "Nom du modèle en jeu et lieux où en trouver : à compléter."
+    ],
+    "statut": "a-verifier",
+    "exemple": false,
+    "image": null,
+    "sources": [
+      {
+        "titre": "SVG — guide de la carte",
+        "url": "https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/"
+      }
+    ],
+    "liens": [
+      "lieux/grassrivers",
+      "activites/sports-nautiques"
+    ],
+    "tags": [
+      "bateau",
+      "marais"
+    ],
+    "maj": "2026-11-29"
+  },
+  {
+    "id": "types-de-vehicules",
+    "titre": "Types de véhicules",
+    "resume": "Voitures, motos, bateaux, jet-skis et hydroglisseurs apparaissent dans les trailers.",
+    "description": [
+      "Les trailers officiels montrent des voitures, des motos, des bateaux, des jet-skis et des hydroglisseurs.",
+      "Les noms des modèles seront ajoutés au fur et à mesure, à partir d'observations en jeu sourcées."
+    ],
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "sources": [
+      {
+        "titre": "Trailers officiels — Rockstar Games",
+        "url": "https://www.rockstargames.com/VI"
+      }
+    ],
+    "liens": [
+      "vehicules/hydroglisseur"
+    ],
+    "tags": [
+      "transport",
+      "voiture",
+      "moto",
+      "bateau"
+    ],
+    "maj": "2026-11-29"
+  },
+  {
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "tags": [
+      "supercar",
+      "unique"
+    ],
+    "maj": "2026-11-30",
+    "id": "truffade-thrax-andrew-node",
+    "titre": "Truffade Thrax d'Andrew Node",
+    "resume": "La voiture la plus rapide du jeu, un exemplaire unique à Starfish Island.",
+    "description": [
+      "Le Truffade Thrax garé chez Andrew Node, à Starfish Island, est la voiture la plus rapide du jeu selon les tests de PC Gamer.",
+      "Il se débloque en terminant la collection « No Flusher ». Immatriculation : 70 000 $, revente : 20 000 $."
+    ],
+    "sources": [
+      {
+        "titre": "PC Gamer — les voitures les plus rapides de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cars-list/",
+        "date": "2026-11-27"
+      }
+    ],
+    "liens": [
+      "guides/voler-des-voitures"
+    ]
+  },
+  {
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "tags": [
+      "supercar"
+    ],
+    "maj": "2026-11-30",
+    "id": "progen-emerus",
+    "titre": "Progen Emerus (Royal Ruby et Black Widow)",
+    "resume": "Deux supercars faciles d'accès, juste derrière le Thrax.",
+    "description": [
+      "Royal Ruby Emerus : dans un garage du centre de Vespucci Island, ni verrouillée ni pistée. Le meilleur rapport effort/vitesse.",
+      "Black Widow Emerus : dans un conteneur jaune SCOOP au nord-est de Port Vice City, accessible avec l'outil de découpe (chapitre 3)."
+    ],
+    "sources": [
+      {
+        "titre": "PC Gamer — les voitures les plus rapides de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cars-list/",
+        "date": "2026-11-27"
+      }
+    ],
+    "liens": [
+      "guides/voler-des-voitures"
+    ]
+  },
+  {
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "tags": [
+      "supercar"
+    ],
+    "maj": "2026-11-30",
+    "id": "grotti-dolce-vita-rsx",
+    "titre": "Grotti Dolce Vita RSX",
+    "resume": "Supercar très nerveuse, à voler avec le cloneur de clés.",
+    "description": [
+      "Dans un garage au nord-ouest de Vespucci Island. Nécessite le cloneur de clés, débloqué au chapitre 3."
+    ],
+    "sources": [
+      {
+        "titre": "PC Gamer — les voitures les plus rapides de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cars-list/",
+        "date": "2026-11-27"
+      }
+    ],
+    "liens": [
+      "guides/voler-des-voitures"
+    ]
+  }
+]

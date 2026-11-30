@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="ciel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14213d"/><stop offset=".55" stop-color="#6b4a63"/><stop offset="1" stop-color="#ef8a78"/>
+    </linearGradient>
+    <linearGradient id="soleil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffdab7"/><stop offset="1" stop-color="#f2a65a"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#ciel)"/>
+  <circle cx="44" cy="24" r="12" fill="url(#soleil)"/>
+  <rect x="30" y="26" width="28" height="2" fill="#6b4a63"/><rect x="30" y="30" width="28" height="2.5" fill="#6b4a63"/>
+  <path d="M0 50 Q16 45 32 50 T64 50 V64 H0Z" fill="#54b7b0" opacity=".85"/>
+  <text x="7" y="42" font-family="Trebuchet MS, Arial, sans-serif" font-size="24" font-weight="900" fill="#ffffff">VC</text>
+</svg>

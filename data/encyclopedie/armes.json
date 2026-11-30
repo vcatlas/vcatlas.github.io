@@ -1,0 +1,144 @@
+[
+  {
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "tags": [
+      "collection"
+    ],
+    "maj": "2026-11-30",
+    "id": "armes-uniques",
+    "titre": "Armes uniques (variantes)",
+    "resume": "127 variantes nommées à collectionner, avec skin et accessoires exclusifs.",
+    "description": [
+      "Le jeu compte 127 « variantes » d'armes : des versions personnalisées d'armes de base, avec un nom propre, une peinture exclusive et souvent des accessoires.",
+      "Une fois repérées, elles apparaissent sur la carte sous forme d'icône dorée « arme de collection ». Elles rejoignent ton casier dès que tu les équipes, mais ne peuvent pas être modifiées.",
+      "Où les trouver : presque chaque Ammu-Nation en vend une, et la plupart des planques de gang (opérations illégales) en cachent une, souvent près du coffre.",
+      "Suivi de collection en jeu : Menu > Progression > Armes > Variantes."
+    ],
+    "sources": [
+      {
+        "titre": "PC Gamer — les meilleures armes uniques de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-weapons/",
+        "date": "2026-11-24"
+      }
+    ],
+    "liens": [
+      "armes/assassin-nipper-38",
+      "armes/scrapper-vf5c",
+      "armes/kingfishers-laird-350",
+      "armes/kolt-associates-556"
+    ]
+  },
+  {
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "tags": [
+      "unique",
+      "pistolet",
+      "silencieux"
+    ],
+    "maj": "2026-11-30",
+    "id": "assassin-nipper-38",
+    "titre": "Assassin Nipper .38",
+    "resume": "Arme unique avec silencieux, à récupérer sans combat dès le début.",
+    "description": [
+      "Cachée dans une épave à la pointe sud de l'île est des Permit Keys, près de la base militaire. Utilise le mode Focus pour repérer la cache.",
+      "Son silencieux, un accessoire coûteux en début de partie, en fait l'une des meilleures prises dès le chapitre 1."
+    ],
+    "sources": [
+      {
+        "titre": "PC Gamer — les meilleures armes uniques de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-weapons/",
+        "date": "2026-11-24"
+      }
+    ],
+    "liens": [
+      "armes/armes-uniques"
+    ]
+  },
+  {
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "tags": [
+      "unique",
+      "sniper"
+    ],
+    "maj": "2026-11-30",
+    "id": "kingfishers-laird-350",
+    "titre": "Kingfishers Laird 350",
+    "resume": "Fusil de précision à verrou, dans une planque des Kingfishers (chapitre 1).",
+    "description": [
+      "Fusil à verrou avec crosse et viseur point rouge, sans silencieux possible. Pratique pour neutraliser des ennemis à distance avant d'entrer.",
+      "Se trouve dans une planque des Kingfishers. Le combat est léger."
+    ],
+    "sources": [
+      {
+        "titre": "PC Gamer — les meilleures armes uniques de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-weapons/",
+        "date": "2026-11-24"
+      }
+    ],
+    "liens": [
+      "armes/armes-uniques"
+    ]
+  },
+  {
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "tags": [
+      "unique",
+      "smg",
+      "silencieux"
+    ],
+    "maj": "2026-11-30",
+    "id": "scrapper-vf5c",
+    "titre": "Scrapper VF5C",
+    "resume": "Pistolet-mitrailleur silencieux à chargeur étendu, à Port Gellhorn.",
+    "description": [
+      "Variante du Vom Feuer VF5C, au dernier étage du La Cascara Motel à Port Gellhorn, dans une planque du gang Kolt, près du coffre.",
+      "Conseil : monte par l'escalier sud, moins gardé, et longe les coursives extérieures."
+    ],
+    "sources": [
+      {
+        "titre": "PC Gamer — les meilleures armes uniques de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-weapons/",
+        "date": "2026-11-24"
+      }
+    ],
+    "liens": [
+      "armes/armes-uniques",
+      "lieux/port-gellhorn"
+    ]
+  },
+  {
+    "statut": "confirme",
+    "exemple": false,
+    "image": null,
+    "tags": [
+      "unique",
+      "fusil"
+    ],
+    "maj": "2026-11-30",
+    "id": "kolt-associates-556",
+    "titre": "Kolt & Associates 556",
+    "resume": "Fusil d'assaut précis, dans la petite planque Kolt.",
+    "description": [
+      "Variante de la Duke Carbine, sans silencieux mais très précise en automatique.",
+      "Dans une vitrine sur la table de la cuisine de la planque Kolt, près du coffre. Petite planque, facile à quitter."
+    ],
+    "sources": [
+      {
+        "titre": "PC Gamer — les meilleures armes uniques de GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-weapons/",
+        "date": "2026-11-24"
+      }
+    ],
+    "liens": [
+      "armes/armes-uniques"
+    ]
+  }
+]

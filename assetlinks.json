@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.vcatlas.app",
+        "sha256_cert_fingerprints": ["91:43:12:09:1F:BD:37:5E:02:65:BA:E7:D6:5C:BA:78:B2:68:61:BA:4F:16:64:D9:E4:C2:18:A2:41:03:2B:F2"]
+      }
+    }]
