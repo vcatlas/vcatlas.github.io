@@ -3,6 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "com.vcatlas.app",
-        "sha256_cert_fingerprints": ["91:43:12:09:1F:BD:37:5E:02:65:BA:E7:D6:5C:BA:78:B2:68:61:BA:4F:16:64:D9:E4:C2:18:A2:41:03:2B:F2"]
+        "sha256_cert_fingerprints": ["08:F1:19:44:58:A4:57:96:34:FF:64:67:D4:BD:6E:99:17:E5:F6:25:39:57:2B:37:F1:2A:BA:B5:B3:B0:70:A6"]
       }
     }]
