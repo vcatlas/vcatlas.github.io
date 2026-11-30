@@ -1611,3 +1611,136 @@ details.spoiler > summary { cursor: pointer; font-weight: 700; min-height: 44px;
 .il--banner .wash-white { fill: rgb(255 255 255 / 30%); }
 .coll-banner__art { filter: none; }
 .coll-banner__art .il { aspect-ratio: 4 / 3; }
+
+/* ===================================================================
+   v13 : la nouvelle identité sur tous les écrans.
+   Une couleur par rubrique, bandeau illustré, titres Bungee,
+   boutons « autocollant », croquis à la place des émojis.
+   =================================================================== */
+main { --g1: #ff6a3d; --g2: #d6246e; }
+main[data-section="progression"] { --g1: #f5b43a; --g2: #d9581f; }
+main[data-section="decouvertes"] { --g1: #9b5cff; --g2: #3b2ab8; }
+main[data-section="profil"] { --g1: #14c8b4; --g2: #0b5f8a; }
+
+/* Titres */
+.brand__name { font-family: var(--font-fun); font-weight: 400; letter-spacing: .01em; }
+.hero h1 { font: 400 clamp(1.9rem, 1.2rem + 3.6vw, 3.4rem)/1.02 var(--font-fun); text-shadow: 3px 3px 0 rgb(28 18 56 / 45%); }
+main h1, main h2, .section-head h2, .entry h1 { font-family: var(--font-fun); font-weight: 400; letter-spacing: .01em; line-height: 1.1; }
+main h2 { font-size: clamp(1.1rem, 1rem + .5vw, 1.4rem); }
+main h3 { font-weight: 800; }
+.section-head h2::after, .page-head h1::after { display: none; }
+.section-head h2 { color: var(--text); }
+.section-head h2::before {
+  content: ""; display: inline-block; width: 12px; height: 12px; margin-right: 8px; border-radius: 3px; transform: rotate(45deg) translateY(-2px);
+  background: linear-gradient(135deg, var(--g1), var(--g2));
+}
+
+/* Bandeau d'en-tête de chaque page */
+.page-head {
+  position: relative; overflow: hidden; isolation: isolate; color: #fff;
+  display: grid; grid-template-columns: minmax(0, 1fr) clamp(96px, 26vw, 230px); align-items: end; column-gap: 10px;
+  padding: clamp(18px, 3vw, 28px) clamp(16px, 3vw, 28px) 18px; border-radius: 24px;
+  background:
+    radial-gradient(60% 120% at 90% 100%, rgb(255 236 180 / 38%), transparent 60%),
+    linear-gradient(135deg, var(--g1), var(--g2));
+  box-shadow: 0 6px 0 color-mix(in srgb, var(--g2) 55%, transparent);
+}
+.page-head::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; opacity: .16;
+  background: repeating-linear-gradient(115deg, #fff 0 2px, transparent 2px 22px);
+  mask-image: linear-gradient(90deg, transparent 35%, #000);
+}
+.page-head > :not(.page-head__art) { grid-column: 1; }
+.page-head__art { grid-column: 2; grid-row: 1 / span 4; align-self: end; margin: 0 -8px -14px 0; }
+.page-head__art .il { width: 100%; height: auto; aspect-ratio: 4 / 3; }
+.page-head h1 { color: #fff; margin: 0; font-size: clamp(1.9rem, 1.3rem + 3vw, 3.2rem); text-shadow: 3px 3px 0 rgb(28 18 56 / 35%); }
+.page-head__lead, .page-head p { color: rgb(255 255 255 / 92%); font-weight: 600; margin-bottom: 0; }
+.page-head a { color: #fff; }
+
+/* Croquis en trait blanc sur fond coloré */
+.page-head__art .il .ink, .page-head__art .il .thin, .quick-card .il .ink, .quick-card .il .thin, .cat-tile--map .il .ink, .cat-tile--map .il .thin { stroke: #fff; }
+.page-head__art .il .dot, .quick-card .il .dot, .cat-tile--map .il .dot { fill: #fff; }
+.page-head__art .il .wash, .quick-card .il .wash, .cat-tile--map .il .wash { fill: #fff; opacity: .18; }
+
+/* Croquis sur fond de l'interface : l'encre suit la couleur du texte */
+.il--icon .ink, .il--icon .thin { stroke: var(--text); }
+.il--icon .dot { fill: var(--text); }
+.il--icon .wash { fill: var(--g1); opacity: .45; }
+
+/* Boutons « autocollant » */
+.btn--primary, .btn--sun {
+  background: linear-gradient(135deg, var(--g1), var(--g2)); color: #fff; border: 0;
+  box-shadow: 0 4px 0 color-mix(in srgb, var(--g2) 60%, #000);
+}
+.btn--primary:hover, .btn--sun:hover { background: linear-gradient(135deg, var(--g1), var(--g2)); color: #fff; filter: brightness(1.08); }
+.btn--primary:active, .btn--sun:active { transform: translateY(3px); box-shadow: 0 1px 0 color-mix(in srgb, var(--g2) 60%, #000); }
+.hero-search .btn--sun { --g1: #ffb347; --g2: #ff5f8f; color: #2a0a1a; }
+
+/* Cartes */
+.card { border: 2px solid color-mix(in srgb, var(--g1) 22%, var(--border)); border-radius: 18px; box-shadow: 0 4px 0 color-mix(in srgb, var(--g2) 22%, transparent); }
+.card:hover { border-color: color-mix(in srgb, var(--g1) 60%, var(--border)); box-shadow: 0 4px 0 color-mix(in srgb, var(--g2) 40%, transparent); }
+
+/* Accueil : accès rapide en vignettes colorées */
+.quick-card {
+  min-height: 118px; padding: 14px 16px; color: #fff; border: 0; border-radius: 20px;
+  background: radial-gradient(70% 90% at 100% 100%, rgb(255 236 180 / 35%), transparent 60%), linear-gradient(135deg, var(--g1), var(--g2));
+  box-shadow: 0 5px 0 color-mix(in srgb, var(--g2) 60%, transparent);
+}
+.quick-card::after { display: none; }
+.quick-card__kicker { color: rgb(255 255 255 / 85%); }
+.quick-card__name { font: 400 1.25rem/1.1 var(--font-fun); color: #fff; position: relative; z-index: 1; }
+.quick-card__n { color: rgb(255 255 255 / 85%); position: relative; z-index: 1; }
+.quick-card__art { position: absolute; right: -6px; bottom: -6px; width: 92px; opacity: .95; transition: transform .35s var(--ease-spring); }
+.quick-card:hover .quick-card__art { transform: rotate(-6deg) scale(1.08); }
+.quick-access__title { font-family: var(--font-fun); font-weight: 400; color: var(--text); }
+
+/* Tuiles de catégories */
+.cat-tile { border: 2px solid var(--border); border-radius: 18px; }
+.cat-tile__icon--art { display: block; width: 76px; height: 57px; margin: -4px 0 4px -6px; }
+.cat-tile__icon--art .il { width: 100%; height: 100%; }
+.cat-tile--map { background: linear-gradient(135deg, var(--g1), var(--g2)); }
+.cat-tile__name { font-family: var(--font-fun); font-weight: 400; font-size: .98rem; }
+.enc-card__art { display: block; width: 84px; height: 63px; margin: -6px 0 2px -8px; }
+.enc-card__art .il { width: 100%; height: 100%; }
+
+/* Découvertes : secrets en cartes croquis */
+.coll-grid--secrets .coll-card { border: 2px solid color-mix(in srgb, var(--g1) 50%, var(--border)); }
+.coll-grid--secrets .coll-card__art {
+  background-color: color-mix(in srgb, var(--g1) 7%, #fbf5e8);
+  background-image: linear-gradient(rgb(70 100 170 / 13%) 1px, transparent 1px), linear-gradient(90deg, rgb(70 100 170 / 13%) 1px, transparent 1px);
+  background-size: 12px 12px;
+}
+.coll-grid--secrets .coll-card__stamp { display: none; }
+
+/* Progression : croquis dans les succès et les collections */
+.ach__icon { width: 58px; height: 58px; padding: 4px; filter: none; }
+.ach__icon .il { width: 100%; height: 100%; }
+.ach:not(.is-ok) .ach__icon .il { opacity: .45; }
+.ach:not(.is-ok) .ach__icon .wash { opacity: 0; }
+.ach { --g1: #f5b43a; }
+.prog-group { overflow: hidden; padding-top: 0; }
+.prog-group__art {
+  display: block; height: 86px; margin: 0 -18px 10px; padding: 4px 0 0;
+  background: radial-gradient(60% 120% at 90% 100%, rgb(255 236 180 / 35%), transparent 60%), linear-gradient(135deg, var(--g1), var(--g2));
+}
+.prog-group__art .il { height: 100%; width: auto; margin-left: auto; margin-right: 8px; }
+.prog-group { border-top: 0; }
+.prog-group__link { font-family: var(--font-fun); font-weight: 400; }
+.prog-ring { background: conic-gradient(var(--g1), var(--g2) calc(var(--p) * 1%), var(--surface-2) 0); }
+.prog-ring span { font-family: var(--font-fun); font-weight: 400; }
+
+/* Carte : croquis quand aucune capture n'existe */
+.rep__sketch {
+  display: grid; gap: 4px; padding: 6px 6px 8px; border-radius: 14px; border: 0;
+  background-color: color-mix(in srgb, var(--g1) 7%, #fbf5e8);
+  background-image: linear-gradient(rgb(70 100 170 / 13%) 1px, transparent 1px), linear-gradient(90deg, rgb(70 100 170 / 13%) 1px, transparent 1px);
+  background-size: 12px 12px;
+}
+.rep__sketch .il { height: 150px; }
+.rep__sketch small { color: #4e4a5e; text-align: center; font-size: .75rem; }
+.map-detail__title { font-family: var(--font-fun); font-weight: 400; }
+
+/* Onglets du bas : pastille aux couleurs de la rubrique */
+.tabbar a::before { background: color-mix(in srgb, var(--coral) 22%, transparent); }
+@media (max-width: 600px) { .prog-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } .prog-group { padding-left: 12px; padding-right: 12px; } .prog-group__art { height: 64px; margin: 0 -12px 8px; } .prog-group .progress__head span:first-child { display: none; } }
+@media (max-width: 420px) { .quick-card__name { font-size: .98rem; } .quick-card { padding: 12px 12px; } .quick-card__art { width: 80px; } }

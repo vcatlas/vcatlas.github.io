@@ -1,6 +1,7 @@
 // Découvertes : secrets et missions, guides, actualités et accès au wiki.
 import { getRepertoire, getAllEntries, getNews } from '../data.js';
 import { esc, statusBadge, spoilerBadge, entryCard, timeTag, formatDate, SPOILERS, getSpoilerPref } from '../ui.js';
+import { illustration, catArt } from '../illustrations.js';
 
 export async function decouvertesView() {
   const [rep, { cats, all }, news] = await Promise.all([getRepertoire(), getAllEntries(), getNews()]);
@@ -19,9 +20,9 @@ export async function decouvertesView() {
 
     <section aria-labelledby="dec-secrets" class="stack-md">
       <div class="section-head"><h2 id="dec-secrets">Secrets et missions</h2><a class="section-head__link" href="/carte?type=quetes">Sur la carte</a></div>
-      <ul class="coll-grid" role="list">${secrets.map((i) => `<li class="coll-card" style="--c:#2563eb">
+      <ul class="coll-grid coll-grid--secrets" role="list" data-stagger>${secrets.map((i) => `<li class="coll-card is-found">
         <a class="coll-card__link" href="/carte?lieu=${encodeURIComponent(i.id)}">
-          <span class="coll-card__icon" aria-hidden="true">${i.rarete === 'Easter egg' ? '🛸' : '!'}</span>
+          <span class="coll-card__art" aria-hidden="true">${illustration(i)}</span>
           <span class="coll-card__body">
             <span class="coll-card__title">${esc(i.titre)}</span>
             <span class="coll-card__sub">${esc(i.sousTitre || '')}</span>
@@ -48,7 +49,7 @@ export async function decouvertesView() {
       <div class="section-head"><h2 id="dec-wiki">Le wiki</h2><a class="section-head__link" href="/encyclopedie">Vue d'ensemble</a></div>
       <ul class="cat-grid" role="list">${wikiCats.map((c) => {
         const n = all.filter((e) => e.categorie === c.id && !e.exemple).length;
-        return `<li><a class="cat-tile" href="/encyclopedie/${esc(c.id)}"><span class="cat-tile__icon" aria-hidden="true">${esc(c.icone)}</span><span class="cat-tile__name">${esc(c.nom)}</span><span class="cat-tile__count">${n} fiche${n > 1 ? 's' : ''}</span></a></li>`;
+        return `<li><a class="cat-tile" href="/encyclopedie/${esc(c.id)}"><span class="cat-tile__icon cat-tile__icon--art" aria-hidden="true">${catArt(c.id)}</span><span class="cat-tile__name">${esc(c.nom)}</span><span class="cat-tile__count">${n} fiche${n > 1 ? 's' : ''}</span></a></li>`;
       }).join('')}</ul>
     </section>
   </div>`;

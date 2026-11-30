@@ -6,6 +6,7 @@ import {
 } from '../ui.js';
 import { isDone, pushRecent } from '../store.js';
 import { adSlot } from '../ads.js';
+import { catArt } from '../illustrations.js';
 import { notFoundView } from './pages.js';
 
 // ---------------------------------------------------------------------------
@@ -18,7 +19,7 @@ export async function encyclopediaView() {
       const count = (s) => list.filter((e) => e.statut === s && !e.exemple).length;
       const real = list.filter((e) => !e.exemple).length;
       return `<li class="card cat-card">
-        <h2 class="card__title"><a class="card__link" href="/encyclopedie/${esc(c.id)}"><span aria-hidden="true">${esc(c.icone)}</span> ${esc(c.nom)}</a></h2>
+        <span class="enc-card__art" aria-hidden="true">${catArt(c.id)}</span><h2 class="card__title"><a class="card__link" href="/encyclopedie/${esc(c.id)}">${esc(c.nom)}</a></h2>
         <p class="card__text">${esc(c.description)}</p>
         <p class="cat-card__stats">
           ${real ? `<span>${real} fiche${real > 1 ? 's' : ''}</span>` : '<span>Aucune fiche pour l\'instant (modèle disponible)</span>'}
@@ -69,7 +70,7 @@ export async function categoryView({ params, query }) {
       : [{ label: 'Accueil', href: '/' }, { label: 'Encyclopédie', href: '/encyclopedie' }, { label: cat.nom }])}
     ${catTabs(cats, cat.id)}
     <header class="page-head">
-      <h1><span aria-hidden="true">${esc(cat.icone)}</span> ${esc(cat.nom)}</h1>
+      <h1>${esc(cat.nom)}</h1>
       <p class="page-head__lead">${esc(cat.description)}</p>
     </header>
 
@@ -208,7 +209,7 @@ export async function entryView({ params }) {
 
     <article class="entry" aria-labelledby="entry-titre">
       <header class="entry__head">
-        <p class="entry__cat"><span aria-hidden="true">${esc(cat.icone)}</span> ${esc(cat.singulier)}</p>
+        <p class="entry__cat">${esc(cat.singulier)}</p>
         <h1 id="entry-titre">${esc(entry.titre)}</h1>
         <div class="entry__badges">${statusBadge(entry.statut)}${exampleBadge(entry.exemple)}</div>
         <p class="entry__lead">${esc(entry.resume || '')}</p>

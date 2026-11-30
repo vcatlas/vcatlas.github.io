@@ -5,6 +5,7 @@ import { fillAds } from './ads.js';
 import { getFavorites, toggleFavorite, toggleDone } from './store.js';
 import { refreshFavButtons, spinner } from './ui.js';
 import { enterView, stamp } from './motion.js';
+import { sectionArt } from './illustrations.js';
 import { homeView } from './views/home.js';
 import { encyclopediaView, categoryView, entryView } from './views/encyclopedia.js';
 import { mapView } from './views/map.js';
@@ -97,6 +98,10 @@ async function render() {
   if (id !== renderId) return; // une navigation plus récente a eu lieu
 
   main.innerHTML = result.html;
+  main.dataset.section = route ? route.nav || 'atlas' : 'atlas';
+  main.querySelectorAll('.page-head').forEach((h) => {
+    if (!h.querySelector('.page-head__art')) h.insertAdjacentHTML('beforeend', `<div class="page-head__art" aria-hidden="true">${sectionArt(path, main.dataset.section)}</div>`);
+  });
   main.removeAttribute('aria-busy');
   if (!firstRender && !reduceMotion.matches) {
     main.animate([{ opacity: 0, transform: 'translateY(16px)', filter: 'blur(4px)' }, { opacity: 1, transform: 'none', filter: 'blur(0)' }], { duration: 340, easing: 'cubic-bezier(.2,.8,.2,1)' });

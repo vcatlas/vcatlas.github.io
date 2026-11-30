@@ -5,6 +5,7 @@ import { esc, progressBar, TRACKED } from '../ui.js';
 import { getDone, isFound, getPins, getFavorites } from '../store.js';
 import { GROUPS, itemsOfGroup } from '../collections-data.js';
 import { staggerIn, fillBars } from '../motion.js';
+import { sketchIcon, bannerArt } from '../illustrations.js';
 
 export async function progressionView() {
   const [rep, { cats, all }, map] = await Promise.all([getRepertoire(), getAllEntries(), getMapData()]);
@@ -53,19 +54,19 @@ export async function progressionView() {
       const grp = (id) => groups.find((x) => x.g.id === id) || { n: 0, list: [] };
       const badge = (icone, nom, texte, cur, max) => ({ icone, nom, texte, cur: Math.min(cur, max), max, ok: max > 0 && cur >= max });
       const badges = [
-        badge('🧭', 'Premier pas', 'Trouve un premier élément.', found.length, 1),
-        badge('🗺️', 'Explorateur', 'Trouve 10 éléments.', found.length, 10),
-        badge('🏅', 'Collectionneur', 'Trouve 50 éléments.', found.length, 50),
-        badge('📍', 'Arpenteur', 'Visite 10 lieux de la carte.', visited, 10),
-        badge('🏎️', 'Garage complet', 'Trouve tous les véhicules du Garage.', grp('garage').n, grp('garage').list.length),
-        badge('🐾', 'Naturaliste', 'Observe toute la Faune.', grp('faune').n, grp('faune').list.length),
-        badge('🔫', 'Armurier', 'Complète l’Arsenal.', grp('arsenal').n, grp('arsenal').list.length),
-        badge('🛸', 'Chasseur de secrets', 'Trouve le Skunk Ape et l’OVNI.', Number(isFound('skunk-ape', done)) + Number(isFound('ovni', done)), 2),
-        badge('📌', 'Cartographe', 'Pose 5 repères personnels.', getPins().length, 5)
+        badge('boussole', 'Premier pas', 'Trouve un premier élément.', found.length, 1),
+        badge('cartepliee', 'Explorateur', 'Trouve 10 éléments.', found.length, 10),
+        badge('trophee', 'Collectionneur', 'Trouve 50 éléments.', found.length, 50),
+        badge('repere', 'Arpenteur', 'Visite 10 lieux de la carte.', visited, 10),
+        badge('voiture', 'Garage complet', 'Trouve tous les véhicules du Garage.', grp('garage').n, grp('garage').list.length),
+        badge('reptile', 'Naturaliste', 'Observe toute la Faune.', grp('faune').n, grp('faune').list.length),
+        badge('arme', 'Armurier', 'Complète l’Arsenal.', grp('arsenal').n, grp('arsenal').list.length),
+        badge('ovni', 'Chasseur de secrets', 'Trouve le Skunk Ape et l’OVNI.', Number(isFound('skunk-ape', done)) + Number(isFound('ovni', done)), 2),
+        badge('carnet', 'Cartographe', 'Pose 5 repères personnels.', getPins().length, 5)
       ];
       const nBadges = badges.filter((b) => b.ok).length;
       const ach = (b) => `<li class="ach${b.ok ? ' is-ok' : ''}">
-            <span class="ach__icon" aria-hidden="true">${b.icone}</span>
+            <span class="ach__icon" aria-hidden="true">${sketchIcon(b.icone)}</span>
             <span class="ach__body">
               <span class="ach__name">${esc(b.nom)}</span>
               <span class="ach__text">${esc(b.texte)}</span>
@@ -86,8 +87,8 @@ export async function progressionView() {
 
         <section aria-labelledby="prog-coll" class="stack-md">
           <h2 id="prog-coll">Par collection</h2>
-          <ul class="prog-groups" role="list" data-stagger>${groups.map(({ g, list, n }) => `<li class="card prog-group" style="--c:${g.couleur}">
-            <a href="/collections?c=${g.id}" class="prog-group__link"><span aria-hidden="true">${g.icone}</span> ${esc(g.nom)}</a>
+          <ul class="prog-groups" role="list" data-stagger>${groups.map(({ g, list, n }) => `<li class="card prog-group" style="--c:${g.theme[0]};--g1:${g.theme[0]};--g2:${g.theme[1]}"><span class="prog-group__art" aria-hidden="true">${bannerArt(g.id)}</span>
+            <a href="/collections?c=${g.id}" class="prog-group__link">${esc(g.nom)}</a>
             ${progressBar(n, list.length, g.nom)}
             ${n === list.length ? '<p class="small prog-group__done">Collection complète ✓</p>' : `<p class="small muted">Plus que ${list.length - n}</p>`}
           </li>`).join('')}</ul>

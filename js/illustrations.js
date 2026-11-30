@@ -261,7 +261,46 @@ const S = {
     <path class="thin" d="M78 92h8M79 80h7M80 68h7M82 56h7"/>
     <path class="wash" d="M90 42c-14-10-32-10-46 2 16-6 30-4 44 2zM92 40c6-14 22-20 38-14-14 2-26 8-34 18z"/>
     <path class="ink" d="M90 42c-14-10-32-10-46 2 16-6 30-4 44 2M90 42c-2-14-14-24-32-24 16 4 26 12 30 24M92 40c6-14 22-20 38-14-14 2-26 8-34 18M92 42c16-2 30 6 36 18-12-8-24-12-34-14"/>
-    <path class="ink" d="M20 104c20-6 40-8 60-6s40 6 60 4"/>`
+    <path class="ink" d="M20 104c20-6 40-8 60-6s40 6 60 4"/>`,
+  trophee: `
+    <path class="wash" d="M60 26h40v18c0 14-8 22-20 22s-20-8-20-22z"/>
+    <path class="ink" d="M56 22h48v22c0 16-10 26-24 26S56 60 56 44z"/>
+    <path class="ink" d="M56 28H42c0 14 6 20 16 20M104 28h14c0 14-6 20-16 20"/>
+    <path class="ink" d="M74 70v10h12V70M62 80h36v8H62zM54 88h52v12H54z"/>
+    <path class="ink" d="M80 32l3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/>
+    <path class="thin" d="M62 92l6 6M72 92l6 6M82 92l6 6M92 92l6 6M128 24l4-4M132 32h6M30 24l-4-4"/>`,
+  boussole: `
+    <path class="wash" d="M52 58a28 28 0 1 0 56 0 28 28 0 1 0-56 0"/>
+    <circle class="ink" cx="80" cy="58" r="36"/><circle class="ink" cx="80" cy="58" r="29"/>
+    <path class="dot" d="M80 32l7 26H73z"/><path class="ink" d="M80 84l7-26H73z"/>
+    <circle class="ink" cx="80" cy="58" r="3"/>
+    <path class="ink" d="M80 14v6M76 10l8 0M80 96v4M116 58h4M40 58h4"/>
+    <path class="thin" d="M100 36l3-3M57 81l3-3M100 80l3 3M57 35l3 3"/>`,
+  loupe: `
+    <path class="wash" d="M50 52a22 22 0 1 0 44 0 22 22 0 1 0-44 0"/>
+    <circle class="ink" cx="72" cy="52" r="26"/><circle class="ink" cx="72" cy="52" r="20"/>
+    <path class="ink" d="M90 72l24 24c3 3 8-2 5-5L95 67"/>
+    <path class="thin" d="M60 40c4-4 10-6 14-5M58 48c2-4 5-6 8-7"/>
+    <path class="thin" d="M112 96l6-6M116 100l6-6"/>`,
+  carnet: `
+    <path class="wash" d="M50 22h58v76H50z"/>
+    <path class="ink" d="M46 18h64v84H46z"/>
+    <path class="ink" d="M42 28h8M42 40h8M42 52h8M42 64h8M42 76h8M42 88h8"/>
+    <path class="thin" d="M60 34h38M60 44h38M60 54h30M60 64h38M60 74h24"/>
+    <path class="ink" d="M120 30l10 4-30 66-8 4 0-9z"/><path class="thin" d="M100 96l8 3"/>`,
+  repere: `
+    <path class="wash" d="M80 92c-10-16-22-28-22-42a22 22 0 1 1 44 0c0 14-12 26-22 42z"/>
+    <path class="ink" d="M80 96c-12-18-26-30-26-46a26 26 0 1 1 52 0c0 16-14 28-26 46z"/>
+    <circle class="ink" cx="80" cy="50" r="9"/>
+    <path class="ink" d="M52 100c6-4 16-6 28-6s22 2 28 6"/>
+    <path class="thin" d="M62 30l4 4M58 40l4 3"/>`,
+  cartepliee: `
+    <path class="wash" d="M62 22l36 8v70l-36-8z"/>
+    <path class="ink" d="M26 30l36-8 36 8 36-8v70l-36 8-36-8-36 8z"/>
+    <path class="ink" d="M62 22v70M98 30v70"/>
+    <path class="thin" d="M36 80c8-10 14-4 22-12s16-20 26-14 14 10 22 2 12-18 20-20" stroke-dasharray="3 4"/>
+    <path class="ink" d="M118 34l8 8M126 34l-8 8"/>
+    <circle class="ink" cx="38" cy="82" r="3"/>`
 };
 
 // Mot-clé (identifiant de la fiche) → dessin. Le premier qui correspond l'emporte.
@@ -335,4 +374,23 @@ export function illustration(item, { label = '' } = {}) {
 export function bannerArt(groupId) {
   const key = { garage: 'voiture', faune: 'reptile', arsenal: 'arme', decouvertes: 'ovni', braquages: 'coffrefort', dressing: 'montre' }[groupId] || 'palmier';
   return sketch(key, 'il--banner', '');
+}
+
+/** Petit croquis seul (icônes de badges, tuiles…). */
+export function sketchIcon(key, cls = 'il--icon') {
+  return sketch(key, cls, '');
+}
+
+const SECTION_ART = { atlas: 'cartepliee', collections: 'carte', progression: 'trophee', decouvertes: 'loupe', profil: 'carnet' };
+const PATH_ART = [['/recherche', 'loupe'], ['/encyclopedie', 'livre'], ['/actualites', 'affiche'], ['/a-propos', 'boussole'], ['/confidentialite', 'carnet']];
+/** Croquis d'en-tête d'une page, selon l'adresse et l'onglet. */
+export function sectionArt(path, nav) {
+  const hit = PATH_ART.find(([p]) => path.startsWith(p));
+  return sketch(hit ? hit[1] : SECTION_ART[nav] || 'boussole', 'il--banner', '');
+}
+
+const CAT_ART = { personnages: 'masque', lieux: 'palmier', vehicules: 'voiture', armes: 'arme', activites: 'manette', missions: 'cartepliee', guides: 'livre' };
+/** Croquis d'une catégorie de l'encyclopédie. */
+export function catArt(catId) {
+  return sketch(CAT_ART[catId] || 'livre', 'il--icon', '');
 }

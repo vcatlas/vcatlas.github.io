@@ -8,6 +8,14 @@ import {
   isFavorite, isDone, getPins, getDone, addPin, updatePin, removePin, getPinPhoto, setPinPhoto, deletePinPhoto, shrinkImage
 } from '../store.js';
 
+import { illustration } from '../illustrations.js';
+import { GROUPS } from '../collections-data.js';
+
+const themeOf = (it) => {
+  const g = GROUPS.find((x) => (x.cats || []).includes(it.categorie)) || GROUPS[0];
+  return `--g1:${g.theme[0]};--g2:${g.theme[1]}`;
+};
+
 // Position et filtres de la carte gardés pendant la session (retour depuis une fiche).
 const VIEW_KEY = 'vcc:carte:vue';
 const readView = () => { try { return JSON.parse(sessionStorage.getItem(VIEW_KEY)) || null; } catch { return null; } };
@@ -520,7 +528,7 @@ export async function mapView({ query }) {
         </div>
         ${photoLieu
           ? `<figure class="rep__photo"><img src="${esc(photoLieu.photo)}" alt="Vue en jeu du lieu : ${esc(photoLieu.lieuGtadb || '')}" loading="lazy" decoding="async"><figcaption>Lieu : ${esc((photoLieu.lieuGtadb || '').split(',')[0])} · photo gtadb.org, CC BY 4.0</figcaption></figure>`
-          : `<div class="rep__nophoto" style="--c:${esc(cat.couleur || '#555')}"><span aria-hidden="true">${esc(cat.icone || cat.symbole || '?')}</span><small>Pas encore de photo libre de droits</small></div>`}
+          : `<div class="rep__nophoto rep__sketch" style="${themeOf(it)}">${illustration(it)}<small>Croquis VC Atlas · aucune capture pour l’instant</small></div>`}
         <h2 class="map-detail__title" tabindex="-1">${esc(it.titre)}</h2>
         ${it.sousTitre ? `<p class="rep__sub">${esc(it.sousTitre)}</p>` : ''}
         <p class="rep__badges">${it.rarete ? `<span class="rep__rarete" style="--c:${esc(cat.couleur || '#555')}">${esc(it.rarete)}</span> ` : ''}${statusBadge(it.statut)} ${spoilerBadge(it.spoiler)}</p>

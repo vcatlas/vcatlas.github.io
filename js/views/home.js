@@ -2,6 +2,7 @@ import { getAllEntries, getNews, getHome, getMapData, getCommunityPlaces, getRep
 import { esc, statusBadge, entryUrl, timeTag, entryCard, progressBar, TRACKED } from '../ui.js';
 import { getRecent, getDone, getFavorites, getPins } from '../store.js';
 import { adSlot } from '../ads.js';
+import { sketchIcon, catArt } from '../illustrations.js';
 
 export async function homeView() {
   const [{ cats, all, byRef }, news, home, map] = await Promise.all([getAllEntries(), getNews(), getHome(), getMapData()]);
@@ -41,7 +42,7 @@ export async function homeView() {
     .map((c) => {
       const n = all.filter((e) => e.categorie === c.id && !e.exemple).length;
       return `<li><a class="cat-tile" href="/encyclopedie/${esc(c.id)}">
-        <span class="cat-tile__icon" aria-hidden="true">${esc(c.icone)}</span>
+        <span class="cat-tile__icon cat-tile__icon--art" aria-hidden="true">${catArt(c.id)}</span>
         <span class="cat-tile__name">${esc(c.nom)}</span>
         <span class="cat-tile__count">${n ? `${n} fiche${n > 1 ? 's' : ''}` : 'En cours de rédaction'}</span>
       </a></li>`;
@@ -126,10 +127,10 @@ export async function homeView() {
     <section aria-labelledby="acces-titre" class="quick-access">
       <h2 id="acces-titre" class="quick-access__title">Accès rapide</h2>
       <ul class="quick-grid" role="list" data-stagger>
-        <li><a class="quick-card" href="/collections?c=garage"><span class="quick-card__kicker">Véhicules</span><span class="quick-card__name">Garage</span><span class="quick-card__n">${repCount(['vehicules-rares'])} fiches</span></a></li>
-        <li><a class="quick-card" href="/collections?c=faune"><span class="quick-card__kicker">Animaux</span><span class="quick-card__name">Faune</span><span class="quick-card__n">${repCount(['animaux'])} fiches</span></a></li>
-        <li><a class="quick-card" href="/decouvertes"><span class="quick-card__kicker">Secrets</span><span class="quick-card__name">Découvertes</span><span class="quick-card__n">${repCount(['quetes', 'collections'])} fiches</span></a></li>
-        <li><a class="quick-card" href="/progression"><span class="quick-card__kicker">À cocher</span><span class="quick-card__name">Progression</span><span class="quick-card__n">${repTotal} éléments</span></a></li>
+        <li><a class="quick-card" href="/collections?c=garage" style="--g1:#ff6a3d;--g2:#d6246e"><span class="quick-card__art" aria-hidden="true">${sketchIcon('voiture')}</span><span class="quick-card__kicker">Véhicules</span><span class="quick-card__name">Garage</span><span class="quick-card__n">${repCount(['vehicules-rares'])} fiches</span></a></li>
+        <li><a class="quick-card" href="/collections?c=faune" style="--g1:#22c58b;--g2:#0e7c86"><span class="quick-card__art" aria-hidden="true">${sketchIcon('reptile')}</span><span class="quick-card__kicker">Animaux</span><span class="quick-card__name">Faune</span><span class="quick-card__n">${repCount(['animaux'])} fiches</span></a></li>
+        <li><a class="quick-card" href="/decouvertes" style="--g1:#9b5cff;--g2:#3b2ab8"><span class="quick-card__art" aria-hidden="true">${sketchIcon('ovni')}</span><span class="quick-card__kicker">Secrets</span><span class="quick-card__name">Découvertes</span><span class="quick-card__n">${repCount(['quetes', 'collections'])} fiches</span></a></li>
+        <li><a class="quick-card" href="/progression" style="--g1:#f5b43a;--g2:#d9581f"><span class="quick-card__art" aria-hidden="true">${sketchIcon('trophee')}</span><span class="quick-card__kicker">À cocher</span><span class="quick-card__name">Progression</span><span class="quick-card__n">${repTotal} éléments</span></a></li>
       </ul>
     </section>
     <div data-resume></div>
@@ -165,7 +166,7 @@ export async function homeView() {
       </div>
       <ul class="cat-grid" role="list">
         <li><a class="cat-tile cat-tile--map" href="/carte">
-          <span class="cat-tile__icon" aria-hidden="true">🗺️</span>
+          <span class="cat-tile__icon cat-tile__icon--art" aria-hidden="true">${sketchIcon('cartepliee')}</span>
           <span class="cat-tile__name">Carte interactive</span>
           <span class="cat-tile__count">${fmt(nLieux)} lieux · tes repères</span>
         </a></li>
