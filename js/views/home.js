@@ -14,8 +14,14 @@ export async function homeView() {
   const groups = GROUPS.map((g) => ({ g, list: itemsOfGroup(g, items) })).filter((x) => x.list.length);
 
   const html = `<div class="container feed">
-    <h1 class="visually-hidden">VC Atlas, ton compagnon pour explorer Leonida</h1>
-    <div class="feed-top" data-feed-top></div>
+    <section class="cityhero" aria-label="Leonida la nuit">
+      <div class="cityhero__img" aria-hidden="true"></div>
+      <div class="cityhero__txt">
+        <p class="cityhero__kick">Ce soir à Leonida</p>
+        <h1 class="cityhero__title">Qu'est-ce que tu chasses&nbsp;?</h1>
+        <div class="feed-top" data-feed-top></div>
+      </div>
+    </section>
     <nav class="stories" aria-label="Tes collections"><ul role="list" data-stories></ul></nav>
     <section class="feed-list" aria-labelledby="feed-titre">
       <h2 id="feed-titre" class="feed-list__title">Tes prochaines cibles</h2>
@@ -41,7 +47,7 @@ export async function homeView() {
       root.querySelector('[data-stories]').innerHTML = groups.map(({ g, list }) => {
         const n = list.filter((i) => isFound(i.id, done)).length;
         const pct = Math.round((n / list.length) * 100);
-        return `<li><a class="story${n === list.length ? ' is-complete' : ''}" href="/collections?c=${g.id}" style="--g1:${g.theme[0]};--g2:${g.theme[1]};--p:${pct}">
+        return `<li><a data-tilt="10" class="story${n === list.length ? ' is-complete' : ''}" href="/collections?c=${g.id}" style="--g1:${g.theme[0]};--g2:${g.theme[1]};--p:${pct}">
           <span class="story__ring" aria-hidden="true"><span class="story__face">${bannerArt(g.id)}</span></span>
           <span class="story__name">${esc(g.nom)}</span>
           <span class="story__n">${n}/${list.length}</span>
@@ -54,7 +60,7 @@ export async function homeView() {
         if (!it) return '';
         picked.set(g.id, it.id);
         const where = (it.lieux || []).find((l) => l.zone)?.zone || '';
-        return `<article class="post" style="--g1:${g.theme[0]};--g2:${g.theme[1]}">
+        return `<article class="post" data-tilt="5" style="--g1:${g.theme[0]};--g2:${g.theme[1]}${g.cover ? `;--cover:url(${g.cover})` : ''}">
           <header class="post__head">
             <span class="post__avatar" aria-hidden="true">${bannerArt(g.id)}</span>
             <span><strong>${esc(g.nom)}</strong>${where ? `<small>${esc(where)}</small>` : ''}</span>

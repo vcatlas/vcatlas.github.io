@@ -4,7 +4,7 @@
 const DRESSING = ['montres-de-luxe', 'panneaux-peewees'];
 
 export const GROUPS = [
-  { id: 'garage', theme: ['#ff3ea5', '#ff8a3d'], nom: 'Garage', icone: '🏎️', couleur: '#e11d48', texte: 'Voitures rares, commandes de Randy, restaurations de Wyman, bateaux.', cats: ['vehicules-rares'] },
+  { id: 'garage', cover: '/assets/ambiance/garage.jpg', theme: ['#ff3ea5', '#ff8a3d'], nom: 'Garage', icone: '🏎️', couleur: '#e11d48', texte: 'Voitures rares, commandes de Randy, restaurations de Wyman, bateaux.', cats: ['vehicules-rares'] },
   { id: 'faune', theme: ['#19e3d6', '#2fbf71'], nom: 'Faune', icone: '🐾', couleur: '#16a34a', texte: 'Spécimens uniques, variantes et espèces à étudier pour le carnet.', cats: ['animaux'] },
   { id: 'arsenal', theme: ['#ffb347', '#ff5b3d'], nom: 'Arsenal', icone: '🔫', couleur: '#d97706', texte: 'Armes uniques et variantes à récupérer.', cats: ['armes-uniques'] },
   { id: 'decouvertes', theme: ['#9b5cff', '#ff3ea5'], nom: 'Découvertes', icone: '🧩', couleur: '#8b5cf6', texte: 'Collections, secrets, easter eggs et missions annexes.', cats: ['collections', 'quetes'], sauf: DRESSING },

@@ -7,6 +7,7 @@ import { refreshFavButtons, spinner } from './ui.js';
 import { enterView, stamp } from './motion.js';
 import { sectionArt } from './illustrations.js';
 import { initQuickSearch, syncQuickSearch } from './quicksearch.js';
+import { initFx } from './fx.js';
 import { homeView } from './views/home.js';
 import { encyclopediaView, categoryView, entryView } from './views/encyclopedia.js';
 import { mapView } from './views/map.js';
@@ -98,15 +99,16 @@ async function render() {
   clearTimeout(loadingTimer);
   if (id !== renderId) return; // une navigation plus récente a eu lieu
 
-  main.innerHTML = result.html;
+  const swap = () => { main.innerHTML = result.html; };
+  if (!firstRender && document.startViewTransition && !reduceMotion.matches) await document.startViewTransition(swap).updateCallbackDone;
+  else swap();
   main.dataset.section = route ? route.nav || 'atlas' : 'atlas';
+  document.body.dataset.section = main.dataset.section;
+  document.body.dataset.page = path === '/' ? 'accueil' : '';
   main.querySelectorAll('.page-head').forEach((h) => {
     if (!h.querySelector('.page-head__art')) h.insertAdjacentHTML('beforeend', `<div class="page-head__art" aria-hidden="true">${sectionArt(path, main.dataset.section)}</div>`);
   });
   main.removeAttribute('aria-busy');
-  if (!firstRender && !reduceMotion.matches) {
-    main.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 180, easing: 'ease-out' });
-  }
   const title = setMeta(result);
   updateNav(route ? route.nav : '');
   closeMobileNav();
@@ -161,6 +163,7 @@ document.addEventListener('click', (e) => {
 });
 window.addEventListener('popstate', render);
 initQuickSearch(navigate);
+initFx();
 
 // --- Formulaires de recherche ---------------------------------------------
 document.addEventListener('submit', (e) => {

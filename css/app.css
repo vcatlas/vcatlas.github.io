@@ -2184,3 +2184,141 @@ main[data-section="profil"] { --g1: var(--cyan); --g2: #3d7bff; }
 /* Une seule recherche : la barre flottante */
 .site-header .header-search { display: none; }
 body:not(.has-qs) .site-header .header-search { display: flex; }
+
+/* ===================================================================
+   v18 : relief, couleur et mouvement.
+   Fond vivant (aurores aux couleurs de la rubrique), vraies images,
+   cartes qui s'inclinent, profondeur au gyroscope, ouverture animée,
+   transitions entre écrans, ondes au toucher.
+   =================================================================== */
+body { --g1: var(--pink); --g2: var(--violet); --g3: var(--cyan); }
+body[data-section="collections"] { --g1: #ff3ea5; --g2: #ff8a3d; --g3: #19e3d6; }
+body[data-section="progression"] { --g1: #ffb347; --g2: #ff5b3d; --g3: #ff3ea5; }
+body[data-section="decouvertes"] { --g1: #9b5cff; --g2: #ff3ea5; --g3: #19e3d6; }
+body[data-section="profil"] { --g1: #19e3d6; --g2: #3d7bff; --g3: #9b5cff; }
+
+/* Fond : trois halos de couleur qui dérivent lentement */
+body::before {
+  content: ""; position: fixed; inset: -25%; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(40% 35% at 15% 10%, color-mix(in srgb, var(--g1) 55%, transparent), transparent 70%),
+    radial-gradient(45% 40% at 90% 35%, color-mix(in srgb, var(--g2) 45%, transparent), transparent 70%),
+    radial-gradient(50% 40% at 40% 95%, color-mix(in srgb, var(--g3) 35%, transparent), transparent 70%);
+  filter: blur(30px); opacity: .55; transition: background 1s ease;
+}
+:root[data-theme="light"] body::before { opacity: .35; }
+@media (prefers-reduced-motion: no-preference) {
+  body::before { animation: aurora 26s ease-in-out infinite alternate; }
+}
+@keyframes aurora {
+  0% { transform: translate3d(0, 0, 0) rotate(0deg) scale(1); }
+  50% { transform: translate3d(4%, -3%, 0) rotate(8deg) scale(1.08); }
+  100% { transform: translate3d(-4%, 3%, 0) rotate(-6deg) scale(1.02); }
+}
+.card, .cat-tile, .coll-card, .ach, .prog-group, .coll-feature, .post, .feed-news, .map-detail__inner {
+  background: color-mix(in srgb, var(--surface) 82%, transparent);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+}
+
+/* ---- Accueil : la ville la nuit, en grand ---- */
+.cityhero {
+  position: relative; margin: -14px calc(50% - 50vw) 0; min-height: min(62vh, 520px);
+  display: flex; align-items: flex-end; overflow: hidden; isolation: isolate;
+}
+.cityhero__img {
+  position: absolute; inset: -8% -6% -2%; z-index: -2;
+  background: url("/assets/ambiance/ville-nuit.jpg") center 40% / cover no-repeat;
+  transform: translate3d(calc(var(--gx, 0) * -14px), calc(var(--sy, 0) * .35px + var(--gy, 0) * -10px), 0) scale(1.08);
+  will-change: transform;
+}
+.cityhero::after {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background: linear-gradient(180deg, rgb(13 8 32 / 10%) 0%, rgb(13 8 32 / 0%) 35%, rgb(13 8 32 / 80%) 78%, var(--bg) 100%);
+}
+.cityhero__txt { width: min(620px, 100%); margin: 0 auto; padding: 0 16px 64px; }
+.cityhero__kick { margin: 0 0 6px; font-weight: 700; color: #ffd1ea; text-shadow: 0 1px 8px rgb(0 0 0 / 60%); }
+.cityhero__title {
+  margin: 0 0 14px; color: #fff; font: 800 clamp(2rem, 1.4rem + 4vw, 3.4rem)/1.02 var(--font-fun); letter-spacing: -.02em;
+  text-shadow: 0 2px 20px rgb(0 0 0 / 55%), 0 0 30px color-mix(in srgb, var(--pink) 55%, transparent);
+}
+.cityhero .feed-top { background: rgb(13 8 32 / 55%); backdrop-filter: blur(10px); border: 1px solid rgb(255 255 255 / 14%); border-radius: 999px; padding: 6px 6px 6px 16px; }
+.cityhero .feed-top__count { color: #e9dcff; }
+.cityhero .feed-top__count strong { color: #fff; }
+.cityhero .feed-top__map { background: var(--cyan); color: #06201f; border-radius: 999px; padding: 10px 16px; box-shadow: 0 0 18px color-mix(in srgb, var(--cyan) 60%, transparent); }
+body[data-page="accueil"] .stories { position: relative; z-index: 2; margin-top: -46px; }
+@media (prefers-reduced-motion: no-preference) {
+  .cityhero__title { animation: hero-in .9s cubic-bezier(.2,.8,.2,1) .15s backwards; }
+  .cityhero__kick { animation: hero-in .9s cubic-bezier(.2,.8,.2,1) .05s backwards; }
+  .cityhero .feed-top { animation: hero-in .9s cubic-bezier(.2,.8,.2,1) .3s backwards; }
+}
+@keyframes hero-in { from { opacity: 0; transform: translateY(24px); } }
+
+/* ---- Relief : les cartes s'inclinent, un reflet suit le doigt ---- */
+[data-tilt] {
+  transform: perspective(800px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transition: transform .45s cubic-bezier(.2,.8,.2,1), box-shadow .3s ease, border-color .3s ease;
+  transform-style: preserve-3d; position: relative;
+}
+[data-tilt].is-tilting { transition: transform .08s linear, box-shadow .3s ease; }
+[data-tilt]::after {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .3s ease;
+  background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), rgb(255 255 255 / 22%), transparent 45%);
+}
+[data-tilt].is-tilting::after { opacity: 1; }
+.story[data-tilt]::after { inset: 0 2px auto; height: 72px; border-radius: 50%; }
+.post, .coll-card { box-shadow: 0 18px 40px -18px color-mix(in srgb, var(--g1) 55%, transparent), 0 2px 0 rgb(255 255 255 / 4%) inset; }
+.post.is-tilting, .coll-card.is-tilting { box-shadow: 0 26px 50px -16px color-mix(in srgb, var(--g1) 70%, transparent); }
+
+/* Publications : image réelle derrière le croquis quand on en a une */
+.post__pic { position: relative; overflow: hidden; }
+.post[style*="--cover"] .post__pic { background: var(--cover) center / cover no-repeat; }
+.post[style*="--cover"] .post__pic::before {
+  content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgb(13 8 32 / 45%), rgb(13 8 32 / 70%));
+}
+.post[style*="--cover"] .post__pic .il { position: relative; }
+.post__pic { transform: translateZ(0); }
+.post__pic .il, .post__pic { transition: transform .6s cubic-bezier(.2,.8,.2,1); }
+.post.is-tilting .post__pic { background-position: calc(50% + var(--ry, 0deg) * 2) calc(50% + var(--rx, 0deg) * 2); }
+
+/* Collections : bandeau avec l'image de la collection quand elle existe */
+.coll-page[style*="--cover"] .coll-banner {
+  background: linear-gradient(180deg, rgb(13 8 32 / 30%), rgb(13 8 32 / 55%) 55%, var(--bg)), var(--cover) center 60% / cover no-repeat;
+}
+.coll-page[style*="--cover"] .coll-banner__art { opacity: 0; }
+
+/* Ondes lumineuses au toucher */
+.fx-ripple {
+  position: absolute; border-radius: 50%; pointer-events: none; z-index: 0;
+  background: radial-gradient(circle, rgb(255 255 255 / 35%) 0%, rgb(255 255 255 / 0%) 60%);
+  transform: scale(0); animation: ripple .6s ease-out forwards;
+}
+@keyframes ripple { to { transform: scale(1); opacity: 0; } }
+
+/* Écran d'ouverture : la ville, puis le logo néon qui s'allume */
+.fx-splash { position: fixed; inset: 0; z-index: 9999; display: grid; place-content: center; text-align: center; background: var(--night); transition: opacity .6s ease, transform .6s ease; }
+.fx-splash.is-out { opacity: 0; transform: scale(1.06); pointer-events: none; }
+.fx-splash__city { position: absolute; inset: 0; background: url("/assets/ambiance/ville-nuit.jpg") center / cover; opacity: .55; animation: splash-zoom 2.4s ease-out forwards; }
+.fx-splash::after { content: ""; position: absolute; inset: 0; background: radial-gradient(60% 50% at 50% 50%, transparent, rgb(13 8 32 / 85%)); }
+.fx-splash__logo, .fx-splash__sub { position: relative; z-index: 1; margin: 0; }
+.fx-splash__logo {
+  font: 800 clamp(2.6rem, 10vw, 4.4rem)/1 var(--font-fun); color: #fff; letter-spacing: -.03em;
+  text-shadow: 0 0 8px var(--pink), 0 0 26px var(--pink), 0 0 60px var(--pink);
+  animation: neon-on 1.3s steps(1, end) .2s backwards;
+}
+.fx-splash__sub { margin-top: 10px; color: #ffd1ea; font-weight: 700; letter-spacing: .02em; animation: hero-in .8s ease .9s backwards; }
+@keyframes splash-zoom { from { transform: scale(1.15); } to { transform: scale(1); } }
+
+/* Transitions entre écrans */
+::view-transition-old(root) { animation: vt-out .22s ease-in both; }
+::view-transition-new(root) { animation: vt-in .32s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes vt-out { to { opacity: 0; transform: scale(.985); filter: blur(3px); } }
+@keyframes vt-in { from { opacity: 0; transform: translateY(14px) scale(1.01); } }
+
+/* Anneaux de progression : un halo qui respire quand la collection avance */
+.story__ring { box-shadow: 0 0 calc(var(--p) * .25px) color-mix(in srgb, var(--g1) 70%, transparent); }
+
+@media (prefers-reduced-motion: reduce) {
+  .cityhero__img { transform: scale(1.04); }
+  [data-tilt] { transform: none !important; }
+  .fx-splash { display: none; }
+}

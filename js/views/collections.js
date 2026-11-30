@@ -9,7 +9,7 @@ import { illustration, bannerArt } from '../illustrations.js';
 
 const VUE_KEY = 'vcc:coll:vue';
 const readVue = () => { try { return localStorage.getItem(VUE_KEY) === 'liste' ? 'liste' : 'cartes'; } catch { return 'cartes'; } };
-const themeStyle = (g) => `--g1:${g.theme[0]};--g2:${g.theme[1]};--c:${g.theme[0]}`;
+const themeStyle = (g) => `--g1:${g.theme[0]};--g2:${g.theme[1]};--c:${g.theme[0]}${g.cover ? `;--cover:url(${g.cover})` : ''}`;
 
 /** Vignette : la capture si elle existe, sinon l'illustration VC Atlas. */
 function visual(it) {
@@ -76,7 +76,7 @@ export async function collectionsView({ query }) {
 
     function card(it, done, i) {
       const found = isFound(it.id, done);
-      return `<li class="coll-card${found ? ' is-found' : ''}">
+      return `<li class="coll-card${found ? ' is-found' : ''}" data-tilt="8">
         <a class="coll-card__link" href="/carte?lieu=${encodeURIComponent(it.id)}">
           <span class="coll-card__art" aria-hidden="true">
             ${visual(it)}
