@@ -2,7 +2,7 @@
 import { SITE } from './config.js';
 import { setMeta } from './seo.js';
 import { fillAds } from './ads.js';
-import { getFavorites, toggleFavorite, toggleDone } from './store.js';
+import { getFavorites, toggleFavorite, toggleDone, setFound, isFound } from './store.js';
 import { refreshFavButtons, spinner } from './ui.js';
 import { enterView, stamp } from './motion.js';
 import { sectionArt } from './illustrations.js';
@@ -180,6 +180,20 @@ document.addEventListener('click', (e) => {
   buzz();
   const nom = btn.dataset.favName || 'Élément';
   announcer.textContent = added ? `${nom} ajouté aux favoris` : `${nom} retiré des favoris`;
+});
+// --- Trouvé / Pas trouvé (répertoire) --------------------------------------
+document.addEventListener('click', (e) => {
+  const btn = e.target.closest('[data-found], [data-found-toggle]');
+  if (!btn) return;
+  e.preventDefault();
+  const id = btn.dataset.found || btn.dataset.foundToggle;
+  const want = btn.dataset.found ? btn.dataset.foundVal === '1' : !isFound(id);
+  if (want === isFound(id) && btn.dataset.found) return; // déjà dans cet état : rien ne change
+  setFound(id, want);
+  stamp(btn, want);
+  buzz(want ? [10, 40, 18] : 8);
+  const nom = btn.dataset.foundName || 'Élément';
+  announcer.textContent = want ? `${nom} marqué comme trouvé` : `${nom} marqué comme pas trouvé`;
 });
 // --- Progression (« fait ») -------------------------------------------------
 document.addEventListener('click', (e) => {

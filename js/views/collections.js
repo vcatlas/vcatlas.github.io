@@ -1,7 +1,7 @@
 // Collections : une page par famille (Garage, Faune, Arsenal…), chacune avec sa couleur,
 // son bandeau illustré, une « prochaine cible » mise en avant, puis la grille de cartes.
 import { getRepertoire } from '../data.js';
-import { esc, normalize, statusBadge, spoilerBadge, doneButton, favButton, emptyState, debounce } from '../ui.js';
+import { esc, normalize, statusBadge, spoilerBadge, foundControl, favButton, emptyState, debounce } from '../ui.js';
 import { getDone, isFound, isFavorite } from '../store.js';
 import { GROUPS, itemsOfGroup } from '../collections-data.js';
 import { staggerIn, fillBars } from '../motion.js';
@@ -90,7 +90,7 @@ export async function collectionsView({ query }) {
             <span class="coll-card__where">${where(it)}</span>
           </span>
         </a>
-        <span class="coll-card__btns">${doneButton(`rep:${it.id}`, it.titre, { compact: true, on: 'Trouvé', off: 'Marquer comme trouvé' })}${favButton(`rep:${it.id}`, it.titre, { compact: true })}</span>
+        <span class="coll-card__btns">${foundControl(it.id, it.titre, { compact: true })}${favButton(`rep:${it.id}`, it.titre, { compact: true })}</span>
       </li>`;
     }
 
@@ -107,7 +107,7 @@ export async function collectionsView({ query }) {
           <h3 id="feat-titre" class="coll-feature__title">${esc(it.titre)}</h3>
           ${it.sousTitre ? `<p class="coll-feature__sub">${esc(it.sousTitre)}</p>` : ''}
           <p class="coll-feature__meta">${statusBadge(it.statut)}${spoilerBadge(it.spoiler)} <span>${where(it)}</span></p>
-          <p class="coll-feature__actions"><a class="btn btn--theme" href="/carte?lieu=${encodeURIComponent(it.id)}">Voir sur la carte</a> ${doneButton(`rep:${it.id}`, it.titre, { on: 'Trouvé', off: 'Je l’ai trouvé' })}</p>
+          <p class="coll-feature__actions"><a class="btn btn--theme" href="/carte?lieu=${encodeURIComponent(it.id)}">Voir sur la carte</a> ${foundControl(it.id, it.titre)}</p>
         </div>
       </section>`;
     }

@@ -1,5 +1,5 @@
 // Petites briques d'interface partagées (HTML sous forme de chaînes échappées).
-import { isFavorite, isDone } from './store.js';
+import { isFavorite, isDone, isFound } from './store.js';
 
 /** Catégories dont on peut suivre la progression. */
 export const TRACKED = ['activites', 'missions'];
@@ -11,6 +11,23 @@ export function doneButton(key, nom, { compact = false, on: labelOn = 'Fait', of
     <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.6 2.6L16.5 9"/></svg>
     <span class="${compact ? 'visually-hidden' : 'done-btn__label'}">${on ? esc(labelOn) : esc(labelOff)}</span>
   </button>`;
+}
+
+/**
+ * Statut d'un élément du répertoire. Grand format : deux choix explicites « Trouvé » / « Pas trouvé ».
+ * Format compact : un seul bouton qui bascule, toujours aligné sur l'état réel.
+ */
+export function foundControl(itemId, nom, { compact = false } = {}) {
+  const on = isFound(itemId);
+  if (compact) {
+    return `<button type="button" class="done-btn done-btn--compact" data-found-toggle="${esc(itemId)}" data-found-name="${esc(nom)}" aria-pressed="${on}">
+      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.6 2.6L16.5 9"/></svg>
+      <span class="visually-hidden">${on ? 'Trouvé' : 'Marquer comme trouvé'} : ${esc(nom)}</span></button>`;
+  }
+  return `<div class="found-seg" role="group" aria-label="As-tu trouvé ${esc(nom)} ?">
+    <button type="button" class="found-seg__btn found-seg__btn--yes" data-found="${esc(itemId)}" data-found-val="1" data-found-name="${esc(nom)}" aria-pressed="${on}">✓ Trouvé</button>
+    <button type="button" class="found-seg__btn found-seg__btn--no" data-found="${esc(itemId)}" data-found-val="0" data-found-name="${esc(nom)}" aria-pressed="${!on}">Pas trouvé</button>
+  </div>`;
 }
 
 /** Barre de progression accessible. */
@@ -117,6 +134,15 @@ export function refreshFavButtons(root = document) {
     btn.setAttribute('aria-pressed', String(on));
     const label = btn.querySelector('span');
     if (label) label.textContent = on ? 'Retirer des favoris' : 'Ajouter aux favoris';
+  });
+  root.querySelectorAll('[data-found]').forEach((btn) => {
+    btn.setAttribute('aria-pressed', String(isFound(btn.dataset.found) === (btn.dataset.foundVal === '1')));
+  });
+  root.querySelectorAll('[data-found-toggle]').forEach((btn) => {
+    const on = isFound(btn.dataset.foundToggle);
+    btn.setAttribute('aria-pressed', String(on));
+    const label = btn.querySelector('span');
+    if (label) label.textContent = `${on ? 'Trouvé' : 'Marquer comme trouvé'} : ${btn.dataset.foundName || ''}`;
   });
   root.querySelectorAll('[data-done]').forEach((btn) => {
     const on = isDone(btn.dataset.done);

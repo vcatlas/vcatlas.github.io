@@ -72,6 +72,17 @@ export function isFound(itemId, done = new Set(getDone())) {
   return false;
 }
 
+/**
+ * Fixe l'état « trouvé » d'un élément du répertoire, sans bascule : appuyer deux fois
+ * sur « Trouvé » ne compte qu'une fois. « Pas trouvé » efface aussi les anciennes clés.
+ */
+export function setFound(itemId, on) {
+  const list = getDone().filter((k) => !(k === `rep:${itemId}` || k === `lieu:${itemId}` || k.startsWith(`lieu:${itemId}~`)));
+  if (on) list.push(`rep:${itemId}`);
+  writeRaw('fait', list);
+  return on;
+}
+
 // --- Photos des repères (IndexedDB : trop lourdes pour localStorage) ------------
 let dbPromise = null;
 function photoDb() {

@@ -1,6 +1,6 @@
 import { getAllEntries, getMapData, getRepertoire } from '../data.js';
 import {
-  getFavorites, removeFavorite, getDone, getPins, isStorageAvailable, exportData, importData, clearAll
+  getFavorites, removeFavorite, getDone, getPins, isStorageAvailable, exportData, importData, clearAll, isFound
 } from '../store.js';
 import { esc, breadcrumb, statusBadge, exampleBadge, emptyState, entryUrl, SPOILERS, getSpoilerPref, setSpoilerPref } from '../ui.js';
 import { SITE } from '../config.js';
@@ -81,6 +81,7 @@ export async function favoritesView() {
       const valid = favs.filter(Boolean);
       const missing = getFavorites().filter((k, i) => !favs[i]);
       const done = new Set(getDone());
+      const nFound = [...repById.keys()].filter((id) => isFound(id, done)).length;
       const pins = getPins();
 
       const group = (g, titre) => {
@@ -101,7 +102,7 @@ export async function favoritesView() {
       box.innerHTML = `<div class="carnet-grid">
         <section class="card" aria-labelledby="prog-titre">
           <h2 id="prog-titre">Ma progression</h2>
-          <p class="muted">${done.size} élément${done.size > 1 ? 's' : ''} coché${done.size > 1 ? 's' : ''} comme trouvé ou fait.</p>
+          <p class="muted">${nFound} élément${nFound > 1 ? 's' : ''} trouvé${nFound > 1 ? 's' : ''} sur ${repById.size}.</p>
           <p><a class="btn btn--primary btn--small" href="/progression">Voir ma progression</a></p>
         </section>
         <section class="card" aria-labelledby="pins-titre">

@@ -2,7 +2,7 @@ import { getMapData, getAllEntries, getTiles, getCommunityPlaces, getRepertoire 
 import { createMap } from '../map/map-engine.js';
 import {
   esc, normalize, statusBadge, exampleBadge, favButton, doneButton, progressBar, entryUrl, debounce, refreshFavButtons,
-  formatDate, spoilerBadge, spoilerWrap
+  formatDate, spoilerBadge, spoilerWrap, foundControl
 } from '../ui.js';
 import {
   isFavorite, isDone, getPins, getDone, addPin, updatePin, removePin, getPinPhoto, setPinPhoto, deletePinPhoto, shrinkImage
@@ -15,6 +15,11 @@ const themeOf = (it) => {
   const g = GROUPS.find((x) => (x.cats || []).includes(it.categorie)) || GROUPS[0];
   return `--g1:${g.theme[0]};--g2:${g.theme[1]}`;
 };
+
+// Étapes cochées dans « Comment l'obtenir » (le temps de la session).
+const STEPS_KEY = (id) => `vcc:etapes:${id}`;
+const readSteps = (id) => { try { return JSON.parse(sessionStorage.getItem(STEPS_KEY(id)) || '[]'); } catch { return []; } };
+const writeSteps = (id, list) => { try { sessionStorage.setItem(STEPS_KEY(id), JSON.stringify(list)); } catch { /* rien */ } };
 
 // Position et filtres de la carte gardés pendant la session (retour depuis une fiche).
 const VIEW_KEY = 'vcc:carte:vue';
@@ -147,6 +152,7 @@ export async function mapView({ query }) {
           </button>
           <p class="map-toolbar__hint small" data-pin-hint hidden>Touche la carte pour placer ton repère, ou <button type="button" class="link-btn" data-pin-center>place-le au centre</button>. <button type="button" class="link-btn" data-pin-cancel>Annuler</button></p>
         </div>
+        <div class="map-focus" data-map-focus hidden></div>
         <div class="map-quick" role="group" aria-label="Filtres rapides : afficher une seule catégorie">
           <button type="button" class="map-quick__btn map-quick__clear" data-quick="" aria-pressed="false" hidden>✕ Effacer</button>
           ${repCats.map((c) => `<button type="button" class="map-quick__btn map-quick__btn--rep" data-quick="${esc(c.id)}" aria-pressed="false"><span class="map-quick__dot" style="--c:${esc(c.couleur)}" aria-hidden="true">${esc(c.symbole)}</span> ${esc(c.nom)} <span class="map-quick__n">${repCount(c.id)}</span></button>`).join('')}
@@ -219,6 +225,10 @@ export async function mapView({ query }) {
     let editing = false;
     let view = null;
     let filtered = [];
+    // Arrivée depuis une recherche ou une collection : on n'affiche que cet élément.
+    let focusItem = initial?.repertoire ? initial.itemId : null;
+    let sheetExpanded = false;
+    const isMobile = () => !window.matchMedia('(min-width: 900px)').matches;
     let listLimit = LIST_STEP;
     const markerEls = new Map();
     const page = root.querySelector(".map-page");
@@ -278,6 +288,10 @@ export async function mapView({ query }) {
     }
 
     function computeFiltered() {
+      if (focusItem) {
+        filtered = allPlaces().filter((m) => m.repertoire && m.itemId === focusItem);
+        return;
+      }
       const f = filters();
       const done = new Set(getDone());
       filtered = allPlaces().filter(
@@ -443,6 +457,7 @@ export async function mapView({ query }) {
     const typeInputs = () => [...form.querySelectorAll('input[name="type"]')];
     const curatedIds = new Set(types.map((t) => t.id));
     function quickApply(v) {
+      focusItem = null;
       for (const i of typeInputs()) {
         i.checked = i.value === 'perso' || (v === 'all' ? !ALL_EXCEPT.has(i.value) && !repCats.some((c) => c.id === i.value) : v === 'vc' ? curatedIds.has(i.value) : i.value === v);
       }
@@ -459,7 +474,12 @@ export async function mapView({ query }) {
       if (clear) clear.hidden = !on.length;
       root.querySelector('[data-map-empty]').hidden = on.length > 0 || Boolean(selected);
     }
-    root.querySelector('[data-map-empty]').addEventListener('click', (e) => {
+    root.querySelector('[data-map-focus]').addEventListener('click', (e) => {
+      if (!e.target.closest('[data-focus-off]')) return;
+      focusItem = null;
+      update({ resetList: false });
+    });
+    root.querySelector("[data-map-empty]").addEventListener('click', (e) => {
       const b = e.target.closest('[data-quick]');
       if (b) quickApply(b.dataset.quick);
     });
@@ -470,9 +490,17 @@ export async function mapView({ query }) {
       quickApply(b.getAttribute('aria-pressed') === 'true' ? '' : b.dataset.quick);
     });
 
+    function syncFocus() {
+      const box = root.querySelector('[data-map-focus]');
+      const it = focusItem && repById.get(focusItem);
+      box.hidden = !it;
+      root.querySelector('.map-quick')?.toggleAttribute('hidden', Boolean(it));
+      if (it) box.innerHTML = `<span>Affiché seul : <strong>${esc(it.titre)}</strong></span><button type="button" class="btn btn--ghost btn--small" data-focus-off>Tout afficher</button>`;
+    }
     function update({ resetList = true } = {}) {
       if (resetList) listLimit = LIST_STEP;
       computeFiltered();
+      syncFocus();
       syncQuick();
       redrawAllMarkers();
       renderList();
@@ -519,37 +547,41 @@ export async function mapView({ query }) {
       const here = it.lieux[m.lieuIndex];
       const photoLieu = (here?.photo && here) || it.lieux.find((l) => l.photo);
       const others = repPlaces.filter((p) => p.itemId === it.id);
-      const done = new Set(getDone());
-      const fiche = it.fiche ? byRef.get(it.fiche) : null;
-      return `<div class="map-detail__inner rep">
+      const stepsDone = readSteps(it.id);
+      const howTitle = it.categorie === 'animaux' ? "Comment l'observer" : it.categorie === 'quetes' ? 'Déroulé' : "Comment l'obtenir";
+      const howto = it.methode?.length || it.conseils?.length ? `<section class="howto" aria-label="${howTitle}">
+          <h3 class="howto__title">${howTitle}${it.methode?.length ? ` <span>${it.methode.length} étape${it.methode.length > 1 ? 's' : ''}</span>` : ''}</h3>
+          ${it.methode?.length ? `<ol class="howto__steps">${it.methode.map((txt, i) => `<li class="howto__step${stepsDone.includes(i) ? ' is-done' : ''}">
+              <button type="button" class="howto__check" data-step="${i}" aria-pressed="${stepsDone.includes(i)}"><span class="howto__num" aria-hidden="true">${i + 1}</span><span class="visually-hidden">Étape ${i + 1} faite</span></button>
+              <p class="howto__text">${esc(txt)}</p></li>`).join('')}</ol>
+            <p class="howto__hint">Touche un numéro pour cocher l'étape faite.</p>` : ''}
+          ${it.conseils?.length ? `<div class="howto__tips">${it.conseils.map((txt) => `<p class="howto__tip"><strong>Astuce</strong> ${esc(txt)}</p>`).join('')}</div>` : ''}
+        </section>` : '';
+      return `<div class="map-detail__inner rep" style="${themeOf(it)}">
         <div class="map-detail__head">
           <p class="map-detail__type"><span class="chip__dot" style="--c:${esc(cat.couleur || '#555')}" aria-hidden="true">${esc(cat.symbole || '?')}</span> ${esc(cat.singulier || '')}</p>
           <button type="button" class="icon-btn" data-close aria-label="Fermer la fiche">✕</button>
         </div>
-        ${photoLieu
-          ? `<figure class="rep__photo"><img src="${esc(photoLieu.photo)}" alt="Vue en jeu du lieu : ${esc(photoLieu.lieuGtadb || '')}" loading="lazy" decoding="async"><figcaption>Lieu : ${esc((photoLieu.lieuGtadb || '').split(',')[0])} · photo gtadb.org, CC BY 4.0</figcaption></figure>`
-          : `<div class="rep__nophoto rep__sketch" style="${themeOf(it)}">${illustration(it)}<small>Croquis VC Atlas · aucune capture pour l’instant</small></div>`}
         <h2 class="map-detail__title" tabindex="-1">${esc(it.titre)}</h2>
         ${it.sousTitre ? `<p class="rep__sub">${esc(it.sousTitre)}</p>` : ''}
-        <p class="rep__badges">${it.rarete ? `<span class="rep__rarete" style="--c:${esc(cat.couleur || '#555')}">${esc(it.rarete)}</span> ` : ''}${statusBadge(it.statut)} ${spoilerBadge(it.spoiler)}</p>
-        ${it.verifieLe ? `<p class="small muted rep__verif">Dernière vérification : ${formatDate(it.verifieLe)}</p>` : ''}
-        ${here ? `<p class="rep__here">📍 ${esc(here.note)}${here.approx ? ' <span class="muted">(position approximative)</span>' : ''}</p>` : '<p class="rep__here">📍 Position non relevée par la source : suis les indications ci-dessous.</p>'}
-        ${it.infos?.length ? `<dl class="rep__infos">${it.infos.map((i) => `<div><dt>${esc(i.label)}</dt><dd>${esc(i.valeur)}</dd></div>`).join('')}</dl>` : ''}
-        ${it.securite ? `<p class="rep__secu"><strong>Sécurité :</strong> ${esc(it.securite)}</p>` : ''}
-        ${spoilerWrap(it.spoiler, `${it.methode?.length ? `<h3 class="rep__h">${it.categorie === 'animaux' ? "Comment l'observer" : it.categorie === 'quetes' ? 'Déroulé' : "Comment l'obtenir"}</h3><ol class="rep__steps">${it.methode.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>` : ''}
-        ${it.conseils?.length ? `<ul class="rep__tips">${it.conseils.map((s) => `<li>💡 ${esc(s)}</li>`).join('')}</ul>` : ''}`)}
-        ${others.length > 1 ? `<h3 class="rep__h">Où le trouver (${others.length})</h3><ul class="rep__where" role="list">${others.map((p) => `<li><button type="button" class="nearby__item${p.id === m.id ? ' is-current' : ''}" data-select="${esc(p.id)}"${p.id === m.id ? ' aria-current="true"' : ''}><span class="chip__dot" style="--c:${esc(cat.couleur || '#555')}" aria-hidden="true">${done.has(`lieu:${p.id}`) ? '✓' : esc(cat.symbole || '')}</span><span class="nearby__name">${esc(p.zone || p.titre)}</span></button></li>`).join('')}</ul>` : ''}
-        <div class="map-detail__actions">
-          ${doneButton(`rep:${it.id}`, it.titre, { on: 'Trouvé', off: 'Marquer comme trouvé' })}
-          ${favButton(`rep:${it.id}`, it.titre)}
+        ${here ? `<p class="rep__here">📍 ${esc(here.note)}${here.approx ? ' <span class="muted">(position approximative)</span>' : ''}</p>` : '<p class="rep__here">📍 Position non relevée : suis les indications.</p>'}
+        <div class="rep__primary">${foundControl(it.id, it.titre)}${favButton(`rep:${it.id}`, it.titre, { compact: true })}</div>
+        <button type="button" class="rep__expand" data-expand aria-expanded="false"><span>Voir la fiche</span><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="m6 15 6-6 6 6"/></svg></button>
+        <div class="rep__more">
+          ${photoLieu
+            ? `<figure class="rep__photo"><img src="${esc(photoLieu.photo)}" alt="Vue en jeu du lieu : ${esc(photoLieu.lieuGtadb || '')}" loading="lazy" decoding="async"><figcaption>Lieu : ${esc((photoLieu.lieuGtadb || '').split(',')[0])} · photo gtadb.org, CC BY 4.0</figcaption></figure>`
+            : `<div class="rep__nophoto rep__sketch" style="${themeOf(it)}">${illustration(it)}<small>Croquis VC Atlas · aucune capture pour l’instant</small></div>`}
+          <p class="rep__badges">${it.rarete ? `<span class="rep__rarete" style="--c:${esc(cat.couleur || '#555')}">${esc(it.rarete)}</span> ` : ''}${statusBadge(it.statut)} ${spoilerBadge(it.spoiler)}</p>
+          ${it.infos?.length ? `<dl class="rep__infos">${it.infos.map((i) => `<div><dt>${esc(i.label)}</dt><dd>${esc(i.valeur)}</dd></div>`).join('')}</dl>` : ''}
+          ${it.securite ? `<p class="rep__secu"><strong>Sécurité :</strong> ${esc(it.securite)}</p>` : ''}
+          ${spoilerWrap(it.spoiler, howto)}
+          ${others.length > 1 ? `<h3 class="rep__h">Où le trouver (${others.length})</h3><ul class="rep__where" role="list">${others.map((p) => `<li><button type="button" class="nearby__item${p.id === m.id ? ' is-current' : ''}" data-select="${esc(p.id)}"${p.id === m.id ? ' aria-current="true"' : ''}><span class="chip__dot" style="--c:${esc(cat.couleur || '#555')}" aria-hidden="true">${esc(cat.symbole || '')}</span><span class="nearby__name">${esc(p.zone || p.titre)}</span></button></li>`).join('')}</ul>` : ''}
+          <div class="map-detail__actions map-detail__actions--secondary">
+            <button type="button" class="btn btn--ghost btn--small" data-share>Copier le lien</button>
+          </div>
+          <p class="small muted" data-share-status role="status" aria-live="polite"></p>
+          ${it.verifieLe || it.sources?.length ? `<details class="rep__sources"><summary>Vérifié le ${it.verifieLe ? formatDate(it.verifieLe) : '—'}</summary>${(it.sources || []).map((src) => `<a href="${esc(src.url)}" rel="noopener" target="_blank">${esc(src.titre)}<span class="visually-hidden"> (nouvel onglet)</span></a>`).join(' · ')}</details>` : ''}
         </div>
-        ${others.length > 1 ? `<div class="map-detail__actions map-detail__actions--secondary">${doneButton(`lieu:${m.id}`, `${it.titre} (ce lieu)`, { on: 'Lieu visité', off: 'Marquer ce lieu visité' })}</div>` : ''}
-        <div class="map-detail__actions map-detail__actions--secondary">
-          ${fiche ? `<a class="btn btn--primary btn--small" href="${entryUrl(fiche.ref)}">Fiche complète</a>` : ''}
-          <button type="button" class="btn btn--ghost btn--small" data-share>Copier le lien</button>
-        </div>
-        <p class="small muted" data-share-status role="status" aria-live="polite"></p>
-        ${it.sources?.length ? `<p class="small rep__src">Sources : ${it.sources.map((s) => `<a href="${esc(s.url)}" rel="noopener" target="_blank">${esc(s.titre)}<span class="visually-hidden"> (nouvel onglet)</span></a>`).join(', ')}</p>` : ''}
       </div>`;
     }
 
@@ -559,9 +591,12 @@ export async function mapView({ query }) {
       if (m.repertoire) {
         detail.hidden = false;
         detail.innerHTML = repDetailHtml(m);
+        detail.classList.toggle('is-peek', isMobile() && !sheetExpanded);
+        detail.querySelector('[data-expand]')?.setAttribute('aria-expanded', String(sheetExpanded));
         if (focus) detail.querySelector('.map-detail__title').focus({ preventScroll: false });
         return;
       }
+      detail.classList.remove('is-peek');
       const t = typeById.get(m.type);
       const region = regionById.get(m.region);
       const fiche = m.fiche ? byRef.get(m.fiche) : null;
@@ -635,10 +670,12 @@ export async function mapView({ query }) {
       const m = findPlace(id);
       if (!m) return;
       const overlay = window.matchMedia('(min-width: 900px)').matches;
+      if (focusItem && m.itemId !== focusItem) { focusItem = null; computeFiltered(); syncFocus(); redrawAllMarkers(); }
       selected = m;
+      sheetExpanded = false;
       root.querySelector("[data-map-empty]").hidden = true;
       editing = false;
-      if (fly && Number.isFinite(m.x)) map.centerOn(m.x, m.y, { zoom: m.communautaire ? 12 : 4, offsetX: overlay ? 170 : 0, offsetY: overlay ? 0 : -viewport.clientHeight * 0.25 });
+      if (fly && Number.isFinite(m.x)) map.centerOn(m.x, m.y, { zoom: m.communautaire ? 12 : m.repertoire ? 7 : 4, offsetX: overlay ? 170 : 0, offsetY: overlay || m.repertoire ? 0 : -viewport.clientHeight * 0.25 });
       setUrl(m);
       renderDetail({ focus });
       drawMarkers();
@@ -793,6 +830,25 @@ export async function mapView({ query }) {
     });
     detail.addEventListener('click', async (e) => {
       if (e.target.closest('[data-close]')) return closeDetail();
+      const ex = e.target.closest('[data-expand]');
+      if (ex) {
+        sheetExpanded = !sheetExpanded;
+        detail.classList.toggle('is-peek', isMobile() && !sheetExpanded);
+        ex.setAttribute('aria-expanded', String(sheetExpanded));
+        ex.querySelector('span').textContent = sheetExpanded ? 'Réduire' : 'Voir la fiche';
+        if (sheetExpanded) detail.scrollTop = 0;
+        return;
+      }
+      const step = e.target.closest('[data-step]');
+      if (step && selected?.repertoire) {
+        const i = Number(step.dataset.step);
+        const list = readSteps(selected.itemId);
+        const on = !list.includes(i);
+        writeSteps(selected.itemId, on ? [...list, i] : list.filter((x) => x !== i));
+        step.setAttribute('aria-pressed', String(on));
+        step.closest('.howto__step').classList.toggle('is-done', on);
+        return;
+      }
       const near = e.target.closest('[data-select]');
       if (near) return select(near.dataset.select);
       if (e.target.closest('[data-edit]')) {
@@ -856,9 +912,10 @@ export async function mapView({ query }) {
       })
     );
     form.addEventListener('submit', (e) => e.preventDefault());
-    form.addEventListener('input', debounce(() => update(), 150));
+    form.addEventListener('input', debounce(() => { focusItem = null; update(); }, 150));
     form.addEventListener('change', (e) => {
       if (e.target.name === 'q') return;
+      focusItem = null;
       update();
       if (e.target.name === 'region') {
         const r = regionById.get(e.target.value);
@@ -899,7 +956,15 @@ export async function mapView({ query }) {
     if (saved?.types) for (const i of typeInputs()) i.checked = saved.types.includes(i.value);
     update();
     const r0 = regionById.get(regionParam);
-    if (initial) requestAnimationFrame(() => select(initial.id, { focus: false }));
+    if (initial) requestAnimationFrame(() => {
+      if (isMobile()) {
+        const head = document.querySelector('.site-header');
+        const anchor = focusItem ? root.querySelector('[data-map-focus]') : frame;
+        const top = anchor.getBoundingClientRect().top + window.scrollY - (head ? head.offsetHeight : 0) - 6;
+        window.scrollTo({ top: Math.max(0, top), behavior: 'instant' });
+      }
+      select(initial.id, { focus: false });
+    });
     else if (r0 && Number.isFinite(r0.x)) requestAnimationFrame(() => map.centerOn(r0.x, r0.y, { zoom: 3, animated: false }));
     else if (saved && Number.isFinite(saved.x)) requestAnimationFrame(() => map.setView(saved.x, saved.y, saved.s));
 
