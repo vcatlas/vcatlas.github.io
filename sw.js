@@ -1,7 +1,7 @@
 // Service worker : consultation hors connexion.
 // Stratégie « réseau d'abord » : le contenu est toujours frais en ligne,
 // et la dernière version connue est servie hors connexion.
-const VERSION = 'vcc-v26';
+const VERSION = 'vcc-v27';
 const SHELL = [
   '/',
   '/index.html',
@@ -72,7 +72,7 @@ self.addEventListener('fetch', (event) => {
   if (url.origin !== location.origin) return; // jamais de mise en cache de ressources tierces
 
   event.respondWith(
-    fetch(req)
+    fetch(req, { cache: 'no-cache' })
       .then((res) => {
         if (res.ok && res.type === 'basic') {
           const copy = res.clone();
