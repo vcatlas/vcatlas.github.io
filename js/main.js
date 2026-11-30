@@ -4,6 +4,7 @@ import { setMeta } from './seo.js';
 import { fillAds } from './ads.js';
 import { getFavorites, toggleFavorite, toggleDone } from './store.js';
 import { refreshFavButtons, spinner } from './ui.js';
+import { enterView, stamp } from './motion.js';
 import { homeView } from './views/home.js';
 import { encyclopediaView, categoryView, entryView } from './views/encyclopedia.js';
 import { mapView } from './views/map.js';
@@ -98,7 +99,7 @@ async function render() {
   main.innerHTML = result.html;
   main.removeAttribute('aria-busy');
   if (!firstRender && !reduceMotion.matches) {
-    main.animate([{ opacity: 0, transform: 'translateY(10px)' }, { opacity: 1, transform: 'none' }], { duration: 220, easing: 'cubic-bezier(.2,.7,.3,1)' });
+    main.animate([{ opacity: 0, transform: 'translateY(16px)', filter: 'blur(4px)' }, { opacity: 1, transform: 'none', filter: 'blur(0)' }], { duration: 340, easing: 'cubic-bezier(.2,.8,.2,1)' });
   }
   const title = setMeta(result);
   updateNav(route ? route.nav : '');
@@ -111,6 +112,7 @@ async function render() {
     console.error(err);
   }
   fillAds(main);
+  if (path !== '/carte') enterView(main);
 
   if (!firstRender) {
     if (!location.hash) window.scrollTo(0, 0);
@@ -177,6 +179,7 @@ document.addEventListener('click', (e) => {
   if (!btn) return;
   e.preventDefault();
   const done = toggleDone(btn.dataset.done);
+  stamp(btn, done);
   buzz(done ? [10, 40, 18] : 8);
   const nom = btn.dataset.doneName || 'Élément';
   announcer.textContent = done ? `${nom} marqué comme fait` : `${nom} marqué comme à faire`;

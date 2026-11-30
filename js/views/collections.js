@@ -4,6 +4,10 @@ import { getRepertoire } from '../data.js';
 import { esc, normalize, statusBadge, spoilerBadge, doneButton, favButton, progressBar, emptyState, debounce } from '../ui.js';
 import { getDone, isFound, isFavorite } from '../store.js';
 import { GROUPS, itemsOfGroup } from '../collections-data.js';
+import { staggerIn, fillBars } from '../motion.js';
+
+const VUE_KEY = 'vcc:coll:vue';
+const readVue = () => { try { return localStorage.getItem(VUE_KEY) === 'liste' ? 'liste' : 'cartes'; } catch { return 'cartes'; } };
 
 export async function collectionsView({ query }) {
   const rep = await getRepertoire();
@@ -36,9 +40,13 @@ export async function collectionsView({ query }) {
           <select id="c-etat" name="etat">
             <option value="">Tout</option><option value="trouve">Trouvés</option><option value="reste">À trouver</option><option value="favori">Favoris</option>
           </select></div>
+        <div class="seg" role="group" aria-label="Affichage">
+          <button type="button" class="seg__btn" data-vue="cartes" aria-pressed="false">Cartes</button>
+          <button type="button" class="seg__btn" data-vue="liste" aria-pressed="false">Liste</button>
+        </div>
       </form>
       <p class="results-count" data-coll-count role="status" aria-live="polite"></p>
-      <ul class="coll-grid" role="list" data-coll-grid></ul>
+      <ul class="coll-grid" role="list" data-coll-grid data-stagger></ul>
     </section>
   </div>`;
 
@@ -47,13 +55,17 @@ export async function collectionsView({ query }) {
     const form = root.querySelector('[data-coll-form]');
     const grid = root.querySelector('[data-coll-grid]');
 
-    function card(it, done) {
+    function card(it, done, i) {
       const cat = catById.get(it.categorie) || {};
       const found = isFound(it.id, done);
       const nLieux = (it.lieux || []).filter((l) => l.x != null).length;
       return `<li class="coll-card${found ? ' is-found' : ''}" style="--c:${esc(cat.couleur || group.couleur)}">
         <a class="coll-card__link" href="/carte?lieu=${encodeURIComponent(it.id)}">
-          <span class="coll-card__icon" aria-hidden="true">${found ? '✓' : esc(cat.icone || cat.symbole || '•')}</span>
+          <span class="coll-card__art" aria-hidden="true">
+            <span class="coll-card__no">#${String(i + 1).padStart(3, '0')}</span>
+            <span class="coll-card__icon">${esc(cat.icone || cat.symbole || '•')}</span>
+            <span class="coll-card__stamp">✓ Trouvé</span>
+          </span>
           <span class="coll-card__body">
             <span class="coll-card__title">${esc(it.titre)}</span>
             ${it.sousTitre ? `<span class="coll-card__sub">${esc(it.sousTitre)}</span>` : ''}
@@ -65,7 +77,16 @@ export async function collectionsView({ query }) {
       </li>`;
     }
 
-    function draw() {
+    let vue = readVue();
+    function setVue(v) {
+      vue = v;
+      grid.classList.toggle('coll-grid--liste', v === 'liste');
+      root.querySelectorAll('[data-vue]').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.vue === v)));
+      try { localStorage.setItem(VUE_KEY, v); } catch { /* rien */ }
+    }
+    setVue(vue);
+
+    function draw(animate = false) {
       const done = new Set(getDone());
       const list = itemsOfGroup(group, items);
       const nFound = list.filter((i) => isFound(i.id, done)).length;
@@ -86,10 +107,11 @@ export async function collectionsView({ query }) {
       });
       root.querySelector('[data-coll-count]').textContent = list.length ? `${shown.length} fiche${shown.length > 1 ? 's' : ''} · ${nFound} / ${list.length} trouvée${nFound > 1 ? 's' : ''}` : '';
       grid.innerHTML = shown.length
-        ? shown.map((it) => card(it, done)).join('')
+        ? shown.map((it) => card(it, done, list.indexOf(it))).join('')
         : `<li>${emptyState(list.length
           ? { titre: 'Rien ici', texte: 'Aucune fiche ne correspond à ces filtres. Essaie « Tout » ou un autre mot-clé.' }
           : { titre: 'Bientôt dans ton dressing', texte: 'Aucune tenue n\'est encore listée avec une source fiable. On préfère attendre que d\'inventer.' })}</li>`;
+      if (animate) { staggerIn(root); fillBars(root.querySelector('[data-coll-bar]')); }
     }
 
     root.querySelector('.coll-tabs').addEventListener('click', (e) => {
@@ -99,14 +121,21 @@ export async function collectionsView({ query }) {
       group = GROUPS.find((g) => g.id === a.dataset.group) || GROUPS[0];
       root.querySelectorAll('[data-group]').forEach((x) => (x.dataset.group === group.id ? x.setAttribute('aria-current', 'page') : x.removeAttribute('aria-current')));
       history.replaceState(null, '', `/collections?c=${group.id}`);
-      draw();
+      draw(true);
     });
     form.addEventListener('submit', (e) => e.preventDefault());
-    form.addEventListener('input', debounce(draw, 150));
-    form.addEventListener('change', draw);
-    document.addEventListener('donnees:change', draw);
+    form.addEventListener('click', (e) => {
+      const v = e.target.closest('[data-vue]');
+      if (!v) return;
+      setVue(v.dataset.vue);
+      staggerIn(root);
+    });
+    form.addEventListener('input', debounce(() => draw(), 150));
+    form.addEventListener('change', () => draw(true));
+    const onData = () => draw();
+    document.addEventListener('donnees:change', onData);
     draw();
-    return () => document.removeEventListener('donnees:change', draw);
+    return () => document.removeEventListener('donnees:change', onData);
   }
 
   return {

@@ -4,6 +4,7 @@ import { getRepertoire, getAllEntries, getMapData } from '../data.js';
 import { esc, progressBar, TRACKED } from '../ui.js';
 import { getDone, isFound, getPins, getFavorites } from '../store.js';
 import { GROUPS, itemsOfGroup } from '../collections-data.js';
+import { staggerIn, fillBars } from '../motion.js';
 
 export async function progressionView() {
   const [rep, { cats, all }, map] = await Promise.all([getRepertoire(), getAllEntries(), getMapData()]);
@@ -21,6 +22,15 @@ export async function progressionView() {
 
   function mount(root) {
     const box = root.querySelector('[data-prog]');
+    let achTab = 'encours';
+    box.addEventListener('click', (e) => {
+      const t = e.target.closest('[data-ach]');
+      if (!t || t.dataset.ach === achTab) return;
+      achTab = t.dataset.ach;
+      draw();
+      staggerIn(box.querySelector('.ach-section'));
+      fillBars(box.querySelector('.ach-section'));
+    });
     function draw() {
       const done = new Set(getDone());
       const found = items.filter((i) => isFound(i.id, done));
@@ -40,23 +50,32 @@ export async function progressionView() {
       // Dernières trouvailles : ordre d'ajout dans la liste « fait ».
       const recents = [...done].filter((k) => k.startsWith('rep:')).reverse().map((k) => byId.get(k.slice(4))).filter(Boolean).slice(0, 6);
 
-      const complete = (id) => groups.find((x) => x.g.id === id && x.n === x.list.length);
+      const grp = (id) => groups.find((x) => x.g.id === id) || { n: 0, list: [] };
+      const badge = (icone, nom, texte, cur, max) => ({ icone, nom, texte, cur: Math.min(cur, max), max, ok: max > 0 && cur >= max });
       const badges = [
-        { icone: '🧭', nom: 'Premier pas', texte: 'Trouver un premier élément.', ok: found.length >= 1 },
-        { icone: '🗺️', nom: 'Explorateur', texte: 'Trouver 10 éléments.', ok: found.length >= 10 },
-        { icone: '🏅', nom: 'Collectionneur', texte: 'Trouver 50 éléments.', ok: found.length >= 50 },
-        { icone: '📍', nom: 'Arpenteur', texte: 'Visiter 10 lieux de la carte.', ok: visited >= 10 },
-        { icone: '🏎️', nom: 'Garage complet', texte: 'Tout le Garage.', ok: !!complete('garage') },
-        { icone: '🐾', nom: 'Naturaliste', texte: 'Toute la Faune.', ok: !!complete('faune') },
-        { icone: '🔫', nom: 'Armurier', texte: 'Tout l\'Arsenal.', ok: !!complete('arsenal') },
-        { icone: '🛸', nom: 'Chasseur de secrets', texte: 'Le Skunk Ape et l\'OVNI.', ok: isFound('skunk-ape', done) && isFound('ovni', done) },
-        { icone: '📌', nom: 'Cartographe', texte: 'Poser 5 repères personnels.', ok: getPins().length >= 5 }
+        badge('🧭', 'Premier pas', 'Trouve un premier élément.', found.length, 1),
+        badge('🗺️', 'Explorateur', 'Trouve 10 éléments.', found.length, 10),
+        badge('🏅', 'Collectionneur', 'Trouve 50 éléments.', found.length, 50),
+        badge('📍', 'Arpenteur', 'Visite 10 lieux de la carte.', visited, 10),
+        badge('🏎️', 'Garage complet', 'Trouve tous les véhicules du Garage.', grp('garage').n, grp('garage').list.length),
+        badge('🐾', 'Naturaliste', 'Observe toute la Faune.', grp('faune').n, grp('faune').list.length),
+        badge('🔫', 'Armurier', 'Complète l’Arsenal.', grp('arsenal').n, grp('arsenal').list.length),
+        badge('🛸', 'Chasseur de secrets', 'Trouve le Skunk Ape et l’OVNI.', Number(isFound('skunk-ape', done)) + Number(isFound('ovni', done)), 2),
+        badge('📌', 'Cartographe', 'Pose 5 repères personnels.', getPins().length, 5)
       ];
       const nBadges = badges.filter((b) => b.ok).length;
-
+      const ach = (b) => `<li class="ach${b.ok ? ' is-ok' : ''}">
+            <span class="ach__icon" aria-hidden="true">${b.icone}</span>
+            <span class="ach__body">
+              <span class="ach__name">${esc(b.nom)}</span>
+              <span class="ach__text">${esc(b.texte)}</span>
+              <span class="progress__track ach__bar" role="progressbar" aria-label="${esc(b.nom)}" aria-valuemin="0" aria-valuemax="${b.max}" aria-valuenow="${b.cur}"><span style="width:${b.max ? Math.round((b.cur / b.max) * 100) : 0}%"></span></span>
+            </span>
+            <span class="ach__count">${b.ok ? 'Obtenu ✓' : `${b.cur} / ${b.max}`}</span>
+          </li>`;
       box.innerHTML = `<div class="stack-lg">
         <section class="card prog-hero" aria-labelledby="prog-global">
-          <div class="prog-ring" style="--p:${pct}" role="img" aria-label="${pct} % du répertoire trouvé"><span>${pct}<small>%</small></span></div>
+          <div class="prog-ring" style="--p:${pct}" role="img" aria-label="${pct} % du répertoire trouvé"><span><b data-ring-num>${pct}</b><small>%</small></span></div>
           <div>
             <h2 id="prog-global">${found.length} / ${items.length} trouvés</h2>
             <p class="muted">${found.length ? (found.length === items.length ? 'Répertoire complet. Respect.' : `Il te reste ${items.length - found.length} éléments à trouver.`) : 'Reprends ton exploration : coche ce que tu trouves sur la carte ou dans Collections.'}</p>
@@ -67,7 +86,7 @@ export async function progressionView() {
 
         <section aria-labelledby="prog-coll" class="stack-md">
           <h2 id="prog-coll">Par collection</h2>
-          <ul class="prog-groups" role="list">${groups.map(({ g, list, n }) => `<li class="card prog-group" style="--c:${g.couleur}">
+          <ul class="prog-groups" role="list" data-stagger>${groups.map(({ g, list, n }) => `<li class="card prog-group" style="--c:${g.couleur}">
             <a href="/collections?c=${g.id}" class="prog-group__link"><span aria-hidden="true">${g.icone}</span> ${esc(g.nom)}</a>
             ${progressBar(n, list.length, g.nom)}
             ${n === list.length ? '<p class="small prog-group__done">Collection complète ✓</p>' : `<p class="small muted">Plus que ${list.length - n}</p>`}
@@ -85,14 +104,20 @@ export async function progressionView() {
           </section>
         </div>
 
-        <section aria-labelledby="prog-badges" class="stack-md">
-          <h2 id="prog-badges">Badges VC Atlas <span class="muted">(${nBadges} / ${badges.length})</span></h2>
-          <ul class="badge-grid" role="list">${badges.map((b) => `<li class="badge-tile${b.ok ? ' is-ok' : ''}">
-            <span class="badge-tile__icon" aria-hidden="true">${b.ok ? b.icone : '🔒'}</span>
-            <span class="badge-tile__name">${esc(b.nom)}</span>
-            <span class="badge-tile__text small">${esc(b.texte)}</span>
-            <span class="visually-hidden">${b.ok ? 'Obtenu' : 'Pas encore obtenu'}</span>
-          </li>`).join('')}</ul>
+        <section aria-labelledby="prog-badges" class="stack-md ach-section">
+          <div class="ach-head">
+            <h2 id="prog-badges" class="ach-title">Succès VC Atlas <span>${nBadges} / ${badges.length}</span></h2>
+            <div class="seg" role="group" aria-label="Filtrer les succès">
+              <button type="button" class="seg__btn" data-ach="encours" aria-pressed="${achTab === 'encours'}">En cours</button>
+              <button type="button" class="seg__btn" data-ach="obtenus" aria-pressed="${achTab === 'obtenus'}">Obtenus</button>
+            </div>
+          </div>
+          ${(() => {
+            const list = badges.filter((x) => (achTab === 'obtenus' ? x.ok : !x.ok));
+            return list.length
+              ? `<ul class="ach-list" role="list" data-stagger>${list.map(ach).join('')}</ul>`
+              : `<p class="muted">${achTab === 'obtenus' ? 'Aucun succès pour l’instant. Coche ta première trouvaille pour débloquer « Premier pas ».' : 'Tous les succès sont obtenus. Respect.'}</p>`;
+          })()}
         </section>
       </div>`;
     }
