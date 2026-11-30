@@ -105,7 +105,7 @@ async function render() {
   });
   main.removeAttribute('aria-busy');
   if (!firstRender && !reduceMotion.matches) {
-    main.animate([{ opacity: 0, transform: 'translateY(16px)', filter: 'blur(4px)' }, { opacity: 1, transform: 'none', filter: 'blur(0)' }], { duration: 340, easing: 'cubic-bezier(.2,.8,.2,1)' });
+    main.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 180, easing: 'ease-out' });
   }
   const title = setMeta(result);
   updateNav(route ? route.nav : '');

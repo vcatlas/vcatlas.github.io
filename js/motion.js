@@ -67,7 +67,6 @@ export function stamp(btn, on) {
 
 /** Animation commune après l'affichage d'une page. */
 export function enterView(root) {
-  staggerIn(root);
   fillBars(root);
   spinRing(root);
 }
