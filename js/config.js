@@ -13,21 +13,5 @@ export const SITE = {
   horsLigne: true
 };
 
-// Emplacements publicitaires — DÉSACTIVÉS par défaut.
-// Tant que `enabled` vaut false, aucun script n'est chargé et aucun espace n'est réservé.
-// Lisez docs/PUBLICITE.md avant d'activer quoi que ce soit.
-export const ADS = {
-  enabled: false,
-  provider: 'adsense',
-  // Identifiant éditeur AdSense, ex. « ca-pub-1234567890123456 ».
-  client: '',
-  // Identifiant d'unité publicitaire par emplacement.
-  slots: {
-    'accueil': '',
-    'liste': '',
-    'fiche': ''
-  },
-  // Si true, aucune publicité ne se charge sans consentement explicite
-  // (voir window.vccConsent dans docs/PUBLICITE.md).
-  requireConsent: true
-};
+// Pas de publicité dans VC Atlas : les photos en jeu (GTABase) et les images du jeu
+// ne sont tolérées que si l'appli ne rapporte pas d'argent. Voir docs/PUBLICITE.md.

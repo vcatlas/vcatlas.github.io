@@ -1,7 +1,6 @@
 // Point d'entrée : routeur, gestion de la navigation, favoris, état réseau.
 import { SITE } from './config.js';
 import { setMeta } from './seo.js';
-import { fillAds } from './ads.js';
 import { getFavorites, toggleFavorite, toggleDone, setFound, isFound } from './store.js';
 import { refreshFavButtons, spinner } from './ui.js';
 import { enterView, stamp } from './motion.js';
@@ -120,7 +119,6 @@ async function render() {
   } catch (err) {
     console.error(err);
   }
-  fillAds(main);
   if (path !== '/carte') enterView(main);
 
   if (!firstRender) {

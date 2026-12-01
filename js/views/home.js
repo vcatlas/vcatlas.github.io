@@ -19,7 +19,13 @@ export async function homeView() {
         <h1 class="cityhero__title">Qu'est-ce que tu chasses&nbsp;?</h1>
       </div>
     </section>
-    <nav class="apps" aria-label="Tes collections"><ul class="apps__grid" role="list" data-apps></ul></nav>
+    <nav class="apps" aria-label="Carte et collections">
+      <a class="apps__map" href="/carte">
+        <span class="apps__map-txt"><strong>Carte de Leonida</strong><small>Tous les lieux, et où trouver chaque cible</small></span>
+        <span class="apps__map-go" aria-hidden="true">Ouvrir</span>
+      </a>
+      <ul class="apps__grid" role="list" data-apps></ul>
+    </nav>
     <section class="feed-news" aria-labelledby="news-titre">
       <h2 id="news-titre" class="feed-list__title">Quoi de neuf à Leonida</h2>
       <ul class="feed-news__list" role="list">${news.slice(0, 3).map((n) => `<li><a href="/actualites#${esc(n.id)}"><span class="feed-news__date">${timeTag(n.date)}</span><span class="feed-news__t">${esc(n.titre)}</span></a></li>`).join('')}</ul>

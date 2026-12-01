@@ -1,5 +1,4 @@
 import { esc, breadcrumb } from '../ui.js';
-import { ADS } from '../config.js';
 
 export function notFoundView(message = 'La page demandée n\'existe pas ou a été déplacée.') {
   return {
@@ -89,7 +88,7 @@ export function privacyView() {
           <li><strong>Tes réglages</strong> (thème, niveau de spoilers), dans le stockage local.</li>
           <li><strong>Une copie des pages consultées</strong>, dans le cache de ton navigateur, pour permettre la consultation hors connexion.</li>
         </ul>
-        <p>VC Atlas n'utilise ni compte utilisateur, ni outil de mesure d'audience, ni cookie publicitaire${ADS.enabled ? ' — <strong>attention : la publicité est activée dans la configuration, cette page doit être mise à jour</strong>' : ''}.</p>
+        <p>VC Atlas n'utilise ni compte utilisateur, ni outil de mesure d'audience, ni cookie publicitaire.</p>
         <h2>Effacer tes données</h2>
         <p>Tu peux exporter ou effacer toutes tes données depuis <a href="/profil">Profil</a>, ou effacer les données du site dans les réglages de ton navigateur.</p>
         <h2>Liens externes</h2>

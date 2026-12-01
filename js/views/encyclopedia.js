@@ -5,7 +5,6 @@ import {
   doneButton, progressBar, TRACKED, catTabs, spoilerHidden, spoilerBadge
 } from '../ui.js';
 import { isDone, pushRecent } from '../store.js';
-import { adSlot } from '../ads.js';
 import { catArt } from '../illustrations.js';
 import { notFoundView } from './pages.js';
 
@@ -98,7 +97,6 @@ export async function categoryView({ params, query }) {
     ${tracked ? '<div data-progress></div>' : ''}
     <p class="results-count" data-count role="status" aria-live="polite"></p>
     <div class="card-grid" data-list></div>
-    ${adSlot('liste')}
   </div>`;
 
   function mount(root) {
@@ -245,7 +243,6 @@ export async function entryView({ params }) {
         </aside>
       </div>
     </article>
-    ${adSlot('fiche')}
   </div>`;
 
   return {

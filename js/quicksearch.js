@@ -112,7 +112,34 @@ export function initQuickSearch(navigate) {
   });
   document.addEventListener('pointerdown', (e) => { if (!box.contains(e.target)) closePanel(); });
   box.querySelector('[data-qs-hide]').addEventListener('click', () => setCollapsed(true, true));
-  box.querySelector('[data-qs-show]').addEventListener('click', () => setCollapsed(false, true));
+  box.querySelector('[data-qs-show]').addEventListener('click', () => {
+    if (box.classList.contains('is-mini')) { setMini(false); input.focus(); return; }
+    setCollapsed(false, true);
+  });
+
+  // En faisant défiler vers le bas, la barre se replie en petite loupe pour libérer l'écran ;
+  // elle revient dès qu'on remonte. Ce repli-là n'est pas mémorisé.
+  function setMini(v) {
+    if (box.classList.contains('is-mini') === v) return;
+    box.classList.toggle('is-mini', v);
+    if (!box.classList.contains('is-collapsed')) {
+      form.inert = v;
+      box.querySelector('[data-qs-show]').tabIndex = v ? 0 : -1;
+    }
+  }
+  let lastY = window.scrollY;
+  let raf = 0;
+  window.addEventListener('scroll', () => {
+    if (raf) return;
+    raf = requestAnimationFrame(() => {
+      raf = 0;
+      const y = window.scrollY;
+      const busy = document.activeElement === input || !panel.hidden;
+      if (!busy && y > lastY + 6 && y > 140) setMini(true);
+      else if (y < lastY - 6 || y < 140) setMini(false);
+      lastY = y;
+    });
+  }, { passive: true });
 
   setCollapsed(readCollapsed());
   // Préchargement discret de l'index, pour des résultats dès la première lettre.

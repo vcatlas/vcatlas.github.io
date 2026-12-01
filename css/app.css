@@ -421,13 +421,9 @@ button, input, select { font: inherit; color: inherit; }
 .error-page__links { margin-top: 1.5rem; }
 
 /* ---------- Publicité (désactivée par défaut) ---------- */
-.ad-slot {
   margin-block: 2rem; padding: 8px; border-radius: var(--radius-sm); min-height: 120px;
   background: var(--surface); border: 1px solid var(--border);
 }
-.ad-slot__label { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 0 0 4px; }
-.ad-slot--preview { border: 2px dashed var(--border); display: grid; place-items: center; background: transparent; }
-.ad-slot--preview .ad-slot__label { text-transform: none; letter-spacing: 0; font-size: .9rem; }
 
 /* ---------- Carte ---------- */
 .map-page { width: min(1400px, 100% - 32px); margin-inline: auto; padding-top: 1rem; }
@@ -2375,3 +2371,31 @@ body[data-page="accueil"] .stories { position: relative; z-index: 2; margin-top:
 .coll-card__art, .coll-feature__art { position: relative; }
 .photo-credit { position: absolute; left: 6px; bottom: 6px; z-index: 1; padding: 2px 7px; border-radius: 999px; background: rgb(13 8 32 / 70%); color: #fff; font-size: .66rem; font-weight: 600; line-height: 1.5; pointer-events: none; }
 .coll-feature__art img, .coll-card__art img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* v22 : accès direct à la carte depuis l'accueil */
+.apps__map {
+  position: relative; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  min-height: 92px; margin-bottom: 20px; padding: 14px 14px 14px 18px; border-radius: 22px; overflow: hidden;
+  text-decoration: none; color: #fff; isolation: isolate;
+  background: linear-gradient(90deg, rgb(13 8 32 / 88%) 0%, rgb(13 8 32 / 55%) 55%, rgb(13 8 32 / 15%)), url("/assets/ambiance/carte.jpg") 62% 48% / 160% auto no-repeat;
+  border: 1px solid color-mix(in srgb, var(--cyan) 60%, transparent);
+  box-shadow: 0 0 22px -6px color-mix(in srgb, var(--cyan) 70%, transparent), inset 0 1px 0 rgb(255 255 255 / 18%);
+}
+.apps__map-txt { display: grid; gap: 2px; }
+.apps__map-txt strong { font: 800 1.15rem/1.1 var(--font-fun); }
+.apps__map-txt small { font-size: .8rem; color: #e3d8ff; }
+.apps__map-go { flex: none; padding: 10px 16px; border-radius: 999px; background: var(--cyan); color: #06201f; font-weight: 800; box-shadow: 0 0 16px color-mix(in srgb, var(--cyan) 60%, transparent); }
+.apps__map:active { transform: scale(.98); }
+.apps__map:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
+
+/* v22 : bandeau des collections lisible en thème clair (image toujours sombre derrière le texte) */
+:root[data-theme="light"] .coll-page[style*="--cover"] .coll-banner {
+  background: linear-gradient(180deg, rgb(13 8 32 / 55%), rgb(13 8 32 / 70%) 70%, rgb(13 8 32 / 85%)), var(--cover) center 60% / cover no-repeat;
+}
+:root[data-theme="light"] .coll-page[style*="--cover"] .coll-banner :is(.coll-banner__kicker, .coll-banner__title, .coll-banner__lead, .coll-banner__count, .coll-banner__count strong) { color: #fff; }
+:root[data-theme="light"] .coll-page[style*="--cover"] .coll-banner .coll-tabs a:not([aria-current]) { background: rgb(255 255 255 / 88%); }
+
+/* v22 : la recherche flottante se replie en loupe quand on fait défiler vers le bas */
+.qs.is-mini .qs__bar { transform: translateY(calc(100% + var(--qs-bottom))); opacity: 0; pointer-events: none; }
+.qs.is-mini .qs__tab { opacity: 1; transform: none; pointer-events: auto; }
+.qs__tab { min-height: 48px; min-width: 56px; }
