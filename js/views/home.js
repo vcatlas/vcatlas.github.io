@@ -5,6 +5,7 @@ import { esc, timeTag } from '../ui.js';
 import { getDone, isFound } from '../store.js';
 import { GROUPS, itemsOfGroup } from '../collections-data.js';
 import { bannerArt } from '../illustrations.js';
+import { mountInstall } from '../install.js';
 
 export async function homeView() {
   const [rep, news] = await Promise.all([getRepertoire(), getNews()]);
@@ -26,6 +27,18 @@ export async function homeView() {
       </a>
       <ul class="apps__grid" role="list" data-apps></ul>
     </nav>
+    <aside class="install" data-install hidden aria-label="Installer l'application"></aside>
+    <section class="quick" aria-labelledby="quick-titre">
+      <h2 id="quick-titre" class="feed-list__title">Les plus demandés</h2>
+      <ul class="quick__list" role="list">
+        <li><a class="quick__item" href="/carte?lieu=codes-de-triche"><strong>Codes de triche</strong><small>Argent, armes, santé : les combinaisons</small></a></li>
+        <li><a class="quick__item" href="/carte?lieu=truffade-thrax-andrew-node"><strong>La voiture la plus rapide</strong><small>Truffade Thrax : où la voler</small></a></li>
+        <li><a class="quick__item" href="/encyclopedie/guides/armes-gratuites-debut"><strong>Armes gratuites</strong><small>Bien s'équiper dès le chapitre 1</small></a></li>
+        <li><a class="quick__item" href="/encyclopedie/guides/voler-des-voitures"><strong>Voler et revendre</strong><small>Outils, Randy, commandes</small></a></li>
+        <li><a class="quick__item" href="/carte?lieu=ovni"><strong>L'OVNI</strong><small>Le secret le plus cherché</small></a></li>
+        <li><a class="quick__item" href="/encyclopedie/guides/bien-demarrer"><strong>Bien démarrer</strong><small>Les bons réflexes à Leonida</small></a></li>
+      </ul>
+    </section>
     <section class="feed-news" aria-labelledby="news-titre">
       <h2 id="news-titre" class="feed-list__title">Quoi de neuf à Leonida</h2>
       <ul class="feed-news__list" role="list">${news.slice(0, 3).map((n) => `<li><a href="/actualites#${esc(n.id)}"><span class="feed-news__date">${timeTag(n.date)}</span><span class="feed-news__t">${esc(n.titre)}</span></a></li>`).join('')}</ul>
@@ -49,8 +62,9 @@ export async function homeView() {
     }
 
     draw();
+    const stopInstall = mountInstall(root);
     document.addEventListener('donnees:change', draw);
-    return () => document.removeEventListener('donnees:change', draw);
+    return () => { stopInstall(); document.removeEventListener('donnees:change', draw); };
   }
 
   return {

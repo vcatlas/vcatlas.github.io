@@ -87,7 +87,7 @@ export async function progressionView() {
 
         <section aria-labelledby="prog-coll" class="stack-md">
           <h2 id="prog-coll">Par collection</h2>
-          <ul class="prog-groups" role="list" data-stagger>${groups.map(({ g, list, n }) => `<li class="card prog-group" style="--c:${g.theme[0]};--g1:${g.theme[0]};--g2:${g.theme[1]}"><span class="prog-group__art" aria-hidden="true">${bannerArt(g.id)}</span>
+          <ul class="prog-groups" role="list" data-stagger>${groups.map(({ g, list, n }) => `<li class="card prog-group" style="--c:${g.theme[0]};--g1:${g.theme[0]};--g2:${g.theme[1]}"><span class="prog-group__art${g.cover ? ' has-cover' : ''}" aria-hidden="true"${g.cover ? ` style="--cover:url(${g.cover})"` : ''}>${g.cover ? '' : bannerArt(g.id)}</span>
             <a href="/collections?c=${g.id}" class="prog-group__link">${esc(g.nom)}</a>
             ${progressBar(n, list.length, g.nom)}
             ${n === list.length ? '<p class="small prog-group__done">Collection complète ✓</p>' : `<p class="small muted">Plus que ${list.length - n}</p>`}

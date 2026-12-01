@@ -564,7 +564,7 @@ export async function mapView({ query }) {
         </div>
         <h2 class="map-detail__title" tabindex="-1">${esc(it.titre)}</h2>
         ${it.sousTitre ? `<p class="rep__sub">${esc(it.sousTitre)}</p>` : ''}
-        ${here ? `<p class="rep__here">📍 ${esc(here.note)}${here.approx ? ' <span class="muted">(position approximative)</span>' : ''}</p>` : '<p class="rep__here">📍 Position non relevée : suis les indications.</p>'}
+        ${here ? `<p class="rep__here">📍 ${esc(here.note)}${here.approx ? ' <span class="muted">(position approximative)</span>' : ''}</p>` : '<p class="rep__here">📍 Pas d’emplacement précis sur la carte : tout est dans la fiche ci-dessous.</p>'}
         <div class="rep__primary">${foundControl(it.id, it.titre)}${favButton(`rep:${it.id}`, it.titre, { compact: true })}</div>
         <button type="button" class="rep__expand" data-expand aria-expanded="false"><span>Voir la fiche</span><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="m6 15 6-6 6 6"/></svg></button>
         <div class="rep__more">
@@ -966,6 +966,8 @@ export async function mapView({ query }) {
         window.scrollTo({ top: Math.max(0, top), behavior: 'instant' });
       }
       select(initial.id, { focus: false });
+      // Fiche sans position (codes, regroupements…) : on ouvre directement le détail.
+      if (!Number.isFinite(initial.x)) root.querySelector('[data-expand]')?.click();
     });
     else if (r0 && Number.isFinite(r0.x)) requestAnimationFrame(() => map.centerOn(r0.x, r0.y, { zoom: 3, animated: false }));
     else if (saved && Number.isFinite(saved.x)) requestAnimationFrame(() => map.setView(saved.x, saved.y, saved.s));

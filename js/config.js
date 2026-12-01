@@ -1,14 +1,14 @@
 // Configuration centrale de l'application.
-// Modifiez ce fichier pour changer le nom, l'URL publique ou activer la publicité.
+// Modifiez ce fichier pour changer le nom ou l'URL publique.
 
 export const SITE = {
   nom: 'VC Atlas',
-  slogan: 'Carte et wiki non officiels de GTA 6',
+  slogan: 'Carte, secrets et 100 % de GTA 6',
   description:
-    'Carte interactive, encyclopédie, guides et actualités de GTA 6 en français. Chaque information est sourcée et marquée « vérifié », « à confirmer », « théorie » ou « à compléter ».',
+    'Le compagnon mobile de GTA 6 : carte interactive de Leonida, voitures rares, armes uniques, animaux, codes de triche et secrets, avec ta progression vers le 100 %. Gratuit, sans compte, en français.',
   // URL publique sans barre finale (ex. « https://vc-compagnon.fr »). Laissez vide en local.
   url: 'https://vcatlas.github.io',
-  imagePartage: '/assets/og-image.png',
+  imagePartage: '/assets/og-image.jpg',
   // Service worker (hors-ligne). Désactivez-le si vous déboguez des problèmes de cache.
   horsLigne: true
 };

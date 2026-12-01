@@ -7,6 +7,7 @@ import { enterView, stamp } from './motion.js';
 import { sectionArt } from './illustrations.js';
 import { initQuickSearch, syncQuickSearch } from './quicksearch.js';
 import { initFx } from './fx.js';
+import './install.js';
 import { homeView } from './views/home.js';
 import { encyclopediaView, categoryView, entryView } from './views/encyclopedia.js';
 import { mapView } from './views/map.js';

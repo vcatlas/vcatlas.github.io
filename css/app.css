@@ -2399,3 +2399,45 @@ body[data-page="accueil"] .stories { position: relative; z-index: 2; margin-top:
 .qs.is-mini .qs__bar { transform: translateY(calc(100% + var(--qs-bottom))); opacity: 0; pointer-events: none; }
 .qs.is-mini .qs__tab { opacity: 1; transform: none; pointer-events: auto; }
 .qs__tab { min-height: 48px; min-width: 56px; }
+
+/* v23 : carte plus grande sur téléphone — la mention de licence reste en bas de la carte,
+   le bouton repère se fait discret, la carte prend tout l'espace restant. */
+@media (max-width: 767px) {
+  .map-page[data-view="carte"] .map-page__notice { display: none; }
+  .map-page .map-switch { margin-bottom: 8px; }
+  .map-page .map-toolbar { margin-bottom: 6px; }
+  .map-page .map-toolbar [data-add-pin] { min-height: 40px; padding: 8px 14px; font-size: .85rem; }
+  .map-page[data-view="carte"] .map-viewport { height: calc(100dvh - var(--header-h) - var(--tabbar-h) - var(--map-chrome, 172px)); min-height: 360px; }
+}
+/* Bouton de thème : cible tactile confortable */
+.theme-toggle { min-width: 44px; min-height: 44px; }
+
+/* v23 : raccourcis « les plus demandés » sur l'accueil */
+.quick { width: min(760px, 100%); margin: 26px auto 0; }
+.quick__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.quick__item {
+  display: grid; gap: 3px; min-height: 72px; padding: 12px 14px; border-radius: 18px; text-decoration: none; color: var(--text);
+  background: color-mix(in srgb, var(--surface) 80%, transparent); border: 1px solid var(--border);
+  border-left: 3px solid var(--pink);
+}
+.quick__list li:nth-child(3n+2) .quick__item { border-left-color: var(--cyan); }
+.quick__list li:nth-child(3n) .quick__item { border-left-color: var(--amber); }
+.quick__item strong { font-weight: 800; line-height: 1.2; }
+.quick__item small { color: var(--muted); font-size: .78rem; line-height: 1.3; }
+.quick__item:active { transform: scale(.98); }
+@media (min-width: 720px) { .quick__list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* v23 : encart « Installe VC Atlas » */
+.install {
+  width: min(760px, 100%); margin: 20px auto 0; display: flex; align-items: center; gap: 12px; padding: 14px 10px 14px 16px;
+  border-radius: 20px; background: linear-gradient(120deg, color-mix(in srgb, var(--pink) 22%, var(--surface)), color-mix(in srgb, var(--violet) 18%, var(--surface)));
+  border: 1px solid color-mix(in srgb, var(--pink) 55%, transparent);
+}
+.install[hidden] { display: none; }
+.install__txt { flex: 1; display: grid; gap: 3px; }
+.install__txt strong { font-weight: 800; }
+.install__txt small { color: var(--muted); font-size: .8rem; line-height: 1.35; }
+.install__btn { flex: none; min-height: 44px; padding: 0 18px; border: 0; border-radius: 999px; background: var(--pink); color: #14061f; font-weight: 800; cursor: pointer; box-shadow: 0 0 16px color-mix(in srgb, var(--pink) 60%, transparent); }
+.install__close { flex: none; width: 44px; height: 44px; border: 0; border-radius: 50%; background: transparent; color: var(--muted); font-size: 1rem; cursor: pointer; }
+/* v23 : Progression avec les mêmes images que l'accueil et les collections */
+.prog-group__art.has-cover { background: linear-gradient(180deg, transparent 40%, rgb(13 8 32 / 55%)), var(--cover) center / cover no-repeat; }
