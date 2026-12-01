@@ -1,8 +1,15 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.vcatlas.app",
-        "sha256_cert_fingerprints": ["08:F1:19:44:58:A4:57:96:34:FF:64:67:D4:BD:6E:99:17:E5:F6:25:39:57:2B:37:F1:2A:BA:B5:B3:B0:70:A6"]
-      }
-    }]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.vcatlas.app",
+      "sha256_cert_fingerprints": [
+        "8F:7C:BE:25:E3:F9:FE:6A:76:A5:00:4E:A3:14:CC:EF:85:BB:08:CA:B1:F0:1D:2A:9B:E4:A4:4E:1C:27:F7:E9",
+        "08:F1:19:44:58:A4:57:96:34:FF:64:67:D4:BD:6E:99:17:E5:F6:25:39:57:2B:37:F1:2A:BA:B5:B3:B0:70:A6"
+      ]
+    }
+  }
+]
