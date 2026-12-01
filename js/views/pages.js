@@ -80,7 +80,9 @@ export function privacyView() {
       ${breadcrumb([{ label: 'Accueil', href: '/' }, { label: 'Confidentialité' }])}
       <article class="prose prose--page">
         <h1>Confidentialité</h1>
-        <p class="muted">Modèle de politique à faire relire et à adapter avant toute mise en ligne publique, notamment si la publicité est activée.</p>
+        <p class="muted">Dernière mise à jour : 1er décembre 2026. Cette politique s'applique au site vcatlas.github.io et à l'application Android VC Atlas (com.vcatlas.app), qui affiche le même contenu.</p>
+        <h2>En résumé</h2>
+        <p><strong>VC Atlas ne collecte aucune donnée personnelle.</strong> Pas de compte, pas de publicité, pas de mesure d'audience, pas de cookie de suivi. Rien de ce que tu fais dans l'appli n'est envoyé à nous ni à un tiers.</p>
         <h2>Ce que VC Atlas enregistre</h2>
         <ul>
           <li><strong>Tes favoris, ta progression, tes repères personnels et tes dernières fiches consultées</strong>, uniquement dans le stockage local de ton navigateur (localStorage). Rien n'est envoyé à un serveur.</li>
@@ -88,11 +90,17 @@ export function privacyView() {
           <li><strong>Tes réglages</strong> (thème, niveau de spoilers), dans le stockage local.</li>
           <li><strong>Une copie des pages consultées</strong>, dans le cache de ton navigateur, pour permettre la consultation hors connexion.</li>
         </ul>
-        <p>VC Atlas n'utilise ni compte utilisateur, ni outil de mesure d'audience, ni cookie publicitaire.</p>
+        <p>Ces données ne quittent pas ton appareil : nous n'y avons pas accès. VC Atlas n'utilise ni compte utilisateur, ni outil de mesure d'audience, ni publicité, ni cookie publicitaire.</p>
+        <h2>Ce que le serveur voit</h2>
+        <p>Le site est hébergé par GitHub Pages. Comme pour tout site web, l'hébergeur reçoit les informations techniques nécessaires pour afficher les pages (adresse IP, type de navigateur). VC Atlas ne les consulte pas et ne les exploite pas. Voir la <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener" target="_blank">déclaration de confidentialité de GitHub</a>.</p>
+        <h2>Enfants</h2>
+        <p>VC Atlas parle d'un jeu déconseillé aux moins de 18 ans et ne s'adresse pas aux enfants.</p>
         <h2>Effacer tes données</h2>
         <p>Tu peux exporter ou effacer toutes tes données depuis <a href="/profil">Profil</a>, ou effacer les données du site dans les réglages de ton navigateur.</p>
         <h2>Liens externes</h2>
         <p>Les sources citées renvoient vers des sites tiers, soumis à leurs propres politiques de confidentialité.</p>
+        <h2>Changements et contact</h2>
+        <p>Si cette politique change, la date en haut de page sera mise à jour. Pour toute question, ouvre un message sur <a href="https://github.com/vcatlas/vcatlas.github.io/issues" rel="noopener" target="_blank">la page de suivi du projet</a> ou écris à l'adresse indiquée sur la fiche Google Play de VC Atlas.</p>
       </article>
     </div>`
   };
