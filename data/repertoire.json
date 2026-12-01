@@ -129,6 +129,11 @@
   },
   {
    "id": "progen-royal-ruby-emerus",
+   "photo": {
+    "src": "/assets/photos/vehicules/progen-royal-ruby-emerus.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/gta-6/vehicles/royal-ruby-emerus"
+   },
    "categorie": "vehicules-rares",
    "titre": "Progen Royal Ruby Emerus",
    "sousTitre": "Supercar · meilleur rapport effort / vitesse",
@@ -175,6 +180,11 @@
   },
   {
    "id": "progen-black-widow-emerus",
+   "photo": {
+    "src": "/assets/photos/vehicules/progen-black-widow-emerus.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/vehicules/black-widow-emerus"
+   },
    "categorie": "vehicules-rares",
    "titre": "Progen Black Widow Emerus",
    "sousTitre": "Supercar · cachée dans un conteneur",
@@ -222,6 +232,11 @@
   },
   {
    "id": "grotti-dolce-vita-rsx",
+   "photo": {
+    "src": "/assets/photos/vehicules/grotti-dolce-vita-rsx.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta6/vehicules/dolce-vita-rsx"
+   },
    "categorie": "vehicules-rares",
    "titre": "Grotti Dolce Vita RSX",
    "sousTitre": "Supercar nerveuse",
@@ -269,6 +284,11 @@
   },
   {
    "id": "bravado-banshee",
+   "photo": {
+    "src": "/assets/photos/vehicules/bravado-banshee.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/vehicules/banshee"
+   },
    "categorie": "vehicules-rares",
    "titre": "Bravado Banshee",
    "sousTitre": "Cabriolet à bande blanche · commande de Randy",
@@ -324,6 +344,11 @@
   },
   {
    "id": "assassin-nipper-38",
+   "photo": {
+    "src": "/assets/photos/armes/assassin-nipper-38.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/armes/assassin-nipper-38"
+   },
    "categorie": "armes-uniques",
    "titre": "Assassin Nipper .38",
    "sousTitre": "Revolver avec silencieux · gratuit",
@@ -372,6 +397,11 @@
   },
   {
    "id": "scrapper-vf5c",
+   "photo": {
+    "src": "/assets/photos/armes/scrapper-vf5c.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/armes/scrapper-vf5c"
+   },
    "categorie": "armes-uniques",
    "titre": "Scrapper VF5C",
    "sousTitre": "Pistolet-mitrailleur silencieux",
@@ -416,6 +446,11 @@
   },
   {
    "id": "kingfishers-laird-350",
+   "photo": {
+    "src": "/assets/photos/armes/kingfishers-laird-350.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/armes/kingfishers-laird-350"
+   },
    "categorie": "armes-uniques",
    "titre": "Kingfishers Laird 350",
    "sousTitre": "Fusil de précision à verrou",
@@ -457,6 +492,11 @@
   },
   {
    "id": "kolt-associates-556",
+   "photo": {
+    "src": "/assets/photos/armes/kolt-associates-556.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/armes/kolt-associates-556"
+   },
    "categorie": "armes-uniques",
    "titre": "Kolt & Associates 556",
    "sousTitre": "Fusil d'assaut précis",
@@ -738,6 +778,11 @@
      "date": "2026-11-27"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/animaux/crocodile-unique.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/animaux/crocodile-unique"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-27"
   },
@@ -779,6 +824,11 @@
      "date": "2026-11-27"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/animaux/panthere-unique.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/animaux/panthere-unique"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-27"
   },
@@ -821,6 +871,11 @@
      "date": "2026-11-27"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/animaux/alligator-des-marais-unique.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/animaux/alligator-des-marais-unique"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-27"
   },
@@ -863,6 +918,11 @@
      "date": "2026-11-27"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/animaux/sanglier-unique.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/animaux/sanglier-unique"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-27"
   },
@@ -904,6 +964,11 @@
      "date": "2026-11-27"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/animaux/renard-blanc-unique.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/animals/unique-white-fox"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-27"
   },
@@ -946,6 +1011,11 @@
      "date": "2026-11-27"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/animaux/cerf-unique.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/animaux/buck-unique"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-27"
   },
@@ -987,6 +1057,11 @@
      "date": "2026-11-27"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/animaux/coyote-unique.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/animaux/coyote-unique"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-27"
   },
@@ -1029,6 +1104,11 @@
      "date": "2026-11-27"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/animaux/ours-noir-unique.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/animaux/ours-noir-unique"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-27"
   },
@@ -1088,6 +1168,11 @@
      "date": "2026-11-27"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/animaux/alligator-albinos.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/animaux/alligator-americain-albinos"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-27"
   },
@@ -1138,6 +1223,11 @@
      "date": "2026-11-27"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/animaux/caiman-albinos.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/animaux/caiman-albinos-a-lunettes"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-27"
   },
@@ -1180,6 +1270,11 @@
      "date": "2026-11-27"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/animaux/panthere-noire.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/animaux/leonida-black-panther"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-27"
   },
@@ -1222,6 +1317,11 @@
      "date": "2026-11-27"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/animaux/lynx-noir.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/animaux/lynx-noir-leonida"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-27"
   },
@@ -1264,6 +1364,11 @@
      "date": "2026-11-27"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/animaux/renard-dore.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/animaux/golden-fox"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-27"
   },
@@ -1321,6 +1426,11 @@
      "date": "2026-11-27"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/animaux/renard-noir.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/animaux/renard-noir"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-27"
   },
@@ -1371,6 +1481,11 @@
      "date": "2026-11-27"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/animaux/coyote-argente.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/animaux/coyote-argente-du-nord"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-27"
   },
@@ -1412,6 +1527,11 @@
      "date": "2026-11-27"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/animaux/coyote-noir.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/animaux/coyote-noir-du-nord"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-27"
   },
@@ -1452,6 +1572,11 @@
      "date": "2026-11-27"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/animaux/raton-laveur-albinos.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/animaux/raton-laveur-albinos-du-nord"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-27"
   },
@@ -1492,6 +1617,11 @@
      "date": "2026-11-27"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/animaux/loutre-blanche.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/animaux/loutre-de-riviere-blanche"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-27"
   },
@@ -1534,6 +1664,11 @@
      "date": "2026-11-27"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/animaux/cerf-pie.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/animaux/cerf-de-virginie-pie"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-27"
   },
@@ -1616,6 +1751,11 @@
      "date": "2026-11-27"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/animaux/iguane-super-rouge.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/animaux/super-iguane-rouge"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-27"
   },
@@ -1665,6 +1805,11 @@
      "date": "2026-11-27"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/animaux/iguane-bleu.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/animaux/iguane-axanthique-bleu"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-27"
   },
@@ -1707,6 +1852,11 @@
      "date": "2026-11-27"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/animaux/crocodile-mute.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/animaux/crocodile-americain-mutant"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-27"
   },
@@ -1749,6 +1899,11 @@
      "date": "2026-11-27"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/animaux/canard-mute.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/animaux/canard-tachete-mutant"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-27"
   },
@@ -1791,6 +1946,11 @@
      "date": "2026-11-27"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/animaux/goeland-mute.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/animaux/goeland-argente-americain-mute"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-27"
   },
@@ -1832,6 +1992,11 @@
      "date": "2026-11-27"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/animaux/caniche-festif.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/animals/festive-poodle"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-27"
   },
@@ -1882,6 +2047,11 @@
      "date": "2026-11-27"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/animaux/tigre-du-bengale.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/animaux/tigre-du-bengale"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-27"
   },
@@ -1925,6 +2095,11 @@
      "date": "2026-11-27"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/animaux/orque.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/animaux/orque"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-27"
   },
@@ -1976,6 +2151,11 @@
      "date": "2026-11-27"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/animaux/aigle-royal.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/animals/golden-eagle"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-27"
   },
@@ -2034,6 +2214,11 @@
      "date": "2026-11-27"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/animaux/python-birman.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/animaux/python-birman"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-27"
   },
@@ -2367,6 +2552,11 @@
      "date": "2026-11-28"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/vehicules/pegassi-toros.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/vehicules/toros"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-28"
   },
@@ -2515,6 +2705,11 @@
      "date": "2026-11-28"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/vehicules/ocelot-jugular.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/vehicules/jugular"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-28"
   },
@@ -2565,6 +2760,11 @@
      "date": "2026-11-28"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/vehicules/buckingham-jubilee.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/vehicules/jubilee"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-28"
   },
@@ -2714,6 +2914,11 @@
      "date": "2026-11-28"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/vehicules/bravado-gauntlet-hellfire.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/vehicules/gauntlet-hellfire"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-28"
   },
@@ -2763,6 +2968,11 @@
      "date": "2026-11-28"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/vehicules/piccia-furia.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/vehicules/furia"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-28"
   },
@@ -2813,6 +3023,11 @@
      "date": "2026-11-28"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/vehicules/benefactor-dubsta.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/vehicules/dubsta"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-28"
   },
@@ -2902,6 +3117,11 @@
      "date": "2026-11-28"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/vehicules/granforma-zorrusso.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/vehicules/zorrusso"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-28"
   },
@@ -2990,6 +3210,11 @@
      "date": "2026-11-28"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/vehicules/pegassi-tempesta-raul.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta6/vehicules/raul-tempesta"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-28"
   },
@@ -3136,6 +3361,11 @@
      "date": "2026-11-28"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/vehicules/wyman-70-riata.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/vehicules/riata"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-28"
   },
@@ -3408,6 +3638,11 @@
      "date": "2026-11-28"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/vehicules/1010-cheetah.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/vehicules/1010-guepard"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-28"
   },
@@ -3450,6 +3685,11 @@
      "date": "2026-11-28"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/vehicules/vapid-dominator-buggy.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/vehicules/buggy-dominator-de-wyman"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-28"
   },
@@ -3487,6 +3727,11 @@
      "date": "2026-11-28"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/vehicules/vapid-stanier-55.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/vehicules/vapid-stanier-55"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-28"
   },
@@ -3525,6 +3770,11 @@
      "date": "2026-11-28"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/vehicules/grotti-cheetah-95.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/vehicules/cheetah-classic"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-28"
   },
@@ -3566,6 +3816,11 @@
      "date": "2026-11-28"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/vehicules/shizu-typhoon-squalo.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/vehicles/typhoon-squalo"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-28"
   },
@@ -3609,6 +3864,11 @@
      "date": "2026-11-28"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/armes/mister-mangrove-laird-350.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/armes/monsieur-mangrove-laird-350"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-28"
   },
