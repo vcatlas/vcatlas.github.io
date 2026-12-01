@@ -372,11 +372,11 @@ export async function mapView({ query }) {
     function drawMarkers() {
       if (!view) return;
       const mx = (view.x1 - view.x0) * 0.1, my = (view.y1 - view.y0) * 0.1;
-      const inView = filtered.filter((m) => m.x >= view.x0 - mx && m.x <= view.x1 + mx && m.y >= view.y0 - my && m.y <= view.y1 + my);
+      const inView = filtered.filter((m) => Number.isFinite(m.x) && m.x >= view.x0 - mx && m.x <= view.x1 + mx && m.y >= view.y0 - my && m.y <= view.y1 + my);
       const { singles, clusters } = clusterize(inView);
       let shown = singles;
       if (shown.length > MAX_MARKERS) shown = [...shown].sort((a, b) => priority(a) - priority(b)).slice(0, MAX_MARKERS);
-      if (selected && !shown.includes(selected)) shown = [...shown, selected];
+      if (selected && Number.isFinite(selected.x) && !shown.includes(selected)) shown = [...shown, selected];
       drawClusters(clusters);
       const hidden = singles.length - Math.min(singles.length, MAX_MARKERS);
       zoomHint.hidden = hidden <= 0;
