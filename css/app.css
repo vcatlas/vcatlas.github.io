@@ -2441,3 +2441,10 @@ body[data-page="accueil"] .stories { position: relative; z-index: 2; margin-top:
 .install__close { flex: none; width: 44px; height: 44px; border: 0; border-radius: 50%; background: transparent; color: var(--muted); font-size: 1rem; cursor: pointer; }
 /* v23 : Progression avec les mêmes images que l'accueil et les collections */
 .prog-group__art.has-cover { background: linear-gradient(180deg, transparent 40%, rgb(13 8 32 / 55%)), var(--cover) center / cover no-repeat; }
+
+/* v24 : bandeau « Affiché seul » compact sur mobile (une ligne) */
+@media (max-width: 899px) {
+  .map-focus { flex-wrap: nowrap; padding: 6px 6px 6px 12px; font-size: .85rem; }
+  .map-focus > span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .map-focus .btn { flex: none; }
+}

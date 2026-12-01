@@ -962,7 +962,9 @@ export async function mapView({ query }) {
       if (isMobile()) {
         const head = document.querySelector('.site-header');
         const anchor = focusItem ? root.querySelector('[data-map-focus]') : frame;
-        const top = anchor.getBoundingClientRect().top + window.scrollY - (head ? head.offsetHeight : 0) - 6;
+        // On garde la place de la barre collante Carte / Liste, sinon elle masque le bandeau.
+        const sw = root.querySelector('.map-switch');
+        const top = anchor.getBoundingClientRect().top + window.scrollY - (head ? head.offsetHeight : 0) - (sw ? sw.offsetHeight + 10 : 0) - 6;
         window.scrollTo({ top: Math.max(0, top), behavior: 'instant' });
       }
       select(initial.id, { focus: false });
