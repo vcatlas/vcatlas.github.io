@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30",
+ "maj": "2026-12-01",
  "credits": {
   "positions": "Positions : noms de lieux gtadb.org (CC BY 4.0) et guides cités sur chaque fiche"
  },
@@ -69,6 +69,11 @@
    "rarete": "Unique",
    "statut": "confirme",
    "fiche": "vehicules/truffade-thrax-andrew-node",
+   "photo": {
+    "src": "/assets/photos/vehicules/truffade-thrax-andrew-node.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta6/vehicules/andrew-noeuds-thrax"
+   },
    "infos": [
     {
      "label": "Immatriculation",

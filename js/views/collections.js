@@ -14,9 +14,9 @@ const themeStyle = (g) => `--g1:${g.theme[0]};--g2:${g.theme[1]};--c:${g.theme[0
 /** Vignette : la capture si elle existe, sinon l'illustration VC Atlas. */
 function visual(it) {
   const photo = it.photo || (it.lieux || []).find((l) => l.photo)?.photo;
-  return photo
-    ? `<img src="${esc(photo.src || photo)}" alt="" loading="lazy" decoding="async">`
-    : illustration(it, { label: '' });
+  if (!photo) return illustration(it, { label: '' });
+  const credit = photo.credit ? `<span class="photo-credit">Photo : ${esc(photo.credit)}</span>` : '';
+  return `<img src="${esc(photo.src || photo)}" alt="" loading="lazy" decoding="async">${credit}`;
 }
 
 export async function collectionsView({ query }) {
@@ -106,7 +106,7 @@ export async function collectionsView({ query }) {
         return list.length ? `<section class="coll-feature coll-feature--done"><p class="coll-feature__kicker">Collection complète</p><p class="coll-feature__title">Tout est coché. Respect.</p></section>` : '';
       }
       return `<section class="coll-feature" aria-labelledby="feat-titre">
-        <a class="coll-feature__art${group.cover ? ' has-cover' : ''}" href="/carte?lieu=${encodeURIComponent(it.id)}" tabindex="-1" aria-hidden="true">${group.cover ? '' : visual(it)}</a>
+        <a class="coll-feature__art${group.cover && !it.photo ? ' has-cover' : ''}" href="/carte?lieu=${encodeURIComponent(it.id)}" tabindex="-1" aria-hidden="true">${group.cover && !it.photo ? '' : visual(it)}</a>
         <div class="coll-feature__body">
           <p class="coll-feature__kicker">Prochaine cible</p>
           <h3 id="feat-titre" class="coll-feature__title">${esc(it.titre)}</h3>

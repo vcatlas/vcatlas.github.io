@@ -568,7 +568,9 @@ export async function mapView({ query }) {
         <div class="rep__primary">${foundControl(it.id, it.titre)}${favButton(`rep:${it.id}`, it.titre, { compact: true })}</div>
         <button type="button" class="rep__expand" data-expand aria-expanded="false"><span>Voir la fiche</span><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="m6 15 6-6 6 6"/></svg></button>
         <div class="rep__more">
-          ${photoLieu
+          ${it.photo
+            ? `<figure class="rep__photo"><img src="${esc(it.photo.src)}" alt="${esc(it.titre)} en jeu" loading="lazy" decoding="async"><figcaption>Photo : ${it.photo.url ? `<a href="${esc(it.photo.url)}" rel="noopener" target="_blank">${esc(it.photo.credit)}</a>` : esc(it.photo.credit)}</figcaption></figure>`
+            : photoLieu
             ? `<figure class="rep__photo"><img src="${esc(photoLieu.photo)}" alt="Vue en jeu du lieu : ${esc(photoLieu.lieuGtadb || '')}" loading="lazy" decoding="async"><figcaption>Lieu : ${esc((photoLieu.lieuGtadb || '').split(',')[0])} · photo gtadb.org, CC BY 4.0</figcaption></figure>`
             : `<div class="rep__nophoto rep__sketch" style="${themeOf(it)}">${illustration(it)}<small>Croquis VC Atlas · aucune capture pour l’instant</small></div>`}
           <p class="rep__badges">${it.rarete ? `<span class="rep__rarete" style="--c:${esc(cat.couleur || '#555')}">${esc(it.rarete)}</span> ` : ''}${statusBadge(it.statut)} ${spoilerBadge(it.spoiler)}</p>
