@@ -57,7 +57,15 @@
   {
     "statut": "confirme",
     "exemple": false,
-    "image": null,
+    "image": {
+      "src": "/assets/photos/vehicules/truffade-thrax-andrew-node.jpg",
+      "alt": "La Truffade Thrax d'Andrew Node",
+      "credit": "GTABase",
+      "licence": "Utilisée avec l’autorisation de GTABase",
+      "source": "https://www.gtabase.com/fr/gta6/vehicules/andrew-noeuds-thrax",
+      "largeur": 832,
+      "hauteur": 468
+    },
     "tags": [
       "supercar",
       "unique"
@@ -84,7 +92,15 @@
   {
     "statut": "confirme",
     "exemple": false,
-    "image": null,
+    "image": {
+      "src": "/assets/photos/vehicules/progen-royal-ruby-emerus.jpg",
+      "alt": "La Progen Emerus Royal Ruby",
+      "credit": "GTABase",
+      "licence": "Utilisée avec l’autorisation de GTABase",
+      "source": "https://www.gtabase.com/gta-6/vehicles/royal-ruby-emerus",
+      "largeur": 832,
+      "hauteur": 468
+    },
     "tags": [
       "supercar"
     ],
@@ -110,7 +126,15 @@
   {
     "statut": "confirme",
     "exemple": false,
-    "image": null,
+    "image": {
+      "src": "/assets/photos/vehicules/grotti-dolce-vita-rsx.jpg",
+      "alt": "La Grotti Dolce Vita RSX",
+      "credit": "GTABase",
+      "licence": "Utilisée avec l’autorisation de GTABase",
+      "source": "https://www.gtabase.com/fr/gta6/vehicules/dolce-vita-rsx",
+      "largeur": 832,
+      "hauteur": 468
+    },
     "tags": [
       "supercar"
     ],

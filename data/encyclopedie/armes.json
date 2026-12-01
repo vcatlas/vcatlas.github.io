@@ -2,7 +2,15 @@
   {
     "statut": "confirme",
     "exemple": false,
-    "image": null,
+    "image": {
+      "src": "/assets/photos/armes/mister-mangrove-laird-350.jpg",
+      "alt": "Une arme unique : le Laird 350 de Mister Mangrove",
+      "credit": "GTABase",
+      "licence": "Utilisée avec l’autorisation de GTABase",
+      "source": "https://www.gtabase.com/fr/gta-6/armes/monsieur-mangrove-laird-350",
+      "largeur": 900,
+      "hauteur": 450
+    },
     "tags": [
       "collection"
     ],
@@ -33,7 +41,15 @@
   {
     "statut": "confirme",
     "exemple": false,
-    "image": null,
+    "image": {
+      "src": "/assets/photos/armes/assassin-nipper-38.jpg",
+      "alt": "Assassin Nipper .38 dans GTA 6",
+      "credit": "GTABase",
+      "licence": "Utilisée avec l’autorisation de GTABase",
+      "source": "https://www.gtabase.com/fr/gta-6/armes/assassin-nipper-38",
+      "largeur": 900,
+      "hauteur": 450
+    },
     "tags": [
       "unique",
       "pistolet",
@@ -61,7 +77,15 @@
   {
     "statut": "confirme",
     "exemple": false,
-    "image": null,
+    "image": {
+      "src": "/assets/photos/armes/kingfishers-laird-350.jpg",
+      "alt": "Kingfishers Laird 350 dans GTA 6",
+      "credit": "GTABase",
+      "licence": "Utilisée avec l’autorisation de GTABase",
+      "source": "https://www.gtabase.com/fr/gta-6/armes/kingfishers-laird-350",
+      "largeur": 900,
+      "hauteur": 450
+    },
     "tags": [
       "unique",
       "sniper"
@@ -88,7 +112,15 @@
   {
     "statut": "confirme",
     "exemple": false,
-    "image": null,
+    "image": {
+      "src": "/assets/photos/armes/scrapper-vf5c.jpg",
+      "alt": "Scrapper VF5C dans GTA 6",
+      "credit": "GTABase",
+      "licence": "Utilisée avec l’autorisation de GTABase",
+      "source": "https://www.gtabase.com/fr/gta-6/armes/scrapper-vf5c",
+      "largeur": 900,
+      "hauteur": 450
+    },
     "tags": [
       "unique",
       "smg",
@@ -117,7 +149,15 @@
   {
     "statut": "confirme",
     "exemple": false,
-    "image": null,
+    "image": {
+      "src": "/assets/photos/armes/kolt-associates-556.jpg",
+      "alt": "Kolt & Associates 556 dans GTA 6",
+      "credit": "GTABase",
+      "licence": "Utilisée avec l’autorisation de GTABase",
+      "source": "https://www.gtabase.com/fr/gta-6/armes/kolt-associates-556",
+      "largeur": 900,
+      "hauteur": 450
+    },
     "tags": [
       "unique",
       "fusil"

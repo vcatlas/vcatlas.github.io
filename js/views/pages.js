@@ -62,7 +62,9 @@ export function aboutView() {
         <p>Ce n'est pas la carte officielle de Rockstar Games : les positions sont proches mais pas toujours exactes, et certains noms sont provisoires (statut « à confirmer »). Les lieux de la « Sélection VC Atlas » sont rédigés et sourcés par nos soins ; un marqueur en pointillés indique une position approximative. Tes repères personnels se placent où tu veux.</p>
 
         <h2>Images et contenus protégés</h2>
-        <p>Aucune image, illustration, capture ou logo officiel n'est intégré. Les emplacements d'image indiquent « Image à fournir ». Une image ne doit être ajoutée que si tu en détiens les droits, si sa licence autorise la réutilisation, ou avec l'autorisation de son auteur, et toujours avec son crédit et sa source.</p>
+        <h3>Partenaire : GTABase</h3>
+        <p>Les photos en jeu des véhicules, armes, animaux et personnages proviennent de <strong><a href="https://www.gtabase.com/fr/gta-6/" rel="noopener" target="_blank">GTABase</a></strong>, premier partenaire de VC Atlas, qui nous a autorisés à les reprendre. Chaque photo porte la mention « Photo : GTABase » et renvoie à la page d'origine. Les textes de VC Atlas restent rédigés par nos soins.</p>
+        <p>Aucun logo officiel n'est intégré. Les images d'ambiance des collections sont des créations VC Atlas ou des photos libres de droits (Pexels). Une image ne doit être ajoutée que si tu en détiens les droits, si sa licence autorise la réutilisation, ou avec l'autorisation de son auteur, et toujours avec son crédit et sa source. Les emplacements sans image autorisée indiquent « Image à fournir ».</p>
 
         <h2>Corriger ou compléter</h2>
         <p>Les contenus sont de simples fichiers JSON, décrits dans le guide <a href="/encyclopedie/guides/contribuer">Ajouter ou corriger une fiche</a>.</p>

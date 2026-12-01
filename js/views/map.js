@@ -677,7 +677,7 @@ export async function mapView({ query }) {
       sheetExpanded = false;
       root.querySelector("[data-map-empty]").hidden = true;
       editing = false;
-      if (fly && Number.isFinite(m.x)) map.centerOn(m.x, m.y, { zoom: m.communautaire ? 12 : m.repertoire ? 7 : 4, offsetX: overlay ? 170 : 0, offsetY: overlay || m.repertoire ? 0 : -viewport.clientHeight * 0.25 });
+      if (fly && Number.isFinite(m.x)) map.centerOn(m.x, m.y, { zoom: m.communautaire ? 12 : m.repertoire ? 7 : 4, offsetX: overlay ? 170 : 0, offsetY: overlay ? 0 : -viewport.clientHeight * 0.25 });
       setUrl(m);
       renderDetail({ focus });
       drawMarkers();

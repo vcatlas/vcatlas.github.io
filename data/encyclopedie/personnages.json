@@ -10,7 +10,15 @@
     ],
     "statut": "confirme",
     "exemple": false,
-    "image": null,
+    "image": {
+      "src": "/assets/photos/personnages/lucia-caminos.jpg",
+      "alt": "Lucia Caminos dans GTA 6",
+      "credit": "GTABase",
+      "licence": "Utilisée avec l’autorisation de GTABase",
+      "source": "https://www.gtabase.com/gta-6/characters/lucia",
+      "largeur": 832,
+      "hauteur": 468
+    },
     "sources": [
       {
         "titre": "Site officiel de GTA VI — Rockstar Games",
@@ -48,7 +56,15 @@
     ],
     "statut": "confirme",
     "exemple": false,
-    "image": null,
+    "image": {
+      "src": "/assets/photos/personnages/jason-duval.jpg",
+      "alt": "Jason Duval dans GTA 6",
+      "credit": "GTABase",
+      "licence": "Utilisée avec l’autorisation de GTABase",
+      "source": "https://www.gtabase.com/gta-6/characters/jason",
+      "largeur": 832,
+      "hauteur": 468
+    },
     "sources": [
       {
         "titre": "Site officiel de GTA VI — Rockstar Games",
@@ -264,7 +280,15 @@
   {
     "statut": "confirme",
     "exemple": false,
-    "image": null,
+    "image": {
+      "src": "/assets/photos/personnages/donnie.jpg",
+      "alt": "Donnie dans GTA 6",
+      "credit": "GTABase",
+      "licence": "Utilisée avec l’autorisation de GTABase",
+      "source": "https://www.gtabase.com/gta-6/characters/donnie",
+      "largeur": 630,
+      "hauteur": 348
+    },
     "tags": [
       "entourage"
     ],
@@ -291,7 +315,15 @@
   {
     "statut": "confirme",
     "exemple": false,
-    "image": null,
+    "image": {
+      "src": "/assets/photos/personnages/andy.jpg",
+      "alt": "Andy dans GTA 6",
+      "credit": "GTABase",
+      "licence": "Utilisée avec l’autorisation de GTABase",
+      "source": "https://www.gtabase.com/gta-6/characters/andy",
+      "largeur": 900,
+      "hauteur": 506
+    },
     "tags": [
       "entourage"
     ],
@@ -317,7 +349,15 @@
   {
     "statut": "confirme",
     "exemple": false,
-    "image": null,
+    "image": {
+      "src": "/assets/photos/personnages/katterina-roselli.jpg",
+      "alt": "Katerina Rosselli dans GTA 6",
+      "credit": "GTABase",
+      "licence": "Utilisée avec l’autorisation de GTABase",
+      "source": "https://www.gtabase.com/gta-6/characters/kat",
+      "largeur": 900,
+      "hauteur": 506
+    },
     "tags": [
       "entourage"
     ],
@@ -345,7 +385,15 @@
   {
     "statut": "confirme",
     "exemple": false,
-    "image": null,
+    "image": {
+      "src": "/assets/photos/personnages/mattia-tauro.jpg",
+      "alt": "Mattia Tauro dans GTA 6",
+      "credit": "GTABase",
+      "licence": "Utilisée avec l’autorisation de GTABase",
+      "source": "https://www.gtabase.com/gta-6/characters/mattia",
+      "largeur": 900,
+      "hauteur": 506
+    },
     "tags": [
       "entourage"
     ],
@@ -371,7 +419,15 @@
   {
     "statut": "confirme",
     "exemple": false,
-    "image": null,
+    "image": {
+      "src": "/assets/photos/personnages/lorena-caminos.jpg",
+      "alt": "Lorena Caminos dans GTA 6",
+      "credit": "GTABase",
+      "licence": "Utilisée avec l’autorisation de GTABase",
+      "source": "https://www.gtabase.com/gta-6/characters/lorena-caminos",
+      "largeur": 900,
+      "hauteur": 506
+    },
     "tags": [
       "famille"
     ],
@@ -423,7 +479,15 @@
   {
     "statut": "confirme",
     "exemple": false,
-    "image": null,
+    "image": {
+      "src": "/assets/photos/personnages/moses-watkins.jpg",
+      "alt": "Moses dans GTA 6",
+      "credit": "GTABase",
+      "licence": "Utilisée avec l’autorisation de GTABase",
+      "source": "https://www.gtabase.com/gta-6/characters/moses",
+      "largeur": 900,
+      "hauteur": 506
+    },
     "tags": [
       "voitures",
       "contact"
@@ -478,7 +542,15 @@
   {
     "statut": "confirme",
     "exemple": false,
-    "image": null,
+    "image": {
+      "src": "/assets/photos/personnages/kenton-rees.jpg",
+      "alt": "Kenton dans GTA 6",
+      "credit": "GTABase",
+      "licence": "Utilisée avec l’autorisation de GTABase",
+      "source": "https://www.gtabase.com/gta-6/characters/kenton",
+      "largeur": 900,
+      "hauteur": 506
+    },
     "tags": [
       "plongée",
       "contact"
@@ -582,7 +654,15 @@
   {
     "statut": "confirme",
     "exemple": false,
-    "image": null,
+    "image": {
+      "src": "/assets/photos/personnages/kordell-grant.jpg",
+      "alt": "Kordell Grant dans GTA 6",
+      "credit": "GTABase",
+      "licence": "Utilisée avec l’autorisation de GTABase",
+      "source": "https://www.gtabase.com/gta-6/characters/kordell-grant",
+      "largeur": 900,
+      "hauteur": 506
+    },
     "tags": [
       "rival"
     ],
@@ -608,7 +688,15 @@
   {
     "statut": "confirme",
     "exemple": false,
-    "image": null,
+    "image": {
+      "src": "/assets/photos/personnages/mandy.jpg",
+      "alt": "Mandy dans GTA 6",
+      "credit": "GTABase",
+      "licence": "Utilisée avec l’autorisation de GTABase",
+      "source": "https://www.gtabase.com/gta-6/characters/mandy",
+      "largeur": 900,
+      "hauteur": 506
+    },
     "tags": [
       "voisin"
     ],
@@ -634,7 +722,15 @@
   {
     "statut": "confirme",
     "exemple": false,
-    "image": null,
+    "image": {
+      "src": "/assets/photos/personnages/shirley-baker.jpg",
+      "alt": "Shirley dans GTA 6",
+      "credit": "GTABase",
+      "licence": "Utilisée avec l’autorisation de GTABase",
+      "source": "https://www.gtabase.com/gta-6/characters/shirley",
+      "largeur": 900,
+      "hauteur": 506
+    },
     "tags": [
       "voisin"
     ],

@@ -469,14 +469,17 @@
    ],
    "securite": "Planque des Kingfishers, peu défendue. Attention au tigre.",
    "methode": [
-    "Vide la planque des Kingfishers : l'arme y est exposée."
+    "Va au Manatee Motel, à Gullet Marsh (au sud-ouest de Hamlet) : c'est une opération illégale des Kingfishers.",
+    "Nettoie l'opération puis fouille les lieux : le fusil fait partie du butin."
    ],
    "lieux": [
     {
-     "x": null,
-     "y": null,
+     "x": 397,
+     "y": 624.5,
      "approx": true,
-     "note": "Planque des Kingfishers (position non relevée par la source)",
+     "note": "Opération illégale du Manatee Motel, à Gullet Marsh, au sud-ouest de Hamlet (approx.)",
+     "gtadb": "L3447",
+     "lieuGtadb": "Gullet Marsh, Mariana County",
      "photo": null
     }
    ],
@@ -485,10 +488,15 @@
      "titre": "PC Gamer — les meilleures armes uniques",
      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-weapons/",
      "date": "2026-11-24"
+    },
+    {
+     "titre": "GTABase — Kingfishers Laird 350",
+     "url": "https://www.gtabase.com/fr/gta-6/armes/kingfishers-laird-350",
+     "date": "2026-12-01"
     }
    ],
    "spoiler": "aucun",
-   "verifieLe": "2026-11-24"
+   "verifieLe": "2026-12-01"
   },
   {
    "id": "kolt-associates-556",
@@ -515,10 +523,11 @@
    ],
    "lieux": [
     {
-     "x": null,
-     "y": null,
+     "x": 306.7,
+     "y": 393.7,
      "approx": true,
-     "note": "Planque Kolt (position non relevée par la source)",
+     "note": "Planque (opération illégale) au nord de Port Gellhorn, un peu à l'est de Brooks Boatworks (approx.)",
+     "zone": "Port Gellhorn",
      "photo": null
     }
    ],
@@ -527,10 +536,15 @@
      "titre": "PC Gamer — les meilleures armes uniques",
      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-weapons/",
      "date": "2026-11-24"
+    },
+    {
+     "titre": "GTABase — Kolt & Associates 556",
+     "url": "https://www.gtabase.com/fr/gta-6/armes/kolt-associates-556",
+     "date": "2026-12-01"
     }
    ],
    "spoiler": "aucun",
-   "verifieLe": "2026-11-24"
+   "verifieLe": "2026-12-01"
   },
   {
    "id": "tags-no-flusher",
@@ -1558,6 +1572,15 @@
    ],
    "lieux": [
     {
+     "x": 386.8,
+     "y": 363.4,
+     "approx": true,
+     "note": "Autour du Thrillbilly Mud Club, surtout la nuit ; aussi à Ambrosia (approx.)",
+     "gtadb": "L512",
+     "lieuGtadb": "Thrillbilly Mud Club, Route 32, Kelly County",
+     "photo": null
+    },
+    {
      "x": null,
      "y": null,
      "approx": true,
@@ -1602,6 +1625,15 @@
     "Repère l'animal aux jumelles (roue des armes) ou approche-le en mode Focus (L2/LT), puis maintiens R1/RB pour l'étudier : il s'ajoute à ton carnet de faune."
    ],
    "lieux": [
+    {
+     "x": 386.8,
+     "y": 363.4,
+     "approx": true,
+     "note": "Rivières et marais autour du Thrillbilly Mud Club ; aussi vers Ambrosia (approx.)",
+     "gtadb": "L512",
+     "lieuGtadb": "Thrillbilly Mud Club, Route 32, Kelly County",
+     "photo": null
+    },
     {
      "x": null,
      "y": null,
@@ -2403,6 +2435,11 @@
      "date": "2026-11-28"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/vehicules/pegassi-vitello.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/vehicules/"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-28"
   },
@@ -2606,6 +2643,11 @@
      "date": "2026-11-28"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/vehicules/pegassi-tempesta.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/vehicules/"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-28"
   },
@@ -2656,6 +2698,11 @@
      "date": "2026-11-28"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/vehicules/ascot-paragon.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/vehicules/"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-28"
   },
@@ -2815,6 +2862,11 @@
      "date": "2026-11-28"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/vehicules/grotti-itali-rsx.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/vehicules/"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-28"
   },
@@ -2865,6 +2917,11 @@
      "date": "2026-11-28"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/vehicules/pfister-growler.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/vehicules/"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-28"
   },
@@ -3077,6 +3134,11 @@
      "date": "2026-11-28"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/vehicules/gallivanter-baller-st-d.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/vehicules/"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-28"
   },
@@ -3168,6 +3230,11 @@
      "date": "2026-11-28"
     }
    ],
+   "photo": {
+    "src": "/assets/photos/vehicules/declasse-mamba-gt.jpg",
+    "credit": "GTABase",
+    "url": "https://www.gtabase.com/fr/gta-6/vehicules/"
+   },
    "spoiler": "aucun",
    "verifieLe": "2026-11-28"
   },
