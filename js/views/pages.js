@@ -1,4 +1,5 @@
 import { esc, breadcrumb } from '../ui.js';
+import { STATS } from '../config.js';
 
 export function notFoundView(message = 'La page demandée n\'existe pas ou a été déplacée.') {
   return {
@@ -82,7 +83,7 @@ export function privacyView() {
         <h1>Confidentialité</h1>
         <p class="muted">Dernière mise à jour : 1er décembre 2026. Cette politique s'applique au site vcatlas.github.io et à l'application Android VC Atlas (com.vcatlas.app), qui affiche le même contenu.</p>
         <h2>En résumé</h2>
-        <p><strong>VC Atlas ne collecte aucune donnée personnelle.</strong> Pas de compte, pas de publicité, pas de mesure d'audience, pas de cookie de suivi. Rien de ce que tu fais dans l'appli n'est envoyé à nous ni à un tiers.</p>
+        ${STATS.goatcounter ? `<p><strong>VC Atlas ne collecte aucune donnée personnelle.</strong> Pas de compte, pas de publicité, pas de cookie. Seul un compteur de visites anonyme nous dit combien de pages sont vues (détails plus bas). Tes favoris, ta progression et tes repères ne quittent jamais ton appareil.</p>` : `<p><strong>VC Atlas ne collecte aucune donnée personnelle.</strong> Pas de compte, pas de publicité, pas de mesure d'audience, pas de cookie de suivi. Rien de ce que tu fais dans l'appli n'est envoyé à nous ni à un tiers.</p>`}
         <h2>Ce que VC Atlas enregistre</h2>
         <ul>
           <li><strong>Tes favoris, ta progression, tes repères personnels et tes dernières fiches consultées</strong>, uniquement dans le stockage local de ton navigateur (localStorage). Rien n'est envoyé à un serveur.</li>
@@ -90,7 +91,9 @@ export function privacyView() {
           <li><strong>Tes réglages</strong> (thème, niveau de spoilers), dans le stockage local.</li>
           <li><strong>Une copie des pages consultées</strong>, dans le cache de ton navigateur, pour permettre la consultation hors connexion.</li>
         </ul>
-        <p>Ces données ne quittent pas ton appareil : nous n'y avons pas accès. VC Atlas n'utilise ni compte utilisateur, ni outil de mesure d'audience, ni publicité, ni cookie publicitaire.</p>
+        <p>Ces données ne quittent pas ton appareil : nous n'y avons pas accès. VC Atlas n'utilise ni compte utilisateur, ni publicité, ni cookie${STATS.goatcounter ? '' : ', ni outil de mesure d’audience'}.</p>${STATS.goatcounter ? `
+        <h2>Compteur de visites anonyme</h2>
+        <p>Pour savoir quelles pages servent et d’où viennent les visiteurs, VC Atlas utilise <a href="https://www.goatcounter.com" rel="noopener" target="_blank">GoatCounter</a>, un compteur sans cookie. À chaque page vue, il reçoit : l’adresse de la page, son titre, le site d’où tu arrives (par exemple TikTok ou Google), la taille de l’écran, le navigateur et le pays déduit de la connexion. Il ne garde ni ton adresse IP, ni aucun identifiant, et ne peut pas te suivre d’un site à l’autre. Les chiffres ne sont vus qu’en total (ex. « 120 visites aujourd’hui »), jamais par personne. Voir la <a href="https://www.goatcounter.com/help/privacy" rel="noopener" target="_blank">politique de GoatCounter</a>.</p>` : ''}
         <h2>Ce que le serveur voit</h2>
         <p>Le site est hébergé par GitHub Pages. Comme pour tout site web, l'hébergeur reçoit les informations techniques nécessaires pour afficher les pages (adresse IP, type de navigateur). VC Atlas ne les consulte pas et ne les exploite pas. Voir la <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener" target="_blank">déclaration de confidentialité de GitHub</a>.</p>
         <h2>Enfants</h2>

@@ -15,3 +15,10 @@ export const SITE = {
 
 // Pas de publicité dans VC Atlas : les photos en jeu (GTABase) et les images du jeu
 // ne sont tolérées que si l'appli ne rapporte pas d'argent. Voir docs/PUBLICITE.md.
+
+// Compteur de visites anonyme (GoatCounter, sans cookie). Mets ici le code choisi
+// à l'inscription sur goatcounter.com (ex. 'vcatlas' pour vcatlas.goatcounter.com).
+// Vide = compteur éteint. Si tu l'allumes, la page Confidentialité l'explique déjà.
+export const STATS = {
+  goatcounter: ''
+};

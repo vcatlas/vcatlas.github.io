@@ -8,6 +8,7 @@ import { sectionArt } from './illustrations.js';
 import { initQuickSearch, syncQuickSearch } from './quicksearch.js';
 import { initFx } from './fx.js';
 import './install.js';
+import { countView } from './stats.js';
 import { homeView } from './views/home.js';
 import { encyclopediaView, categoryView, entryView } from './views/encyclopedia.js';
 import { mapView } from './views/map.js';
@@ -110,6 +111,7 @@ async function render() {
   });
   main.removeAttribute('aria-busy');
   const title = setMeta(result);
+  countView(route ? path : '/404');
   updateNav(route ? route.nav : '');
   closeMobileNav();
   syncHeaderSearch(path, query);

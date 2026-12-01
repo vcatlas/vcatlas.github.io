@@ -1,7 +1,7 @@
 // Service worker : consultation hors connexion.
 // Stratégie « réseau d'abord » : le contenu est toujours frais en ligne,
 // et la dernière version connue est servie hors connexion.
-const VERSION = 'vcc-v38';
+const VERSION = 'vcc-v39';
 const SHELL = [
   '/',
   '/index.html',
@@ -27,6 +27,7 @@ const SHELL = [
   '/js/quicksearch.js',
   '/js/fx.js',
   '/js/install.js',
+  '/js/stats.js',
   '/assets/ambiance/ville-nuit.jpg',
   '/fonts/unbounded-latin.woff2',
   '/fonts/dmsans-latin.woff2',
